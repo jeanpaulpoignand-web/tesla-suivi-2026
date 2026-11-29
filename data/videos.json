@@ -2,7 +2,7 @@
   "videos": [
     {
       "url": "https://www.youtube.com/watch?v=9PaypvTcORg",
-      "titre": "I Found The BEST Tesla Deals of 2026!",
+      "titre": "I Found Tesla's SECRET Discounts!",
       "chaine": "Robert Rosenfeld",
       "langue": "fr",
       "mot_cle": "général",
@@ -26,15 +26,6 @@
       "mot_cle": "général",
       "id_video": "vC8dmyVaqlc",
       "date_publication": "2026-11-26"
-    },
-    {
-      "url": "https://www.youtube.com/watch?v=T3Ftdjcot8o",
-      "titre": "XPENG va faire PAYER sa conduite assistée NGP, comme Tesla",
-      "chaine": "Yoann en VE ⚡️",
-      "langue": "fr",
-      "mot_cle": "général",
-      "id_video": "T3Ftdjcot8o",
-      "date_publication": "2026-11-25"
     },
     {
       "url": "https://www.youtube.com/watch?v=JZmQtCyyRAw",
@@ -107,6 +98,15 @@
       "mot_cle": "général",
       "id_video": "24wZuFbwqTo",
       "date_publication": "2026-11-16"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=gQrUYj7JFjM",
+      "titre": "Peut-on mettre une chambre IKEA dans le coffre d'une Tesla Model Y ?",
+      "chaine": "TESLA En Aparté",
+      "langue": "fr",
+      "mot_cle": "Model Y",
+      "id_video": "gQrUYj7JFjM",
+      "date_publication": "2026-11-15"
     }
   ]
 }
