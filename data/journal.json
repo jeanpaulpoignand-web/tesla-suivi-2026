@@ -231,5 +231,15 @@
     "nouveautes": true,
     "entrees_ajoutees": 1,
     "message": "Vidéos conforme (12, copie exacte Make) ; actualités conforme (1 ajout FSD, EMAG non vérifié à la source primaire et lien Optimus non établi) ; information du jour conforme (Musk, 04:06) ; prix non vérifié (Grok Bot n’a pas rouvert les configurateurs, comparaison comptant/texte LOA non homogène, aides Model 3 non affichées) ; LOA inchangé (samedi) ; occasion inchangé (aucun relevé mensuel identifié)."
+  },
+  {
+    "date_execution": "2026-12-01T08:54:14+01:00",
+    "resultat": "succes",
+    "lot_id": "2026-12-01_Grok_Veille_Tesla-suivi_V1",
+    "lot_type": "quotidien",
+    "lot_presse_id": "2026-12-01_Grok_Veille-presse_Tesla-suivi_V1",
+    "nouveautes": true,
+    "entrees_ajoutees": 0,
+    "message": "Vidéos conforme (12, copie exacte Make) ; Actualités non vérifié (ordre du jour TCMV du 15/12, PDF officiel inaccessible, ID daté du 01/12 au lieu du 24/11 et champs contractuels à compléter ; proposition à auditer) ; Information du jour inchangé (aucune annonce admissible) ; Prix non vérifié (bases catalogue/comptant non homogènes, écarts de 3 600 et 400 EUR non ventilés) ; LOA inchangé (mardi) ; Occasion inchangé (aucun nouveau relevé mensuel identifié) ; aucune fusion effectuée."
   }
 ]
