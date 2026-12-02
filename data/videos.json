@@ -1,8 +1,44 @@
 {
   "videos": [
     {
+      "url": "https://www.youtube.com/watch?v=GLWTxJzf_6c",
+      "titre": "TESLA BONDIT DE 479 % EN FRANCE, L’ÉLECTRIQUE ATTEINT 47 % DU NEUF",
+      "chaine": "Yoann en VE ⚡️",
+      "langue": "fr",
+      "mot_cle": "général",
+      "id_video": "GLWTxJzf_6c",
+      "date_publication": "2026-12-01"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=81udMSUpW7s",
+      "titre": "Mise à jour Tesla : Une bonne surprise !",
+      "chaine": "The Choucroute Garage",
+      "langue": "fr",
+      "mot_cle": "général",
+      "id_video": "81udMSUpW7s",
+      "date_publication": "2026-11-30"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=LFS45SoSIRw",
+      "titre": "TESLA FSD : 7 mois sans incident aux Pays-Bas, que fait la France ?",
+      "chaine": "Yoann en VE ⚡️",
+      "langue": "fr",
+      "mot_cle": "général",
+      "id_video": "LFS45SoSIRw",
+      "date_publication": "2026-11-29"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=IoiW3NHDUJc",
+      "titre": "25 astuces Tesla essentielles pour tous les propriétaires !",
+      "chaine": "Tesla Astuces",
+      "langue": "fr",
+      "mot_cle": "général",
+      "id_video": "IoiW3NHDUJc",
+      "date_publication": "2026-11-29"
+    },
+    {
       "url": "https://www.youtube.com/watch?v=9PaypvTcORg",
-      "titre": "I Found The BEST Tesla Deals of 2026!",
+      "titre": "I Found The BEST Cyber Monday Deals For Tesla Owners!",
       "chaine": "Robert Rosenfeld",
       "langue": "fr",
       "mot_cle": "général",
@@ -17,24 +53,6 @@
       "mot_cle": "général",
       "id_video": "Lpaf6f_axf4",
       "date_publication": "2026-11-27"
-    },
-    {
-      "url": "https://www.youtube.com/watch?v=vC8dmyVaqlc",
-      "titre": "BATTERIES LFP : TESLA DÉJÀ DÉPASSÉE PAR RENAULT ET XPENG ?",
-      "chaine": "Yoann en VE ⚡️",
-      "langue": "fr",
-      "mot_cle": "général",
-      "id_video": "vC8dmyVaqlc",
-      "date_publication": "2026-11-26"
-    },
-    {
-      "url": "https://www.youtube.com/watch?v=T3Ftdjcot8o",
-      "titre": "XPENG va faire PAYER sa conduite assistée NGP, comme Tesla",
-      "chaine": "Yoann en VE ⚡️",
-      "langue": "fr",
-      "mot_cle": "général",
-      "id_video": "T3Ftdjcot8o",
-      "date_publication": "2026-11-25"
     },
     {
       "url": "https://www.youtube.com/watch?v=JZmQtCyyRAw",
@@ -80,24 +98,6 @@
       "mot_cle": "Model Y",
       "id_video": "vukhohq5qMQ",
       "date_publication": "2026-11-22"
-    },
-    {
-      "url": "https://www.youtube.com/watch?v=M529iihwd34",
-      "titre": "J'ai testé Tespit : l'app que tout propriétaire de Tesla doit connaître",
-      "chaine": "Tesla Astuces",
-      "langue": "fr",
-      "mot_cle": "général",
-      "id_video": "M529iihwd34",
-      "date_publication": "2026-11-19"
-    },
-    {
-      "url": "https://www.youtube.com/watch?v=dlvzRbz8o1E",
-      "titre": "Tesla vend son Cybercab à 29.990 $… mais il y a un piège ! (plusieurs en fait)",
-      "chaine": "TESLA Geek",
-      "langue": "fr",
-      "mot_cle": "général",
-      "id_video": "dlvzRbz8o1E",
-      "date_publication": "2026-11-18"
     },
     {
       "url": "https://www.youtube.com/watch?v=24wZuFbwqTo",
