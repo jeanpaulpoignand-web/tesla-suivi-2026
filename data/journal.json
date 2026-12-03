@@ -241,5 +241,65 @@
     "nouveautes": false,
     "entrees_ajoutees": 0,
     "message": "Vidéos conforme (12, copie exacte Make) ; actualités inchangé (lot quotidien valide, zéro entrée ; presse PFA non authentifiée à la source primaire) ; information du jour inchangé (aucune annonce admissible) ; prix inchangé sur les valeurs comparables (Model 3 : catalogue 36 990 €, CEE -400 €, reprise -3 000 € ; Model Y : aides inchangées, catalogue brut non relu, total comptant non comparable au catalogue ; autres versions non relues) ; LOA inchangé (mercredi) ; occasion inchangé (aucun relevé mensuel récent identifié) ; aucune fusion effectuée."
+  },
+  {
+    "date_execution": "2026-11-21T08:58:54+01:00",
+    "resultat": "succes",
+    "lot_id": "2026-11-21_Grok_Veille_Tesla-suivi_V1",
+    "lot_type": "quotidien",
+    "lot_presse_id": "2026-11-21_Grok_Veille-presse_Tesla-suivi_V1",
+    "nouveautes": false,
+    "entrees_ajoutees": 0,
+    "message": "Vidéos : conforme, copie brute Make ; actualités : non vérifié (entrée FSD Italie sans id et sources originales non ouvertes) ; information du jour : inchangé ; prix : inchangé selon lecture Grok du 21/11, pas de CEE Model 3 Propulsion ; LOA : inchangé (samedi) ; occasion : inchangé (hors fenêtre). Sauvegarde à vérifier ; aucune fusion effectuée."
+  },
+  {
+    "date_execution": "2026-11-25T10:30:00+01:00",
+    "resultat": "succes",
+    "lot_id": "2026-11-25_Grok_Veille_Tesla-suivi_V1",
+    "lot_type": "quotidien",
+    "lot_presse_id": "2026-11-25_Grok_Veille-presse_Tesla-suivi_V1",
+    "nouveautes": false,
+    "entrees_ajoutees": 0,
+    "message": "Correctif par Claude 25/11 (passe ChatGPT de 9 h inachevée) : vidéos mises à jour (12, copie du fichier Make du jour), actualités inchangées (lot quotidien sans entrée), information du jour inchangée, prix et LOA conformes au relevé Grok du 25/11 (inchangés), occasion inchangée ; aucune fusion effectuée."
+  },
+  {
+    "date_execution": "2026-11-29T08:51:06+01:00",
+    "resultat": "succes",
+    "lot_id": "2026-11-29_Grok_Veille_Tesla-suivi_V1",
+    "lot_type": "quotidien",
+    "lot_presse_id": "2026-11-29_Grok_Veille-presse_Tesla-suivi_V1",
+    "nouveautes": false,
+    "entrees_ajoutees": 0,
+    "message": "V3 : vidéos conforme (12, copie exacte Make) ; actualités inchangé (lot quotidien valide sans entrée ; deux reprises presse sans source primaire) ; information du jour inchangé (aucune source admissible) ; prix non vérifié (Grok a lu le configurateur, mais récapitulatif comptant et note LOA non comparables au catalogue publié ; aides Model 3 non affichées, déduction de 400 € encore possible) ; LOA inchangé (dimanche) ; occasion inchangé (aucun relevé mensuel identifié) ; aucune fusion effectuée."
+  },
+  {
+    "date_execution": "2026-11-30T08:47:40+01:00",
+    "resultat": "succes",
+    "lot_id": "2026-11-30_Grok_Veille_Tesla-suivi_V1",
+    "lot_type": "quotidien",
+    "lot_presse_id": "2026-11-30_Grok_Veille-presse_Tesla-suivi_V1",
+    "nouveautes": false,
+    "entrees_ajoutees": 0,
+    "message": "Vidéos conforme (12, copie exacte Make) ; Actualités inchangé (lot quotidien valide, 0 entrée ; presse sans preuve primaire nouvelle) ; Information du jour inchangé (aucune déclaration admissible) ; Prix non vérifié (prix catalogue brut non isolé, récapitulatif comptant et note LOA non comparables, aides Model 3 non affichées mais absence non établie) ; LOA inchangé (bandeau inchangé, aucun relevé annexe exceptionnel signalé) ; Occasion inchangé (aucun nouveau relevé mensuel identifié)."
+  },
+  {
+    "date_execution": "2026-12-01T08:54:14+01:00",
+    "resultat": "succes",
+    "lot_id": "2026-12-01_Grok_Veille_Tesla-suivi_V1",
+    "lot_type": "quotidien",
+    "lot_presse_id": "2026-12-01_Grok_Veille-presse_Tesla-suivi_V1",
+    "nouveautes": true,
+    "entrees_ajoutees": 0,
+    "message": "Vidéos conforme (12, copie exacte Make) ; Actualités non vérifié (ordre du jour TCMV du 15/12, PDF officiel inaccessible, ID daté du 01/12 au lieu du 24/11 et champs contractuels à compléter ; proposition à auditer) ; Information du jour inchangé (aucune annonce admissible) ; Prix non vérifié (bases catalogue/comptant non homogènes, écarts de 3 600 et 400 EUR non ventilés) ; LOA inchangé (mardi) ; Occasion inchangé (aucun nouveau relevé mensuel identifié) ; aucune fusion effectuée."
+  },
+  {
+    "date_execution": "2026-12-03T08:47:40+01:00",
+    "resultat": "succes",
+    "lot_id": "2026-12-03_Grok_Veille_Tesla-suivi_V1",
+    "lot_type": "quotidien",
+    "lot_presse_id": "2026-12-03_Grok_Veille-presse_Tesla-suivi_V1",
+    "nouveautes": true,
+    "entrees_ajoutees": 1,
+    "message": "Vidéos conforme (12, copie exacte Make, deux nouvelles du 02/12) ; actualités conforme (1 entrée : déclaration Musk sur autoroute vérifiée V3 ; PFA novembre retirée temporairement, option B autorisée après audit Gemini NO GO nomenclature Marché, conservée au registre de rattrapage ; autres annonces en attente ou hors périmètre, cf. rapport V2) ; information du jour conforme (Musk, 06:21 Paris) ; prix inchangé sur les deux Propulsion relues (catalogues M3 36 990 €, MY 40 990 €, CEE -400/-3 600 €, reprises -3 000/-4 000 € ; autres versions non relues) ; LOA inchangé (jeudi) ; occasion inchangé (aucun relevé récent identifié) ; journal : 5 entrées historiques récupérées (21/11, 25/11, 29/11, 30/11, 01/12), doublon ancien du 12/11 conservé ; aucune fusion effectuée."
   }
 ]
