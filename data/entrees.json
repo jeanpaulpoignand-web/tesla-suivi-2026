@@ -1196,57 +1196,6 @@
     "contradictions": []
   },
   {
-    "id": "2026-12-01-marche-immatriculations-novembre-pfa",
-    "titre": "France : 9 211 Tesla neuves immatriculées en novembre 2026 selon la PFA",
-    "date_publication": "2026-12-01",
-    "date_verification": "2026-12-03",
-    "theme": "Marché",
-    "modeles": [
-      "Model 3",
-      "Model Y"
-    ],
-    "hardware": null,
-    "territoire": "France",
-    "resume": "Le flash PFA/AAA Data publié le 1er décembre indique 9 211 immatriculations de voitures particulières Tesla en novembre 2026, contre 1 591 en novembre 2025 (+478,94 %, part de marché 6,13 %). Le cumul janvier-novembre atteint 56 820 Tesla contre 23 518 un an plus tôt. Le dossier PFA classe le Model Y troisième (48 281) et le Model 3 quarante-neuvième (8 459) sur les onze premiers mois. Auto Plus rapporte le 2 décembre 8 692 Model Y et 519 Model 3 immatriculés en novembre ; cette ventilation mensuelle est attribuée au média.",
-    "consequence": "Contexte de marché pour l’acheteur français ; les immatriculations ne sont ni des commandes ni des livraisons. Aucun changement de prix ni d'aide déduit.",
-    "statut": "Confirmé",
-    "alerte": false,
-    "fsd": null,
-    "prix": null,
-    "sources": [
-      {
-        "role": "originale",
-        "nom": "PFA/AAA Data — flash marché novembre, p. 2",
-        "type": "autorité",
-        "url": "https://pfa-auto.fr/wp-content/uploads/2026/12/Flash-Marche-publication-mensuelle-PFA.pdf",
-        "date": "2026-12-01",
-        "interet_commercial": "inconnu",
-        "accessible": true
-      },
-      {
-        "role": "complementaire",
-        "nom": "PFA/AAA Data — dossier de presse, p. 18",
-        "type": "autorité",
-        "url": "https://pfa-auto.fr/wp-content/uploads/2026/12/Dossier-de-presse-PFA.pdf",
-        "date": "2026-12-01",
-        "interet_commercial": "inconnu",
-        "accessible": true
-      },
-      {
-        "role": "reprise",
-        "nom": "Auto Plus — 2 décembre 2026",
-        "type": "presse",
-        "url": "https://www.autoplus.fr/environnement/plus-de-8-500-ventes-en-novembre-le-tesla-model-y-recupere-sa-place-de-n1-en-france-1479586.html",
-        "date": "2026-12-02",
-        "interet_commercial": "inconnu",
-        "accessible": true
-      }
-    ],
-    "contradictions": [
-      "Chiffres PFA provisoires ; répartition mensuelle par modèle rapportée par Auto Plus et non confirmée dans les pages PFA contrôlées. ID corrigé du 03/12 (date de collecte) au 01/12 (publication originale), sans modifier le lot Grok."
-    ]
-  },
-  {
     "id": "2026-12-03-fsd-robotaxi-musk-autoroute",
     "titre": "Robotaxi : Elon Musk annonce de futures opérations sur autoroute",
     "date_publication": "2026-12-03",
