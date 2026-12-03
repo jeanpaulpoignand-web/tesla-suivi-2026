@@ -83,5 +83,35 @@
     },
     "motif": "Lot quotidien Grok du 28/11 ; preuve officielle X complète selon V3 ; aucun déploiement confirmé ; audit Claude requis.",
     "source_url": "https://x.com/elonmusk/status/2126513022080631259"
+  },
+  {
+    "date": "2026-12-03",
+    "id_entree": "2026-12-01-marche-immatriculations-novembre-pfa",
+    "type": "ajout",
+    "champs_modifies": [
+      "nouvelle_entree"
+    ],
+    "ancienne_valeur": null,
+    "nouvelle_valeur": {
+      "titre": "France : 9 211 Tesla neuves immatriculées en novembre 2026 selon la PFA",
+      "statut": "Confirmé"
+    },
+    "motif": "Lot quotidien Grok du 03/12 ; sources PFA ouvertes (p. 2 et 18) et Auto Plus ; date de publication corrigée. Audit indépendant requis.",
+    "source_url": "https://pfa-auto.fr/wp-content/uploads/2026/12/Flash-Marche-publication-mensuelle-PFA.pdf"
+  },
+  {
+    "date": "2026-12-03",
+    "id_entree": "2026-12-03-fsd-robotaxi-musk-autoroute",
+    "type": "ajout",
+    "champs_modifies": [
+      "nouvelle_entree"
+    ],
+    "ancienne_valeur": null,
+    "nouvelle_valeur": {
+      "titre": "Robotaxi : Elon Musk annonce de futures opérations sur autoroute",
+      "statut": "Annoncé, déploiement à vérifier"
+    },
+    "motif": "Lot quotidien Grok du 03/12 ; preuve officielle X complète selon V3 ; annonce prospective ; périmètre limité au texte exact. Audit indépendant requis.",
+    "source_url": "https://x.com/elonmusk/status/2128358917470318873"
   }
 ]
