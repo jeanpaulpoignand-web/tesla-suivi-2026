@@ -1,21 +1,21 @@
 {
   "videos": [
     {
+      "url": "https://www.youtube.com/watch?v=ev5rHq7QH1k",
+      "titre": "NOUVEAU SCANDALE POUR TESLA ? LE MYTHE DES BATTERIES BYD BLADE S’EFFONDRE !",
+      "chaine": "Yoann en VE ⚡️",
+      "langue": "fr",
+      "mot_cle": "général",
+      "id_video": "ev5rHq7QH1k",
+      "date_publication": "2026-12-03"
+    },
+    {
       "url": "https://www.youtube.com/watch?v=2KhwzOKJ24M",
       "titre": "TESLA MODEL Y STANDARD : enfin une vraie console centrale ! (Test EVBASE)",
       "chaine": "Yoann en VE ⚡️",
       "langue": "fr",
       "mot_cle": "Model Y",
       "id_video": "2KhwzOKJ24M",
-      "date_publication": "2026-12-02"
-    },
-    {
-      "url": "https://www.youtube.com/watch?v=a4hrr1T51VA",
-      "titre": "Contrôle technique : la MG4 AVANT-DERNIÈRE, le Tesla Model Y BON DERNIER !",
-      "chaine": "Yoann en VE ⚡️",
-      "langue": "fr",
-      "mot_cle": "Model Y",
-      "id_video": "a4hrr1T51VA",
       "date_publication": "2026-12-02"
     },
     {

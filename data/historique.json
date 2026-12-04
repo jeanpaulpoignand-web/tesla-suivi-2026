@@ -98,5 +98,50 @@
     },
     "motif": "Lot quotidien Grok du 03/12 ; preuve officielle X complète selon V3 ; annonce prospective ; périmètre limité au texte exact. Audit indépendant requis.",
     "source_url": "https://x.com/elonmusk/status/2128358917470318873"
+  },
+  {
+    "date": "2026-12-04",
+    "id_entree": "2026-12-01-fsd-ue-etsc-tcmv-15-decembre",
+    "type": "ajout",
+    "champs_modifies": [
+      "nouvelle_entree"
+    ],
+    "ancienne_valeur": null,
+    "nouvelle_valeur": {
+      "titre": "FSD Europe : l'ETSC demande de différer l'autorisation européenne ; un vote est possible le 15 décembre",
+      "statut": "Confirmé"
+    },
+    "motif": "Lot quotidien Grok du 04/12/2026, vérification V3 ; dates des sources originales conservées ; audit indépendant requis.",
+    "source_url": "https://ec.europa.eu/transparency/comitology-register/core/api/integration/ers/556176/119538/1/attachment"
+  },
+  {
+    "date": "2026-12-04",
+    "id_entree": "2026-12-03-fsd-europe-tesla-25-pour-cent-pays",
+    "type": "ajout",
+    "champs_modifies": [
+      "nouvelle_entree"
+    ],
+    "ancienne_valeur": null,
+    "nouvelle_valeur": {
+      "titre": "FSD : Tesla affirme une disponibilité dans 25 % des pays européens et 1,7 million de clients FSD Supervised",
+      "statut": "Confirmé"
+    },
+    "motif": "Lot quotidien Grok du 04/12/2026, vérification V3 ; dates des sources originales conservées ; audit indépendant requis.",
+    "source_url": "https://x.com/Tesla/status/2128603889348030790"
+  },
+  {
+    "date": "2026-12-04",
+    "id_entree": "2026-12-03-cybercab-1000-texas-robotaxi-8-villes",
+    "type": "ajout",
+    "champs_modifies": [
+      "nouvelle_entree"
+    ],
+    "ancienne_valeur": null,
+    "nouvelle_valeur": {
+      "titre": "Cybercab : Tesla revendique plus de 1 000 véhicules au Texas et un service Robotaxi dans huit villes",
+      "statut": "Annoncé, déploiement à vérifier"
+    },
+    "motif": "Lot quotidien Grok du 04/12/2026, vérification V3 ; dates des sources originales conservées ; audit indépendant requis.",
+    "source_url": "https://x.com/Tesla/status/2128604219531989330"
   }
 ]
