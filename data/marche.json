@@ -403,5 +403,80 @@
     },
     "statut": "Calculé (cumuls source originale)",
     "note": "Calculé : différence de cumuls publiés."
+  },
+  {
+    "mois": "2026-10",
+    "modele": "Model Y",
+    "immatriculations": 1748,
+    "immatriculations_meme_mois_annee_precedente": null,
+    "cumul_annee": 39589,
+    "cumul_annee_precedente": null,
+    "source": {
+      "nom": "PFA - Dossier de presse octobre 2026, Top 100 VP France janvier à octobre 2026, p. 18 (AAA Data)",
+      "url": "https://www.fiev.fr/media/2026/11/Dossier-de-presse-PFA-1.pdf#page=18",
+      "date": "2026-11-01"
+    },
+    "statut": "Calculé (cumuls source originale)",
+    "note": "Calculé : différence de cumuls publiés."
+  },
+  {
+    "mois": "2026-10",
+    "modele": "Model 3",
+    "immatriculations": 662,
+    "immatriculations_meme_mois_annee_precedente": null,
+    "cumul_annee": 7940,
+    "cumul_annee_precedente": null,
+    "source": {
+      "nom": "PFA - Dossier de presse octobre 2026, Top 100 VP France janvier à octobre 2026, p. 18 (AAA Data)",
+      "url": "https://www.fiev.fr/media/2026/11/Dossier-de-presse-PFA-1.pdf#page=18",
+      "date": "2026-11-01"
+    },
+    "statut": "Calculé (cumuls source originale)",
+    "note": "Calculé : différence de cumuls publiés."
+  },
+  {
+    "mois": "2026-11",
+    "modele": "Tesla total",
+    "immatriculations": 9211,
+    "immatriculations_meme_mois_annee_precedente": 1591,
+    "cumul_annee": 56820,
+    "cumul_annee_precedente": 23518,
+    "source": {
+      "nom": "PFA — Flash marché novembre 2026, p. 2",
+      "url": "https://pfa-auto.fr/wp-content/uploads/2026/12/Flash-Marche-publication-mensuelle-PFA.pdf",
+      "date": "2026-12-01"
+    },
+    "statut": "Confirmé",
+    "note": "Chiffres provisoires du flash PFA, voitures particulières neuves."
+  },
+  {
+    "mois": "2026-11",
+    "modele": "Model Y",
+    "immatriculations": 8692,
+    "immatriculations_meme_mois_annee_precedente": null,
+    "cumul_annee": 48281,
+    "cumul_annee_precedente": null,
+    "source": {
+      "nom": "PFA - Dossier de presse novembre 2026, Top 100 VP France janvier à novembre 2026, p. 18 (AAA Data)",
+      "url": "https://pfa-auto.fr/wp-content/uploads/2026/12/Dossier-de-presse-PFA.pdf#page=18",
+      "date": "2026-12-01"
+    },
+    "statut": "Calculé (cumuls source originale)",
+    "note": "Calculé : différence de cumuls publiés. Volume mensuel également confirmé par le communiqué AAA Data du 1er décembre 2026."
+  },
+  {
+    "mois": "2026-11",
+    "modele": "Model 3",
+    "immatriculations": 519,
+    "immatriculations_meme_mois_annee_precedente": null,
+    "cumul_annee": 8459,
+    "cumul_annee_precedente": null,
+    "source": {
+      "nom": "PFA - Dossier de presse novembre 2026, Top 100 VP France janvier à novembre 2026, p. 18 (AAA Data)",
+      "url": "https://pfa-auto.fr/wp-content/uploads/2026/12/Dossier-de-presse-PFA.pdf#page=18",
+      "date": "2026-12-01"
+    },
+    "statut": "Calculé (cumuls source originale)",
+    "note": "Calculé : différence de cumuls publiés."
   }
 ]

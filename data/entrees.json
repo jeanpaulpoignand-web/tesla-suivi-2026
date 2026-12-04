@@ -1231,5 +1231,135 @@
     "contradictions": [
       "La carte de zone d’Austin et les surfaces chiffrées du lot restent en attente de vérification distincte ; seule la déclaration exacte d’Elon Musk est intégrée."
     ]
+  },
+  {
+    "id": "2026-12-01-fsd-ue-etsc-tcmv-15-decembre",
+    "titre": "FSD Europe : l'ETSC demande de différer l'autorisation européenne ; un vote est possible le 15 décembre",
+    "date_publication": "2026-12-01",
+    "date_verification": "2026-12-04",
+    "theme": "FSD",
+    "modeles": [
+      "Model 3",
+      "Model Y"
+    ],
+    "hardware": null,
+    "territoire": "Europe",
+    "resume": "Le 1er décembre, l'ETSC, organisation non gouvernementale de sécurité routière, demande aux États membres de ne pas autoriser le système à l'échelle de l'UE lors de la prochaine réunion du TCMV tant que les questions soulevées ne sont pas examinées publiquement. Le projet d'ordre du jour officiel du 24 novembre, point 4, prévoit le 15 décembre de 10 h 40 à 11 h 10 un nouvel examen du projet de décision sur Tesla Assisted Driving, avec vote possible. L'ETSC cite onze États ayant reconnu l'approbation néerlandaise, sans la France.",
+    "consequence": "Le vote n'est pas garanti ; ni autorisation européenne ni disponibilité en France n'est établie par ces documents.",
+    "statut": "Confirmé",
+    "alerte": true,
+    "fsd": {
+      "etape": "annonce"
+    },
+    "prix": null,
+    "sources": [
+      {
+        "role": "originale",
+        "nom": "Commission européenne — projet d'ordre du jour TCMV, 24 novembre 2026, point 4, p. 1",
+        "type": "autorité",
+        "url": "https://ec.europa.eu/transparency/comitology-register/core/api/integration/ers/556176/119538/1/attachment",
+        "date": "2026-11-24",
+        "interet_commercial": "non",
+        "accessible": true
+      },
+      {
+        "role": "complementaire",
+        "nom": "ETSC — Q&A du 1er décembre 2026 (ONG spécialisée, non institution de l'UE)",
+        "type": "média spécialisé",
+        "url": "https://etsc.eu/qa-eu-approval-of-tesla-assisted-driving-formerly-tesla-fsd/",
+        "date": "2026-12-01",
+        "interet_commercial": "non",
+        "accessible": true
+      }
+    ],
+    "contradictions": [
+      "Complément nouveau et vérifié à l'annonce Reuters du 25/11 : projet officiel et prise de position ETSC, non un résultat de vote."
+    ]
+  },
+  {
+    "id": "2026-12-03-fsd-europe-tesla-25-pour-cent-pays",
+    "titre": "FSD : Tesla affirme une disponibilité dans 25 % des pays européens et 1,7 million de clients FSD Supervised",
+    "date_publication": "2026-12-03",
+    "date_verification": "2026-12-04",
+    "theme": "FSD",
+    "modeles": [],
+    "hardware": null,
+    "territoire": "Europe",
+    "resume": "Le 3 décembre, Tesla a déclaré sur son compte officiel que le FSD était disponible dans 25 % des pays d'Europe. Dans un autre message, Tesla affirme que 1,7 million de clients ont payé ou souscrit au FSD Supervised. Ces chiffres sont des déclarations de l'entreprise et non des mesures indépendantes.",
+    "consequence": "Non vérifié pour la France : aucun pays n'est nommé et ces messages ne constituent pas une homologation française.",
+    "statut": "Confirmé",
+    "alerte": false,
+    "fsd": {
+      "etape": "annonce"
+    },
+    "prix": null,
+    "sources": [
+      {
+        "role": "originale",
+        "nom": "@Tesla sur X",
+        "type": "réseau social",
+        "url": "https://x.com/Tesla/status/2128603889348030790",
+        "date": "2026-12-03",
+        "interet_commercial": "oui",
+        "accessible": true,
+        "id_post": "2128603889348030790",
+        "auteur": "@Tesla",
+        "statut_verifie": "oui (verified=true, verified_type=business, lu via l'API X)",
+        "heure_publication": "2026-12-03T22:34:49+01:00",
+        "texte_exact": "In Europe, FSD is now available in 25% of countries, saving lives & giving people time back"
+      },
+      {
+        "role": "complementaire",
+        "nom": "@Tesla sur X",
+        "type": "réseau social",
+        "url": "https://x.com/Tesla/status/2128603463282294943",
+        "date": "2026-12-03",
+        "interet_commercial": "oui",
+        "accessible": true,
+        "id_post": "2128603463282294943",
+        "auteur": "@Tesla",
+        "statut_verifie": "oui (verified=true, verified_type=business, lu via l'API X)",
+        "heure_publication": "2026-12-03T22:33:07+01:00",
+        "texte_exact": "There are now 1.7 million customers who’ve paid for or are subscribed to FSD Supervised\n\n3/4 buyers in our most mature market (North America) opt in at purchase, and that was before v15 https://t.co/PoPEjNKvBb"
+      }
+    ],
+    "contradictions": [
+      "Aucune statistique de sécurité ni calendrier de déploiement déduit des messages."
+    ]
+  },
+  {
+    "id": "2026-12-03-cybercab-1000-texas-robotaxi-8-villes",
+    "titre": "Cybercab : Tesla revendique plus de 1 000 véhicules au Texas et un service Robotaxi dans huit villes",
+    "date_publication": "2026-12-03",
+    "date_verification": "2026-12-04",
+    "theme": "Cybercab",
+    "modeles": [],
+    "hardware": null,
+    "territoire": "International (États-Unis)",
+    "resume": "Tesla a déclaré le 3 décembre qu'il y avait plus de 1 000 Cybercab au Texas et que sa flotte avait parcouru plus de 10 millions de miles autonomes. Le même message revendique un service Robotaxi dans huit villes américaines. Ces chiffres et la disponibilité effective ne sont pas vérifiés indépendamment.",
+    "consequence": "Non vérifié pour la France.",
+    "statut": "Annoncé, déploiement à vérifier",
+    "alerte": false,
+    "fsd": null,
+    "prix": null,
+    "sources": [
+      {
+        "role": "originale",
+        "nom": "@Tesla sur X",
+        "type": "réseau social",
+        "url": "https://x.com/Tesla/status/2128604219531989330",
+        "date": "2026-12-03",
+        "interet_commercial": "oui",
+        "accessible": true,
+        "id_post": "2128604219531989330",
+        "auteur": "@Tesla",
+        "statut_verifie": "oui (verified=true, verified_type=business, lu via l'API X)",
+        "heure_publication": "2026-12-03T22:36:08+01:00",
+        "texte_exact": "There are now over 1,000 Cybercabs in Texas\n\nAnd our entire fleet has driven over 10 million autonomous miles\n\nRobotaxi brings freedom to travel for everyone in 8 cities today: Austin, Dallas, Houston, San Antonio, Fort Worth, Miami, Tampa, Orlando\n\nComing next: Las Vegas, Jacksonville, Phoenix"
+      }
+    ],
+    "contradictions": [
+      "Déclaration de Tesla uniquement ; ne pas assimiler le nombre de véhicules à des livraisons à des particuliers, ni déduire une disponibilité générale."
+    ]
   }
 ]
