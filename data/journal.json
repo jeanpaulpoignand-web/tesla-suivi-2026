@@ -301,5 +301,25 @@
     "nouveautes": true,
     "entrees_ajoutees": 1,
     "message": "Vidéos conforme (12, copie exacte Make, deux nouvelles du 02/12) ; actualités conforme (1 entrée : déclaration Musk sur autoroute vérifiée V3 ; PFA novembre retirée temporairement, option B autorisée après audit Gemini NO GO nomenclature Marché, conservée au registre de rattrapage ; autres annonces en attente ou hors périmètre, cf. rapport V2) ; information du jour conforme (Musk, 06:21 Paris) ; prix inchangé sur les deux Propulsion relues (catalogues M3 36 990 €, MY 40 990 €, CEE -400/-3 600 €, reprises -3 000/-4 000 € ; autres versions non relues) ; LOA inchangé (jeudi) ; occasion inchangé (aucun relevé récent identifié) ; journal : 5 entrées historiques récupérées (21/11, 25/11, 29/11, 30/11, 01/12), doublon ancien du 12/11 conservé ; aucune fusion effectuée."
+  },
+  {
+    "date_execution": "2026-12-04T08:45:54+01:00",
+    "resultat": "succes",
+    "lot_id": "2026-12-04_Grok_Veille_Tesla-suivi_V1",
+    "lot_type": "quotidien",
+    "lot_presse_id": "2026-12-04_Grok_Veille-presse_Tesla-suivi_V1",
+    "nouveautes": true,
+    "entrees_ajoutees": 3,
+    "message": "Vidéos conforme (12, copie exacte Make) ; actualités conforme (3 ajouts : ETSC/agenda TCMV, déclarations Tesla FSD et Cybercab) ; information du jour conforme (Cybercab, post Tesla du 03/12 à 22:36 Paris) ; prix non vérifié (catalogues et reprises inchangés, CEE Model 3 non lue, 6 versions non relues ; aucun nouveau relevé publié) ; LOA inchangé (vendredi, relevé exceptionnel signalé mais règle lundi seulement) ; occasion inchangé (pas de relevé récent identifié) ; Marché conforme (5 lignes : modèles octobre et total/modèles novembre, sources PFA relues, calculs vérifiés) ; journal : 5 entrées de rattrapage déjà sur main après PR36, ancien doublon conservé ; aucune fusion effectuée."
+  },
+  {
+    "date_execution": "2026-12-05T08:46:33+01:00",
+    "resultat": "succes",
+    "lot_id": "2026-12-05_Grok_Veille_Tesla-suivi_V1",
+    "lot_type": "quotidien",
+    "lot_presse_id": "2026-12-05_Grok_Veille-presse_Tesla-suivi_V1",
+    "nouveautes": true,
+    "entrees_ajoutees": 5,
+    "message": "Vidéos conforme (12, copie exacte Make) ; actualités conforme (3 ajouts non publiés de la PR37 revalidés + 2 nouveautés du lot 05/12, France et Chine ; @teslaeurope à réexaminer, texte_exact absent) ; information du jour conforme (rattrapage de l'entrée Cybercab du 04/12, aucune nouvelle entrée du 05/12 : SpaceX citation sans texte_exact) ; prix non vérifié (catalogues comptants null, reprise M3 non lue, valeurs financement non comparables) ; LOA inchangé (samedi) ; occasion inchangé (rapport Grok aucun relevé fin novembre) ; Marché conforme (5 lignes PR37 toujours non publiées, preuves du 04/12 et calculs revérifiés) ; journal conforme (rattrapage du 04/12 à l'identique, doublon historique du 12/11 conservé) ; aucune fusion effectuée."
   }
 ]
