@@ -44,6 +44,15 @@
       "source_nom": "@elonmusk sur X — lecture Grok",
       "source_url": "https://x.com/elonmusk/status/2128358917470318873",
       "source_heure": "06:21"
+    },
+    {
+      "date": "2026-12-04",
+      "rubrique": "Cybercab",
+      "statut": "Annoncé, déploiement à vérifier",
+      "texte": "Tesla affirme avoir plus de 1 000 Cybercab au Texas et exploiter un service Robotaxi dans huit villes américaines. Chiffres déclarés par Tesla, non vérifiés indépendamment ; non vérifié pour la France.",
+      "source_nom": "@Tesla sur X — lecture Grok",
+      "source_url": "https://x.com/Tesla/status/2128604219531989330",
+      "source_heure": "22:36"
     }
   ]
 }
