@@ -1,22 +1,31 @@
 {
   "videos": [
     {
-      "url": "https://www.youtube.com/watch?v=2KhwzOKJ24M",
-      "titre": "TESLA MODEL Y STANDARD : enfin une vraie console centrale ! (Test EVBASE)",
-      "chaine": "Yoann en VE ⚡️",
+      "url": "https://www.youtube.com/watch?v=ydT6l_TeA_o",
+      "titre": "FINI LA QUEUE ? TESLA met fin au dernier stress de la recharge !",
+      "chaine": "TESLA Geek",
       "langue": "fr",
-      "mot_cle": "Model Y",
-      "id_video": "2KhwzOKJ24M",
-      "date_publication": "2026-12-02"
+      "mot_cle": "général",
+      "id_video": "ydT6l_TeA_o",
+      "date_publication": "2026-12-05"
     },
     {
-      "url": "https://www.youtube.com/watch?v=a4hrr1T51VA",
-      "titre": "Contrôle technique : la MG4 AVANT-DERNIÈRE, le Tesla Model Y BON DERNIER !",
+      "url": "https://www.youtube.com/watch?v=vNzz9d9CUf8",
+      "titre": "Tesla et d'autres refusent les chaînes sur certains pneus: Attention au piège !",
+      "chaine": "Tesla Sympa",
+      "langue": "fr",
+      "mot_cle": "général",
+      "id_video": "vNzz9d9CUf8",
+      "date_publication": "2026-12-04"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=nQkDyTY8drY",
+      "titre": "C’EST OFFICIEL : LA FRANCE DIT OUI À LA CONDUITE ASSISTÉE DE TESLA (FSD)",
       "chaine": "Yoann en VE ⚡️",
       "langue": "fr",
-      "mot_cle": "Model Y",
-      "id_video": "a4hrr1T51VA",
-      "date_publication": "2026-12-02"
+      "mot_cle": "général",
+      "id_video": "nQkDyTY8drY",
+      "date_publication": "2026-12-04"
     },
     {
       "url": "https://www.youtube.com/watch?v=81udMSUpW7s",
@@ -70,15 +79,6 @@
       "langue": "fr",
       "mot_cle": "général",
       "id_video": "DSv58lf4SL8",
-      "date_publication": "2026-11-22"
-    },
-    {
-      "url": "https://www.youtube.com/watch?v=3m55hN334ss",
-      "titre": "Tous mes accessoires Tesla après des mois d’utilisation !",
-      "chaine": "Tesla Sympa",
-      "langue": "fr",
-      "mot_cle": "général",
-      "id_video": "3m55hN334ss",
       "date_publication": "2026-11-22"
     },
     {
