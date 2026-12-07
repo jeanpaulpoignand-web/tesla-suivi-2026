@@ -1,41 +1,42 @@
 {
   "modele": "Model 3",
   "version": "Model 3 Propulsion",
-  "type": "Personnel : Location avec option d’achat réduite (LOA)",
-  "date_releve": "2026-11-23",
-  "heure_releve": "7 h 28 à 7 h 29",
+  "type": "Personnel : Location avec option d'achat réduite (LOA)",
+  "date_releve": "2026-12-07",
+  "heure_releve": "07 h 27 à 07 h 31",
   "configuration": "Blanc Nacré Multicouches, jantes Prismata 18 pouces, intérieur noir, 10 000 km par an, livraison Besançon (25000)",
   "lignes": [
     {
       "duree_mois": 36,
       "apport_eur": 400,
-      "mensualite_eur": 463,
-      "total_avec_achat_eur": 37334,
+      "mensualite_eur": 455,
+      "total_avec_achat_eur": 37403,
       "note": ""
     },
     {
       "duree_mois": 36,
       "apport_eur": 5830,
-      "mensualite_eur": 308,
-      "total_avec_achat_eur": 37334,
+      "mensualite_eur": 300,
+      "total_avec_achat_eur": 37403,
       "note": "valeur par défaut"
     },
     {
       "duree_mois": 60,
       "apport_eur": 400,
-      "mensualite_eur": 525,
-      "total_avec_achat_eur": 47254,
-      "note": ""
+      "mensualite_eur": 526,
+      "total_avec_achat_eur": 47336,
+      "note": "taux débiteur fixe 7,35 %"
     }
   ],
   "bandeau": null,
   "bandeau_conditions_lues": false,
   "notes": [
-    "Estimations du simulateur, hors économies de carburant estimées (83 € par mois), sous réserve d’acceptation du financement.",
-    "Le bandeau du configurateur affiche « Prix d’achat 36 934 € » ; sa nature (catalogue ou autre) n’est pas précisée, il n’est donc pas repris comme prix catalogue.",
-    "La composition de l’apport affiché par défaut (5 830 €) n’est pas détaillée à l’écran. Aucun prix net n’est calculé.",
-    "Relevé du 23/11/2026 (Grok, fichier 2026-11-23_Grok_Releve_LOA-Model3_V1) : les trois lignes sont identiques au relevé du 05/11 (options d'achat lues : 20 714 € à 36 mois, 15 906 € à 60 mois ; TAEG fixe 0 % à 36 mois, 7,35 % à 60 mois).",
-    "Bandeau « Disponible à partir de 299 €/mois » non affiché par Tesla depuis le 19/11/2026 (lecture Grok) : retiré du site."
+    "Lecture navigateur desktop, page publique tesla.com/fr_fr/model3/design#overview, aucun compte Tesla, aucune commande. Case « Inclure les économies de carburant estimées » (-83 €/mois) restée décochée.",
+    "Aucun bandeau de page « Disponible à partir de … €/mois » ni bandeau 299 €/mois n'était visible. Conditions de bandeau non lues faute de bandeau et de lien « Voir les conditions ». La barre du bas affiche la mensualité du réglage courant. Le panneau Propulsion affiche « *36 mois, 37 403 € Comptant, 1er loyer majoré de 5 830 € ».",
+    "Libellé « Prix d'achat » non affiché dans la barre du bas en mode LOA (montant affiché : « 36 934 € Comptant »). Mode Comptant non basculé.",
+    "Le mot « TAEG » n'apparaît pas à l'écran. Seul « Taux débiteur fixe de 0% » (36 mois) et « Taux débiteur fixe de 7,35% » (60 mois) sont affichés. Au relevé hebdomadaire du 30/11/2026, le simulateur affichait « TAEG fixe 0% » / « TAEG fixe 7,35% ».",
+    "Mensualités, totaux et options d'achat identiques au JSON 2026-12-04_Grok_Releve-LOA-Model3_V1.json dans BRUT IA. Seule la date de validité de simulation a changé : 07/12/2026 (était le 04/12/2026). Par rapport au relevé hebdomadaire Google Doc du 30/11/2026 : 36 mois/5 830 € 308→300 €/mois, option 20 714→21 084 €, total 37 334→37 403 € ; 36 mois/400 € 463→455 €/mois, mêmes option et total ; 60 mois/400 € 525→526 €/mois, option 15 906 € inchangée, total 47 254→47 336 €. Barre du bas « 36 934 € Comptant » inchangée vs 30/11 (après stabilisation) et vs 04/12.",
+    "Un fichier 2026-12-07_Grok_Releve-LOA-Model3_V1.json a été déposé vers 07:10 Europe/Paris par ChatGPT sans navigateur interactif (statut_lecture indisponible, champs financiers null). Le présent V2 est la lecture navigateur réelle de Grok (tesla news)."
   ],
   "source_url": "https://www.tesla.com/fr_fr/model3/design#overview",
   "entree_id": "2026-11-05-prix-france-loa-model-3-propulsion-releve-tesla"
