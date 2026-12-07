@@ -1,22 +1,49 @@
 {
   "videos": [
     {
-      "url": "https://www.youtube.com/watch?v=2KhwzOKJ24M",
-      "titre": "TESLA MODEL Y STANDARD : enfin une vraie console centrale ! (Test EVBASE)",
+      "url": "https://www.youtube.com/watch?v=I6-EcSP7gCQ",
+      "titre": "TESLA MODEL 3 & Y : UN HUB USB COMPLET À MOINS DE 40 € !",
       "chaine": "Yoann en VE ⚡️",
       "langue": "fr",
-      "mot_cle": "Model Y",
-      "id_video": "2KhwzOKJ24M",
-      "date_publication": "2026-12-02"
+      "mot_cle": "Model 3",
+      "id_video": "I6-EcSP7gCQ",
+      "date_publication": "2026-12-06"
     },
     {
-      "url": "https://www.youtube.com/watch?v=a4hrr1T51VA",
-      "titre": "Contrôle technique : la MG4 AVANT-DERNIÈRE, le Tesla Model Y BON DERNIER !",
+      "url": "https://www.youtube.com/watch?v=Ylv_bglJQb8",
+      "titre": "TESLA : des sièges défectueux sur des voitures neuves, la marque intervient !",
       "chaine": "Yoann en VE ⚡️",
       "langue": "fr",
-      "mot_cle": "Model Y",
-      "id_video": "a4hrr1T51VA",
-      "date_publication": "2026-12-02"
+      "mot_cle": "général",
+      "id_video": "Ylv_bglJQb8",
+      "date_publication": "2026-12-06"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=ZM5lBdaPEyo",
+      "titre": "Ma Tesla vous souhaite de JOYEUSES FÊTES avec l'écran led HANSSHOW !",
+      "chaine": "TESLA En Aparté",
+      "langue": "fr",
+      "mot_cle": "général",
+      "id_video": "ZM5lBdaPEyo",
+      "date_publication": "2026-12-06"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=ydT6l_TeA_o",
+      "titre": "FINI LA QUEUE ? TESLA met fin au dernier stress de la recharge !",
+      "chaine": "TESLA Geek",
+      "langue": "fr",
+      "mot_cle": "général",
+      "id_video": "ydT6l_TeA_o",
+      "date_publication": "2026-12-05"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=vNzz9d9CUf8",
+      "titre": "Tesla et d'autres refusent les chaînes sur certains pneus: Attention au piège !",
+      "chaine": "Tesla Sympa",
+      "langue": "fr",
+      "mot_cle": "général",
+      "id_video": "vNzz9d9CUf8",
+      "date_publication": "2026-12-04"
     },
     {
       "url": "https://www.youtube.com/watch?v=81udMSUpW7s",
@@ -73,15 +100,6 @@
       "date_publication": "2026-11-22"
     },
     {
-      "url": "https://www.youtube.com/watch?v=3m55hN334ss",
-      "titre": "Tous mes accessoires Tesla après des mois d’utilisation !",
-      "chaine": "Tesla Sympa",
-      "langue": "fr",
-      "mot_cle": "général",
-      "id_video": "3m55hN334ss",
-      "date_publication": "2026-11-22"
-    },
-    {
       "url": "https://www.youtube.com/watch?v=GuuwR_Cu5bE",
       "titre": "Tesla FSD V15 : Reality View remplace Tesla Vision et c'est une révolution !",
       "chaine": "Tesla Astuces",
@@ -89,24 +107,6 @@
       "mot_cle": "général",
       "id_video": "GuuwR_Cu5bE",
       "date_publication": "2026-11-22"
-    },
-    {
-      "url": "https://www.youtube.com/watch?v=vukhohq5qMQ",
-      "titre": "MES 3 ACTUALITÉS avec ma TESLA MODEL Y JUNIPER (+ 1 bonus)",
-      "chaine": "TESLA En Aparté",
-      "langue": "fr",
-      "mot_cle": "Model Y",
-      "id_video": "vukhohq5qMQ",
-      "date_publication": "2026-11-22"
-    },
-    {
-      "url": "https://www.youtube.com/watch?v=24wZuFbwqTo",
-      "titre": "S3XY Gadgets pour Tesla : Black Friday, MAJ 6.11 & Conseils d'achat. Commander, S3XY Buttons, Dash..",
-      "chaine": "Thomas - Blog Tesla",
-      "langue": "fr",
-      "mot_cle": "général",
-      "id_video": "24wZuFbwqTo",
-      "date_publication": "2026-11-16"
     }
   ]
 }

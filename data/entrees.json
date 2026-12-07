@@ -1231,5 +1231,248 @@
     "contradictions": [
       "La carte de zone d’Austin et les surfaces chiffrées du lot restent en attente de vérification distincte ; seule la déclaration exacte d’Elon Musk est intégrée."
     ]
+  },
+  {
+    "id": "2026-12-01-fsd-ue-etsc-tcmv-15-decembre",
+    "titre": "FSD Europe : l'ETSC demande de différer l'autorisation européenne ; un vote est possible le 15 décembre",
+    "date_publication": "2026-12-01",
+    "date_verification": "2026-12-04",
+    "theme": "FSD",
+    "modeles": [
+      "Model 3",
+      "Model Y"
+    ],
+    "hardware": null,
+    "territoire": "Europe",
+    "resume": "Le 1er décembre, l'ETSC, organisation non gouvernementale de sécurité routière, demande aux États membres de ne pas autoriser le système à l'échelle de l'UE lors de la prochaine réunion du TCMV tant que les questions soulevées ne sont pas examinées publiquement. Le projet d'ordre du jour officiel du 24 novembre, point 4, prévoit le 15 décembre de 10 h 40 à 11 h 10 un nouvel examen du projet de décision sur Tesla Assisted Driving, avec vote possible. L'ETSC cite onze États ayant reconnu l'approbation néerlandaise, sans la France.",
+    "consequence": "Le vote n'est pas garanti ; ni autorisation européenne ni disponibilité en France n'est établie par ces documents.",
+    "statut": "Confirmé",
+    "alerte": true,
+    "fsd": {
+      "etape": "annonce"
+    },
+    "prix": null,
+    "sources": [
+      {
+        "role": "originale",
+        "nom": "Commission européenne — projet d'ordre du jour TCMV, 24 novembre 2026, point 4, p. 1",
+        "type": "autorité",
+        "url": "https://ec.europa.eu/transparency/comitology-register/core/api/integration/ers/556176/119538/1/attachment",
+        "date": "2026-11-24",
+        "interet_commercial": "non",
+        "accessible": true
+      },
+      {
+        "role": "complementaire",
+        "nom": "ETSC — Q&A du 1er décembre 2026 (ONG spécialisée, non institution de l'UE)",
+        "type": "média spécialisé",
+        "url": "https://etsc.eu/qa-eu-approval-of-tesla-assisted-driving-formerly-tesla-fsd/",
+        "date": "2026-12-01",
+        "interet_commercial": "non",
+        "accessible": true
+      }
+    ],
+    "contradictions": [
+      "Complément nouveau et vérifié à l'annonce Reuters du 25/11 : projet officiel et prise de position ETSC, non un résultat de vote."
+    ]
+  },
+  {
+    "id": "2026-12-03-fsd-europe-tesla-25-pour-cent-pays",
+    "titre": "FSD : Tesla affirme une disponibilité dans 25 % des pays européens et 1,7 million de clients FSD Supervised",
+    "date_publication": "2026-12-03",
+    "date_verification": "2026-12-04",
+    "theme": "FSD",
+    "modeles": [],
+    "hardware": null,
+    "territoire": "Europe",
+    "resume": "Le 3 décembre, Tesla a déclaré sur son compte officiel que le FSD était disponible dans 25 % des pays d'Europe. Dans un autre message, Tesla affirme que 1,7 million de clients ont payé ou souscrit au FSD Supervised. Ces chiffres sont des déclarations de l'entreprise et non des mesures indépendantes.",
+    "consequence": "Non vérifié pour la France : aucun pays n'est nommé et ces messages ne constituent pas une homologation française.",
+    "statut": "Confirmé",
+    "alerte": false,
+    "fsd": {
+      "etape": "annonce"
+    },
+    "prix": null,
+    "sources": [
+      {
+        "role": "originale",
+        "nom": "@Tesla sur X",
+        "type": "réseau social",
+        "url": "https://x.com/Tesla/status/2128603889348030790",
+        "date": "2026-12-03",
+        "interet_commercial": "oui",
+        "accessible": true,
+        "id_post": "2128603889348030790",
+        "auteur": "@Tesla",
+        "statut_verifie": "oui (verified=true, verified_type=business, lu via l'API X)",
+        "heure_publication": "2026-12-03T22:34:49+01:00",
+        "texte_exact": "In Europe, FSD is now available in 25% of countries, saving lives & giving people time back"
+      },
+      {
+        "role": "complementaire",
+        "nom": "@Tesla sur X",
+        "type": "réseau social",
+        "url": "https://x.com/Tesla/status/2128603463282294943",
+        "date": "2026-12-03",
+        "interet_commercial": "oui",
+        "accessible": true,
+        "id_post": "2128603463282294943",
+        "auteur": "@Tesla",
+        "statut_verifie": "oui (verified=true, verified_type=business, lu via l'API X)",
+        "heure_publication": "2026-12-03T22:33:07+01:00",
+        "texte_exact": "There are now 1.7 million customers who’ve paid for or are subscribed to FSD Supervised\n\n3/4 buyers in our most mature market (North America) opt in at purchase, and that was before v15 https://t.co/PoPEjNKvBb"
+      }
+    ],
+    "contradictions": [
+      "Aucune statistique de sécurité ni calendrier de déploiement déduit des messages."
+    ]
+  },
+  {
+    "id": "2026-12-03-cybercab-1000-texas-robotaxi-8-villes",
+    "titre": "Cybercab : Tesla revendique plus de 1 000 véhicules au Texas et un service Robotaxi dans huit villes",
+    "date_publication": "2026-12-03",
+    "date_verification": "2026-12-04",
+    "theme": "Cybercab",
+    "modeles": [],
+    "hardware": null,
+    "territoire": "International (États-Unis)",
+    "resume": "Tesla a déclaré le 3 décembre qu'il y avait plus de 1 000 Cybercab au Texas et que sa flotte avait parcouru plus de 10 millions de miles autonomes. Le même message revendique un service Robotaxi dans huit villes américaines. Ces chiffres et la disponibilité effective ne sont pas vérifiés indépendamment.",
+    "consequence": "Non vérifié pour la France.",
+    "statut": "Annoncé, déploiement à vérifier",
+    "alerte": false,
+    "fsd": null,
+    "prix": null,
+    "sources": [
+      {
+        "role": "originale",
+        "nom": "@Tesla sur X",
+        "type": "réseau social",
+        "url": "https://x.com/Tesla/status/2128604219531989330",
+        "date": "2026-12-03",
+        "interet_commercial": "oui",
+        "accessible": true,
+        "id_post": "2128604219531989330",
+        "auteur": "@Tesla",
+        "statut_verifie": "oui (verified=true, verified_type=business, lu via l'API X)",
+        "heure_publication": "2026-12-03T22:36:08+01:00",
+        "texte_exact": "There are now over 1,000 Cybercabs in Texas\n\nAnd our entire fleet has driven over 10 million autonomous miles\n\nRobotaxi brings freedom to travel for everyone in 8 cities today: Austin, Dallas, Houston, San Antonio, Fort Worth, Miami, Tampa, Orlando\n\nComing next: Las Vegas, Jacksonville, Phoenix"
+      }
+    ],
+    "contradictions": [
+      "Déclaration de Tesla uniquement ; ne pas assimiler le nombre de véhicules à des livraisons à des particuliers, ni déduire une disponibilité générale."
+    ]
+  },
+  {
+    "id": "2026-12-04-fsd-france-vote-favorable-tabarot-15-decembre",
+    "titre": "FSD : la France annonce un vote favorable à l'autorisation européenne le 15 décembre",
+    "date_publication": "2026-12-04",
+    "date_verification": "2026-12-05",
+    "theme": "FSD",
+    "modeles": [],
+    "hardware": null,
+    "territoire": "France",
+    "resume": "Le 4 décembre, le ministre des Transports Philippe Tabarot a annoncé que la France soutiendrait le déploiement européen de la conduite assistée Tesla lors du vote prévu le 15 décembre. Il explique cette position par les essais sur route, les adaptations techniques et les garanties obtenues de Tesla. Le conducteur doit rester attentif et pouvoir reprendre le contrôle à tout moment.",
+    "consequence": "Il s'agit d'une position politique française, pas d'une autorisation européenne acquise. Le ministre conditionne le déploiement en France à un vote européen favorable ; aucune date de mise à disposition effective ni liste de modèles compatibles n'est établie.",
+    "statut": "Confirmé",
+    "alerte": true,
+    "fsd": {
+      "etape": "position politique"
+    },
+    "prix": null,
+    "sources": [
+      {
+        "role": "originale",
+        "nom": "Philippe Tabarot — publication officielle sur LinkedIn, ouverte le 05/12",
+        "type": "autorité",
+        "url": "https://fr.linkedin.com/posts/philippe-tabarot-51b45497_nouvelle-importante-pour-linnovation-dans-activity-7534578941945102336-RXcU",
+        "date": null,
+        "interet_commercial": "non",
+        "accessible": true
+      },
+      {
+        "role": "reprise",
+        "nom": "AFP via Boursorama, 4 décembre 2026 à 16h38",
+        "type": "presse",
+        "url": "https://www.boursorama.com/bourse/actualites/la-france-favorable-au-systeme-de-conduite-assistee-de-tesla-en-europe-63b576f223812b80e06f6117c8d0c456",
+        "date": "2026-12-04",
+        "interet_commercial": "non",
+        "accessible": true
+      }
+    ],
+    "contradictions": [
+      "La date de l'annonce du 4 décembre est recoupée par AFP/Reuters et le lot Grok ; le post LinkedIn est directement lisible mais son horodatage absolu n'est pas affiché. Communiqué ministériel direct non rouvert aujourd'hui ; ne pas reprendre les détails techniques absents de la publication directement lue. Le vote peut encore être reporté."
+    ]
+  },
+  {
+    "id": "2026-12-04-fsd-chine-assisted-driving-mise-a-jour",
+    "titre": "Chine : Tesla précise les modèles éligibles à sa conduite assistée et un délai estimatif d'activation",
+    "date_publication": "2026-12-04",
+    "date_verification": "2026-12-05",
+    "theme": "FSD",
+    "modeles": [
+      "Model 3",
+      "Model Y"
+    ],
+    "hardware": null,
+    "territoire": "International (Chine)",
+    "resume": "Dans sa page d'assistance chinoise actualisée le 4 décembre, Tesla énumère dix variantes éligibles à son forfait de conduite assistée, dont plusieurs Model 3 et Model Y. Tesla estime la préparation de l'activation à deux à six semaines après livraison et achat du forfait, délai susceptible de s'allonger. Le constructeur exige la supervision du conducteur.",
+    "consequence": "Non vérifié pour la France ; aucune approbation réglementaire générale ni déploiement effectif sur tous les véhicules éligibles ne sont établis par cette page.",
+    "statut": "Annoncé, déploiement à vérifier",
+    "alerte": false,
+    "fsd": {
+      "etape": "annonce"
+    },
+    "prix": null,
+    "sources": [
+      {
+        "role": "originale",
+        "nom": "Tesla Chine — page d'assistance Tesla Assisted Driving, mise à jour 04/12/2026",
+        "type": "Tesla",
+        "url": "https://www.tesla.cn/support/tesla-assisted-driving",
+        "date": "2026-12-04",
+        "interet_commercial": "oui",
+        "accessible": true
+      }
+    ],
+    "contradictions": [
+      "Aucun prix chinois ni date garantie repris. La liste officielle de dix variantes comprend aussi Model S et X ; pas de déduction sur les versions françaises."
+    ]
+  },
+  {
+    "id": "2026-12-04-fsd-europe-teslaeurope-approbation-ue-possible",
+    "titre": "Tesla Europe indique que ses adaptations rendent possible une approbation européenne du FSD",
+    "date_publication": "2026-12-04",
+    "date_verification": "2026-12-06",
+    "theme": "FSD",
+    "modeles": [],
+    "hardware": null,
+    "territoire": "Europe",
+    "resume": "Le 4 décembre à 09 h 17 (Paris), Tesla Europe a déclaré que des adaptations récentes visaient à satisfaire les exigences restantes des pays, rendant possible une approbation dans l'UE. Tesla affirme également que son système est plus de trois fois plus sûr que la conduite manuelle, sur 226 millions de kilomètres dans 12 pays de l'UE. Ces chiffres sont des déclarations de Tesla, non des résultats validés indépendamment.",
+    "consequence": "Aucune autorisation européenne ni date de déploiement en France n'est acquise ; le post ne cite pas la France.",
+    "statut": "Annoncé, déploiement à vérifier",
+    "alerte": false,
+    "fsd": {
+      "etape": "annonce"
+    },
+    "prix": null,
+    "sources": [
+      {
+        "role": "originale",
+        "nom": "@teslaeurope sur X (Tesla Europe, Middle East & Africa)",
+        "type": "réseau social",
+        "url": "https://x.com/teslaeurope/status/2128765632338354667",
+        "date": "2026-12-04",
+        "interet_commercial": "oui",
+        "accessible": true,
+        "id_post": "2128765632338354667",
+        "auteur": "@teslaeurope",
+        "statut_verifie": "oui (compte vérifié, type business)",
+        "heure_publication": "2026-12-04T09:17:31+01:00",
+        "texte_exact": "Since April, FSD has been over 3x safer than manual driving – across 226 million kilometers in 12 EU countries\n\nRecent design updates were made to meet remaining country requirements, making EU-wide approval possible \n\nWe hope Tesla Assisted Driving can reach all of EU soon 🇪🇺 https://t.co/8CwhYZkVoU"
+      }
+    ],
+    "contradictions": [
+      "Chiffres attribués à Tesla, non vérifiés indépendamment. Le champ citation du lot du 05/12 est recopié sans modification dans texte_exact ; audit Claude du 05/12 atteste son intégralité verbatim. Le post ne confirme aucune autorisation."
+    ]
   }
 ]
