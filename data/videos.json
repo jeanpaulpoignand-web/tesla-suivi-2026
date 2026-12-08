@@ -1,6 +1,24 @@
 {
   "videos": [
     {
+      "url": "https://www.youtube.com/watch?v=qFSSW4rB45w",
+      "titre": "Quelques astuces Tesla pour bien débuter",
+      "chaine": "Tesla Burger",
+      "langue": "fr",
+      "mot_cle": "général",
+      "id_video": "qFSSW4rB45w",
+      "date_publication": "2026-12-07"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=-dLwfMPd8Gk",
+      "titre": "FSD Tesla : la France votera OUI ! Et la suite? la V15? Le HW3? Ne tardez pas à commander !",
+      "chaine": "TESLA Geek",
+      "langue": "fr",
+      "mot_cle": "général",
+      "id_video": "-dLwfMPd8Gk",
+      "date_publication": "2026-12-07"
+    },
+    {
       "url": "https://www.youtube.com/watch?v=I6-EcSP7gCQ",
       "titre": "TESLA MODEL 3 & Y : UN HUB USB COMPLET À MOINS DE 40 € !",
       "chaine": "Yoann en VE ⚡️",
@@ -89,24 +107,6 @@
       "mot_cle": "Model Y",
       "id_video": "JZmQtCyyRAw",
       "date_publication": "2026-11-24"
-    },
-    {
-      "url": "https://www.youtube.com/watch?v=DSv58lf4SL8",
-      "titre": "Tesla's BIG Update is Here and It's WILD!",
-      "chaine": "Robert Rosenfeld",
-      "langue": "fr",
-      "mot_cle": "général",
-      "id_video": "DSv58lf4SL8",
-      "date_publication": "2026-11-22"
-    },
-    {
-      "url": "https://www.youtube.com/watch?v=GuuwR_Cu5bE",
-      "titre": "Tesla FSD V15 : Reality View remplace Tesla Vision et c'est une révolution !",
-      "chaine": "Tesla Astuces",
-      "langue": "fr",
-      "mot_cle": "général",
-      "id_video": "GuuwR_Cu5bE",
-      "date_publication": "2026-11-22"
     }
   ]
 }

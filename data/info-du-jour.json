@@ -53,6 +53,15 @@
       "source_nom": "@Tesla sur X — lecture Grok",
       "source_url": "https://x.com/Tesla/status/2128604219531989330",
       "source_heure": "22:36"
+    },
+    {
+      "date": "2026-12-08",
+      "rubrique": "Prix France",
+      "statut": "Confirmé",
+      "texte": "Lors des lectures du configurateur Tesla France des 5 au 8 décembre, le bonus de reprise de 3 000 € de la Model 3 Propulsion n'était plus affiché. Le bonus de 4 000 € du Model Y Propulsion reste affiché ; vérifiez les conditions sur le configurateur avant toute décision.",
+      "source_nom": "Tesla France — configurateur Model 3 (lecture Grok)",
+      "source_url": "https://www.tesla.com/fr_fr/model3/design",
+      "source_heure": "07:21"
     }
   ]
 }
