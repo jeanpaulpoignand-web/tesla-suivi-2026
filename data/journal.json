@@ -341,5 +341,25 @@
     "nouveautes": true,
     "entrees_ajoutees": 6,
     "message": "Vidéos conforme (12, copie exacte Make) ; actualités conforme (6 rattrapages PR39 documentés, aucune nouveauté admissible du 07/12 : source X Tesla Asia incomplète, SpaceX hors périmètre) ; information du jour conforme (rattrapage 04/12, pas de nouveau candidat complet) ; prix non vérifié (prix TTC financement et bas de page non comparables au catalogue ; aides M3 non lues, bonus non affiché ≠ suppression) ; LOA conforme (lundi, annexe hebdomadaire V2 Besançon : 36/400 455 €, 36/5830 300 €, 60/400 526 € ; totaux lus) ; occasion inchangé (hors fenêtre, ancien relevé 27/10) ; marché conforme (5 lignes rattrapage non publiées, preuves PFA du 04/12, calculs et clés vérifiés) ; journal rattrapage 04–06/12, doublon historique conservé ; aucune fusion effectuée."
+  },
+  {
+    "date_execution": "2026-12-08T08:51:15+01:00",
+    "resultat": "succes",
+    "lot_id": "2026-12-08_Grok_Veille_Tesla-suivi_V1",
+    "lot_type": "quotidien",
+    "lot_presse_id": "2026-12-08_Grok_Veille-presse_Tesla-suivi_V1",
+    "nouveautes": true,
+    "entrees_ajoutees": 0,
+    "message": "Vidéos conforme (12, copie exacte Make) ; actualités inchangé (deux candidats SpaceX hors 3b, aucun article presse admissible) ; information du jour conforme (prix prioritaire : bonus M3 non affiché, lecture 08/12) ; prix conforme (correctif Claude du 07/12 revalidé le 08/12, relevé partiel historique ajouté, absence d’affichage et non suppression définitive, catalogue non comparé) ; LOA inchangé (mardi, 07/12 publié) ; occasion inchangé (hors fenêtre, ancien relevé 27/10) ; marché inchangé (32 lignes, novembre déjà sur main après PR40) ; journal conforme ; aucune fusion effectuée."
+  },
+  {
+    "date_execution": "2026-12-09T08:54:06+01:00",
+    "resultat": "succes",
+    "lot_id": "2026-12-09_Grok_Veille_Tesla-suivi_V1",
+    "lot_type": "quotidien",
+    "lot_presse_id": "2026-12-09_Grok_Veille-presse_Tesla-suivi_V1",
+    "nouveautes": true,
+    "entrees_ajoutees": 0,
+    "message": "Vidéos conforme (12, copie exacte Make) ; actualités non vérifié (Holiday Release : id daté du 09 au lieu du 08, id_post et texte_exact absents, citation partielle ; presse sans ajout) ; information du jour conforme (rattrapage 08/12 de PR41 auditée GO mais non fusionnée, aucun nouvel encart) ; prix conforme (correctif PR41 repris à l’identique, bonus M3 non affiché confirmé par Grok le 09/12, autres valeurs non comparables au catalogue ; CEE M3 à confirmer) ; LOA inchangé (mercredi, mêmes trois montants simulateur) ; occasion inchangé (relevé 27/10, hors fenêtre) ; marché inchangé (32 lignes sur main, novembre publié) ; journal conforme (08/12 repris à l’identique) ; aucune fusion effectuée."
   }
 ]
