@@ -1,22 +1,31 @@
 {
   "videos": [
     {
-      "url": "https://www.youtube.com/watch?v=I6-EcSP7gCQ",
-      "titre": "TESLA MODEL 3 & Y : UN HUB USB COMPLET À MOINS DE 40 € !",
-      "chaine": "Yoann en VE ⚡️",
-      "langue": "fr",
-      "mot_cle": "Model 3",
-      "id_video": "I6-EcSP7gCQ",
-      "date_publication": "2026-12-06"
-    },
-    {
-      "url": "https://www.youtube.com/watch?v=Ylv_bglJQb8",
-      "titre": "TESLA : des sièges défectueux sur des voitures neuves, la marque intervient !",
+      "url": "https://www.youtube.com/watch?v=_cKGxMqfGYI",
+      "titre": "LA FIN DES VOITURES CHEZ TESLA ?",
       "chaine": "Yoann en VE ⚡️",
       "langue": "fr",
       "mot_cle": "général",
-      "id_video": "Ylv_bglJQb8",
-      "date_publication": "2026-12-06"
+      "id_video": "_cKGxMqfGYI",
+      "date_publication": "2026-12-08"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=qFSSW4rB45w",
+      "titre": "Quelques astuces Tesla pour bien débuter",
+      "chaine": "Tesla Burger",
+      "langue": "fr",
+      "mot_cle": "général",
+      "id_video": "qFSSW4rB45w",
+      "date_publication": "2026-12-07"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=-dLwfMPd8Gk",
+      "titre": "FSD Tesla : la France votera OUI ! Et la suite? la V15? Le HW3? Ne tardez pas à commander !",
+      "chaine": "TESLA Geek",
+      "langue": "fr",
+      "mot_cle": "général",
+      "id_video": "-dLwfMPd8Gk",
+      "date_publication": "2026-12-07"
     },
     {
       "url": "https://www.youtube.com/watch?v=ZM5lBdaPEyo",
@@ -44,15 +53,6 @@
       "mot_cle": "général",
       "id_video": "vNzz9d9CUf8",
       "date_publication": "2026-12-04"
-    },
-    {
-      "url": "https://www.youtube.com/watch?v=81udMSUpW7s",
-      "titre": "Mise à jour Tesla : Une bonne surprise !",
-      "chaine": "The Choucroute Garage",
-      "langue": "fr",
-      "mot_cle": "général",
-      "id_video": "81udMSUpW7s",
-      "date_publication": "2026-11-30"
     },
     {
       "url": "https://www.youtube.com/watch?v=IoiW3NHDUJc",
