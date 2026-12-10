@@ -1,13 +1,40 @@
 {
   "videos": [
     {
-      "url": "https://www.youtube.com/watch?v=_cKGxMqfGYI",
-      "titre": "LA FIN DES VOITURES CHEZ TESLA ?",
+      "url": "https://www.youtube.com/watch?v=83BiWY2B4E0",
+      "titre": "MISE À JOUR DE NOËL TESLA 2026 : TOUTES LES NOUVEAUTÉS !",
+      "chaine": "Tesla Astuces",
+      "langue": "fr",
+      "mot_cle": "général",
+      "id_video": "83BiWY2B4E0",
+      "date_publication": "2026-12-09"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=VJn-LJNPbmQ",
+      "titre": "TESLA : LE RESPONSABLE DES BATTERIES 4680 S’EN VA ! QUE SE PASSE-T-IL ?",
       "chaine": "Yoann en VE ⚡️",
       "langue": "fr",
       "mot_cle": "général",
-      "id_video": "_cKGxMqfGYI",
-      "date_publication": "2026-12-08"
+      "id_video": "VJn-LJNPbmQ",
+      "date_publication": "2026-12-09"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=30awdVwVd34",
+      "titre": "Enfin ! TESLA ajoute le pré-conditionnement MANUEL de ses batteries ! Démonstration avec la maj",
+      "chaine": "TESLA Geek",
+      "langue": "fr",
+      "mot_cle": "général",
+      "id_video": "30awdVwVd34",
+      "date_publication": "2026-12-09"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=iPOd__P6Tm0",
+      "titre": "TESLA DÉVOILE SA MISE À JOUR DE NOËL 2026 : TOUTES LES NOUVEAUTÉS !",
+      "chaine": "Yoann en VE ⚡️",
+      "langue": "fr",
+      "mot_cle": "général",
+      "id_video": "iPOd__P6Tm0",
+      "date_publication": "2026-12-09"
     },
     {
       "url": "https://www.youtube.com/watch?v=qFSSW4rB45w",
@@ -35,15 +62,6 @@
       "mot_cle": "général",
       "id_video": "ZM5lBdaPEyo",
       "date_publication": "2026-12-06"
-    },
-    {
-      "url": "https://www.youtube.com/watch?v=ydT6l_TeA_o",
-      "titre": "FINI LA QUEUE ? TESLA met fin au dernier stress de la recharge !",
-      "chaine": "TESLA Geek",
-      "langue": "fr",
-      "mot_cle": "général",
-      "id_video": "ydT6l_TeA_o",
-      "date_publication": "2026-12-05"
     },
     {
       "url": "https://www.youtube.com/watch?v=vNzz9d9CUf8",
@@ -89,24 +107,6 @@
       "mot_cle": "Model Y",
       "id_video": "JZmQtCyyRAw",
       "date_publication": "2026-11-24"
-    },
-    {
-      "url": "https://www.youtube.com/watch?v=DSv58lf4SL8",
-      "titre": "Tesla's BIG Update is Here and It's WILD!",
-      "chaine": "Robert Rosenfeld",
-      "langue": "fr",
-      "mot_cle": "général",
-      "id_video": "DSv58lf4SL8",
-      "date_publication": "2026-11-22"
-    },
-    {
-      "url": "https://www.youtube.com/watch?v=GuuwR_Cu5bE",
-      "titre": "Tesla FSD V15 : Reality View remplace Tesla Vision et c'est une révolution !",
-      "chaine": "Tesla Astuces",
-      "langue": "fr",
-      "mot_cle": "général",
-      "id_video": "GuuwR_Cu5bE",
-      "date_publication": "2026-11-22"
     }
   ]
 }
