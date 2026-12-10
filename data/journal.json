@@ -361,5 +361,15 @@
     "nouveautes": true,
     "entrees_ajoutees": 0,
     "message": "Vidéos conforme (12, copie exacte Make) ; actualités non vérifié (Holiday Release : id daté du 09 au lieu du 08, id_post et texte_exact absents, citation partielle ; presse sans ajout) ; information du jour conforme (rattrapage 08/12 de PR41 auditée GO mais non fusionnée, aucun nouvel encart) ; prix conforme (correctif PR41 repris à l’identique, bonus M3 non affiché confirmé par Grok le 09/12, autres valeurs non comparables au catalogue ; CEE M3 à confirmer) ; LOA inchangé (mercredi, mêmes trois montants simulateur) ; occasion inchangé (relevé 27/10, hors fenêtre) ; marché inchangé (32 lignes sur main, novembre publié) ; journal conforme (08/12 repris à l’identique) ; aucune fusion effectuée."
+  },
+  {
+    "date_execution": "2026-12-10T08:53:13+01:00",
+    "resultat": "succes",
+    "lot_id": "2026-12-10_Grok_Veille_Tesla-suivi_V1",
+    "lot_type": "quotidien",
+    "lot_presse_id": "2026-12-10_Grok_Veille-presse_Tesla-suivi_V1",
+    "nouveautes": false,
+    "entrees_ajoutees": 0,
+    "message": "Vidéos conforme (12, copie exacte Make) ; actualités non vérifié (deux candidats : Holiday Release et recopie écran, sources primaires insuffisantes, identifiants datés du lot ; presse sans ajout admissible) ; information du jour inchangé (aucune annonce admissible) ; prix non vérifié pour relevé complet (CEE Model 3 -400 € relue, montant déjà présent ; bonus M3 non affiché, correctif PR42 fusionné ; catalogue M3 36 990 € lu, MY base comptant/LOA non comparable, six autres versions non relues ; aucun nouveau relevé pour ne pas reporter artificiellement les prix) ; LOA inchangé (jeudi, pas d'annexe) ; occasion inchangé (hors fenêtre, ancien relevé 27/10) ; marché inchangé (novembre sur main, 32 lignes) ; journal conforme (aucun rattrapage supplémentaire, ancien doublon conservé) ; aucune fusion effectuée."
   }
 ]
