@@ -371,5 +371,15 @@
     "nouveautes": false,
     "entrees_ajoutees": 0,
     "message": "Vidéos conforme (12, copie exacte Make) ; actualités non vérifié (deux candidats : Holiday Release et recopie écran, sources primaires insuffisantes, identifiants datés du lot ; presse sans ajout admissible) ; information du jour inchangé (aucune annonce admissible) ; prix non vérifié pour relevé complet (CEE Model 3 -400 € relue, montant déjà présent ; bonus M3 non affiché, correctif PR42 fusionné ; catalogue M3 36 990 € lu, MY base comptant/LOA non comparable, six autres versions non relues ; aucun nouveau relevé pour ne pas reporter artificiellement les prix) ; LOA inchangé (jeudi, pas d'annexe) ; occasion inchangé (hors fenêtre, ancien relevé 27/10) ; marché inchangé (novembre sur main, 32 lignes) ; journal conforme (aucun rattrapage supplémentaire, ancien doublon conservé) ; aucune fusion effectuée."
+  },
+  {
+    "date_execution": "2026-12-11T08:49:21+01:00",
+    "resultat": "succes",
+    "lot_id": "2026-12-11_Grok_Veille_Tesla-suivi_V1",
+    "lot_type": "quotidien",
+    "lot_presse_id": "2026-12-11_Grok_Veille-presse_Tesla-suivi_V1",
+    "nouveautes": true,
+    "entrees_ajoutees": 1,
+    "message": "Vidéos inchangé (12, copie exacte identique à main) ; actualités conforme (Cybercab Miami : disponibilité limitée confirmée par FAQ Tesla directement relue, date recoupée ; heure et tarif exclus, presse sans ajout) ; information du jour non vérifié (heure primaire de publication non lue, pas de citation X V3) ; prix non vérifié (lecture partielle, CEE M3 non relue, comptant/LOA non comparables au catalogue, aucun écart monétaire fiable) ; LOA inchangé (vendredi, sans annexe) ; occasion inchangé (hors fenêtre, ancien relevé 27/10, 45 jours) ; marché inchangé (32 lignes sur main, novembre publié) ; journal conforme (aucun rattrapage supplémentaire, ancien doublon conservé) ; aucune fusion effectuée."
   }
 ]
