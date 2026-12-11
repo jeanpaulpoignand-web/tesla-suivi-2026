@@ -1474,5 +1474,53 @@
     "contradictions": [
       "Chiffres attribués à Tesla, non vérifiés indépendamment. Le champ citation du lot du 05/12 est recopié sans modification dans texte_exact ; audit Claude du 05/12 atteste son intégralité verbatim. Le post ne confirme aucune autorisation."
     ]
+  },
+  {
+    "id": "2026-12-10-cybercab-miami-ouverture-public",
+    "titre": "Cybercab : Tesla confirme des trajets disponibles dans certaines zones de Miami",
+    "date_publication": "2026-12-10",
+    "date_verification": "2026-12-11",
+    "theme": "Cybercab",
+    "modeles": [],
+    "hardware": null,
+    "territoire": "International (États-Unis)",
+    "resume": "La FAQ officielle Cybercab de Tesla, relue le 11 décembre, indique que les trajets en Cybercab sont disponibles dans des zones limitées de Miami, ainsi qu'à Austin et Dallas. L'ouverture à Miami le 10 décembre est rapportée par la presse et concorde avec le titre daté du 10 décembre de la vidéo publiée par Tesla. Le service Robotaxi en Model Y existait déjà à Miami.",
+    "consequence": "Non vérifié pour la France. Aucun effet établi sur les offres Model 3 et Model Y en France.",
+    "statut": "Confirmé",
+    "alerte": false,
+    "fsd": null,
+    "prix": null,
+    "sources": [
+      {
+        "role": "originale",
+        "nom": "Tesla Support — Cybercab Frequently Asked Questions (FAQ relue le 11/12/2026)",
+        "type": "Tesla",
+        "url": "https://www.tesla.com/support/robotaxi/cybercab?trk=article-ssr-frontend-pulse_little-text-block",
+        "date": null,
+        "interet_commercial": "oui",
+        "accessible": true
+      },
+      {
+        "role": "complementaire",
+        "nom": "Tesla, vidéo « Cybercab has launched in Miami » (titre et date indexés, vidéo non visionnée)",
+        "type": "Tesla",
+        "url": "https://www.youtube.com/watch?v=ReU-yZ01OZo",
+        "date": "2026-12-10",
+        "interet_commercial": "oui",
+        "accessible": false
+      },
+      {
+        "role": "reprise",
+        "nom": "The Electric Standard — annonce et lancement du 10 décembre",
+        "type": "média spécialisé",
+        "url": "https://theelectricstandard.ca/news/tesla-cybercab-rides-miami-launch",
+        "date": "2026-12-10",
+        "interet_commercial": "inconnu",
+        "accessible": true
+      }
+    ],
+    "contradictions": [
+      "La FAQ officielle confirme des zones limitées, sans heure ni date de publication affichées. Les posts @robotaxi sur X n'ont pas été lus directement ni attestés avec les métadonnées V3 par Grok ; le tarif de 5 $ et l'heure de lancement ne sont pas repris comme faits confirmés. La vidéo Tesla n'a pas été visionnée."
+    ]
   }
 ]

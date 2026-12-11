@@ -188,5 +188,20 @@
     },
     "motif": "Rattrapage lot Grok 05/12 encore <48 h ; citation officielle intégrale attestée par Claude le 05/12, copiée sans modification ; aucune approbation acquise.",
     "source_url": "https://x.com/teslaeurope/status/2128765632338354667"
+  },
+  {
+    "date": "2026-12-11",
+    "id_entree": "2026-12-10-cybercab-miami-ouverture-public",
+    "type": "ajout",
+    "champs_modifies": [
+      "nouvelle_entree"
+    ],
+    "ancienne_valeur": null,
+    "nouvelle_valeur": {
+      "titre": "Cybercab : Tesla confirme des trajets disponibles dans certaines zones de Miami",
+      "statut": "Confirmé"
+    },
+    "motif": "Lot quotidien Grok du 11/12/2026 ; disponibilité limitée vérifiée directement dans la FAQ Tesla Support ; date du fait recoupée avec le titre daté de la vidéo Tesla et la presse lue. Tarif et heure non retenus ; audit indépendant requis.",
+    "source_url": "https://www.tesla.com/support/robotaxi/cybercab?trk=article-ssr-frontend-pulse_little-text-block"
   }
 ]
