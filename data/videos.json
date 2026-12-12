@@ -1,6 +1,33 @@
 {
   "videos": [
     {
+      "url": "https://www.youtube.com/watch?v=jBjjTDBLZAA",
+      "titre": "MAJ TESLA Noël 2026 : découvrez toutes les nouveautés !",
+      "chaine": "TESLA Geek",
+      "langue": "fr",
+      "mot_cle": "général",
+      "id_video": "jBjjTDBLZAA",
+      "date_publication": "2026-12-11"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=Ax-ebyRMTXc",
+      "titre": "TESLA : Incroyable ! Les anciennes Model S et X retrouvent une seconde jeunesse !",
+      "chaine": "The Choucroute Garage",
+      "langue": "fr",
+      "mot_cle": "général",
+      "id_video": "Ax-ebyRMTXc",
+      "date_publication": "2026-12-11"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=HgdbK_78GjQ",
+      "titre": "Tesla : ENFIN le Préconditionnement Manuel de la Batterie... et l'Application fait Peau Neuve !",
+      "chaine": "Juste Tomy",
+      "langue": "fr",
+      "mot_cle": "général",
+      "id_video": "HgdbK_78GjQ",
+      "date_publication": "2026-12-11"
+    },
+    {
       "url": "https://www.youtube.com/watch?v=83BiWY2B4E0",
       "titre": "MISE À JOUR DE NOËL TESLA 2026 : TOUTES LES NOUVEAUTÉS !",
       "chaine": "Tesla Astuces",
@@ -28,30 +55,12 @@
       "date_publication": "2026-12-09"
     },
     {
-      "url": "https://www.youtube.com/watch?v=iPOd__P6Tm0",
-      "titre": "TESLA DÉVOILE SA MISE À JOUR DE NOËL 2026 : TOUTES LES NOUVEAUTÉS !",
-      "chaine": "Yoann en VE ⚡️",
-      "langue": "fr",
-      "mot_cle": "général",
-      "id_video": "iPOd__P6Tm0",
-      "date_publication": "2026-12-09"
-    },
-    {
       "url": "https://www.youtube.com/watch?v=qFSSW4rB45w",
       "titre": "Quelques astuces Tesla pour bien débuter",
       "chaine": "Tesla Burger",
       "langue": "fr",
       "mot_cle": "général",
       "id_video": "qFSSW4rB45w",
-      "date_publication": "2026-12-07"
-    },
-    {
-      "url": "https://www.youtube.com/watch?v=-dLwfMPd8Gk",
-      "titre": "FSD Tesla : la France votera OUI ! Et la suite? la V15? Le HW3? Ne tardez pas à commander !",
-      "chaine": "TESLA Geek",
-      "langue": "fr",
-      "mot_cle": "général",
-      "id_video": "-dLwfMPd8Gk",
       "date_publication": "2026-12-07"
     },
     {
@@ -98,15 +107,6 @@
       "mot_cle": "général",
       "id_video": "Lpaf6f_axf4",
       "date_publication": "2026-11-27"
-    },
-    {
-      "url": "https://www.youtube.com/watch?v=JZmQtCyyRAw",
-      "titre": "Tesla FSD V15 - Reality View : La Model Y en Mode GTA 6 !",
-      "chaine": "Juste Tomy",
-      "langue": "fr",
-      "mot_cle": "Model Y",
-      "id_video": "JZmQtCyyRAw",
-      "date_publication": "2026-11-24"
     }
   ]
 }
