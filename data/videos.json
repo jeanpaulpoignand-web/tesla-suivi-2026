@@ -1,21 +1,75 @@
 {
   "videos": [
     {
+      "url": "https://www.youtube.com/watch?v=e8A3Ovo3mzs",
+      "titre": "TESLA MODEL Y STANDARD – Une vraie console centrale avec T-Launch !",
+      "chaine": "Yoann en VE ⚡️",
+      "langue": "fr",
+      "mot_cle": "Model Y",
+      "id_video": "e8A3Ovo3mzs",
+      "date_publication": "2026-12-13"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=y8qGY-o7nTI",
+      "titre": "Enfin un vrai confort dans ma Tesla : Test du coussin de nuque JOWUA",
+      "chaine": "TESLA En Aparté",
+      "langue": "fr",
+      "mot_cle": "général",
+      "id_video": "y8qGY-o7nTI",
+      "date_publication": "2026-12-13"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=7JHeDHX9vow",
+      "titre": "Spoiler Carbone Hansshow vs Tesla : Le test sur Model Y",
+      "chaine": "Thomas - Blog Tesla",
+      "langue": "fr",
+      "mot_cle": "Model Y",
+      "id_video": "7JHeDHX9vow",
+      "date_publication": "2026-12-12"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=5HrpmPanoCY",
+      "titre": "TESLA MODEL 3 & Y : EXPLOITEZ CET ESPACE PERDU SOUS VOTRE ÉCRAN !",
+      "chaine": "Yoann en VE ⚡️",
+      "langue": "fr",
+      "mot_cle": "Model 3",
+      "id_video": "5HrpmPanoCY",
+      "date_publication": "2026-12-12"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=jBjjTDBLZAA",
+      "titre": "MAJ TESLA Noël 2026 : découvrez toutes les nouveautés !",
+      "chaine": "TESLA Geek",
+      "langue": "fr",
+      "mot_cle": "général",
+      "id_video": "jBjjTDBLZAA",
+      "date_publication": "2026-12-11"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=Ax-ebyRMTXc",
+      "titre": "TESLA : Incroyable ! Les anciennes Model S et X retrouvent une seconde jeunesse !",
+      "chaine": "The Choucroute Garage",
+      "langue": "fr",
+      "mot_cle": "général",
+      "id_video": "Ax-ebyRMTXc",
+      "date_publication": "2026-12-11"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=HgdbK_78GjQ",
+      "titre": "Tesla : ENFIN le Préconditionnement Manuel de la Batterie... et l'Application fait Peau Neuve !",
+      "chaine": "Juste Tomy",
+      "langue": "fr",
+      "mot_cle": "général",
+      "id_video": "HgdbK_78GjQ",
+      "date_publication": "2026-12-11"
+    },
+    {
       "url": "https://www.youtube.com/watch?v=83BiWY2B4E0",
       "titre": "MISE À JOUR DE NOËL TESLA 2026 : TOUTES LES NOUVEAUTÉS !",
       "chaine": "Tesla Astuces",
       "langue": "fr",
       "mot_cle": "général",
       "id_video": "83BiWY2B4E0",
-      "date_publication": "2026-12-09"
-    },
-    {
-      "url": "https://www.youtube.com/watch?v=VJn-LJNPbmQ",
-      "titre": "TESLA : LE RESPONSABLE DES BATTERIES 4680 S’EN VA ! QUE SE PASSE-T-IL ?",
-      "chaine": "Yoann en VE ⚡️",
-      "langue": "fr",
-      "mot_cle": "général",
-      "id_video": "VJn-LJNPbmQ",
       "date_publication": "2026-12-09"
     },
     {
@@ -28,30 +82,12 @@
       "date_publication": "2026-12-09"
     },
     {
-      "url": "https://www.youtube.com/watch?v=iPOd__P6Tm0",
-      "titre": "TESLA DÉVOILE SA MISE À JOUR DE NOËL 2026 : TOUTES LES NOUVEAUTÉS !",
-      "chaine": "Yoann en VE ⚡️",
-      "langue": "fr",
-      "mot_cle": "général",
-      "id_video": "iPOd__P6Tm0",
-      "date_publication": "2026-12-09"
-    },
-    {
       "url": "https://www.youtube.com/watch?v=qFSSW4rB45w",
       "titre": "Quelques astuces Tesla pour bien débuter",
       "chaine": "Tesla Burger",
       "langue": "fr",
       "mot_cle": "général",
       "id_video": "qFSSW4rB45w",
-      "date_publication": "2026-12-07"
-    },
-    {
-      "url": "https://www.youtube.com/watch?v=-dLwfMPd8Gk",
-      "titre": "FSD Tesla : la France votera OUI ! Et la suite? la V15? Le HW3? Ne tardez pas à commander !",
-      "chaine": "TESLA Geek",
-      "langue": "fr",
-      "mot_cle": "général",
-      "id_video": "-dLwfMPd8Gk",
       "date_publication": "2026-12-07"
     },
     {
@@ -71,42 +107,6 @@
       "mot_cle": "général",
       "id_video": "vNzz9d9CUf8",
       "date_publication": "2026-12-04"
-    },
-    {
-      "url": "https://www.youtube.com/watch?v=IoiW3NHDUJc",
-      "titre": "25 astuces Tesla essentielles pour tous les propriétaires !",
-      "chaine": "Tesla Astuces",
-      "langue": "fr",
-      "mot_cle": "général",
-      "id_video": "IoiW3NHDUJc",
-      "date_publication": "2026-11-29"
-    },
-    {
-      "url": "https://www.youtube.com/watch?v=9PaypvTcORg",
-      "titre": "I Found The BEST Cyber Monday Deals For Tesla Owners!",
-      "chaine": "Robert Rosenfeld",
-      "langue": "fr",
-      "mot_cle": "général",
-      "id_video": "9PaypvTcORg",
-      "date_publication": "2026-11-27"
-    },
-    {
-      "url": "https://www.youtube.com/watch?v=Lpaf6f_axf4",
-      "titre": "Mise à jour TESLA 2026.44.1 : bien plus de nouveautés que Tesla ne l'annonce !",
-      "chaine": "Tesla Sympa",
-      "langue": "fr",
-      "mot_cle": "général",
-      "id_video": "Lpaf6f_axf4",
-      "date_publication": "2026-11-27"
-    },
-    {
-      "url": "https://www.youtube.com/watch?v=JZmQtCyyRAw",
-      "titre": "Tesla FSD V15 - Reality View : La Model Y en Mode GTA 6 !",
-      "chaine": "Juste Tomy",
-      "langue": "fr",
-      "mot_cle": "Model Y",
-      "id_video": "JZmQtCyyRAw",
-      "date_publication": "2026-11-24"
     }
   ]
 }
