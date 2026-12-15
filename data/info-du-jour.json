@@ -80,6 +80,15 @@
       "source_nom": "Tesla France — configurateur Model 3 (lecture Grok)",
       "source_url": "https://www.tesla.com/fr_fr/model3/design",
       "source_heure": "07:15"
+    },
+    {
+      "date": "2026-12-15",
+      "rubrique": "Cybercab",
+      "statut": "Annoncé, déploiement à vérifier",
+      "texte": "Elon Musk a déclaré le 14 décembre que le Cybercab V1 optimise au maximum le coût complet par mile et que les voitures produites avec AI4 peuvent servir de Robotaxi. Non vérifié pour la France.",
+      "source_nom": "@elonmusk sur X (lecture Grok du 14/12)",
+      "source_url": "https://x.com/elonmusk/status/2132279060260642980",
+      "source_heure": "01:58"
     }
   ]
 }
