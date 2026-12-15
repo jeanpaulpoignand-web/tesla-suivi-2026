@@ -1522,5 +1522,40 @@
     "contradictions": [
       "La FAQ officielle confirme des zones limitées, sans heure ni date de publication affichées. Les posts @robotaxi sur X n'ont pas été lus directement ni attestés avec les métadonnées V3 par Grok ; le tarif de 5 $ et l'heure de lancement ne sont pas repris comme faits confirmés. La vidéo Tesla n'a pas été visionnée."
     ]
+  },
+  {
+    "id": "2026-12-14-cybercab-musk-cout-par-mile",
+    "titre": "Cybercab : Elon Musk a déclaré que la V1 est une optimisation extrême du coût complet par mile",
+    "date_publication": "2026-12-14",
+    "date_verification": "2026-12-14",
+    "theme": "Cybercab",
+    "modeles": [],
+    "hardware": null,
+    "territoire": "International",
+    "resume": "Elon Musk a déclaré le 14 décembre à 01 h 58 (Paris) sur X que le Cybercab V1 est « une optimisation extrême du coût complet par mile » et que toutes les voitures produites avec AI4 sont capables d'être un Robotaxi. Le post ne cite aucun pays, aucune date et aucun chiffre.",
+    "consequence": "Non vérifié pour la France. Aucun effet établi sur les offres Model 3 et Model Y en France.",
+    "statut": "Annoncé, déploiement à vérifier",
+    "alerte": false,
+    "fsd": null,
+    "prix": null,
+    "sources": [
+      {
+        "role": "originale",
+        "nom": "@elonmusk sur X",
+        "type": "réseau social",
+        "url": "https://x.com/elonmusk/status/2132279060260642980",
+        "date": "2026-12-14",
+        "interet_commercial": "inconnu",
+        "accessible": true,
+        "id_post": "2132279060260642980",
+        "auteur": "@elonmusk",
+        "statut_verifie": "compte officiel @elonmusk (liste du contrat V1.3)",
+        "heure_publication": "2026-12-14T01:58:38+01:00",
+        "texte_exact": "Cybercab V1 is just an extreme optimization of fully-loaded cost per mile. All cars produced with AI4 are capable of being a Robotaxi."
+      }
+    ],
+    "contradictions": [
+      "Déclaration d'Elon Musk, non vérifiée indépendamment ; la capacité Robotaxi des voitures AI4 n'est ni datée ni déployée selon ce post. Citation lue par Grok (lot du 14/12/2026), non rouverte par ChatGPT ni Claude (règle du 23/11/2026)."
+    ]
   }
 ]

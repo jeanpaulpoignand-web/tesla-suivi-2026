@@ -411,5 +411,15 @@
     "nouveautes": true,
     "entrees_ajoutees": 0,
     "message": "Vidéos conforme (12, copie exacte Make) ; actualités non vérifié (prix traité en 3d, citation Cybercab statut vérifié et métadonnées contractuelles insuffisants, SpaceX exclu, presse vide) ; information du jour conforme (prix : bonus M3 non affiché le 14/12, rappel historique du 13/12) ; prix conforme (relevé partiel, écart avec observation auditée du 13/12 reprise historiquement, bonus M3 non affiché, six autres versions historiques non relues, CEE M3 à confirmer) ; LOA inchangé (lundi, bandeau inchangé, pas d'annexe exceptionnelle, montants hebdomadaires identiques) ; occasion inchangé (hors fenêtre, 48 jours) ; marché inchangé (32 lignes, novembre publié) ; journal conforme (rattrapage exact 12 et 13/12) ; aucune fusion effectuée."
+  },
+  {
+    "date_execution": "2026-12-15T08:55:58+01:00",
+    "resultat": "succes",
+    "lot_id": "2026-12-15_Grok_Veille_Tesla-suivi_V1",
+    "lot_type": "quotidien",
+    "lot_presse_id": "2026-12-15_Grok_Veille-presse_Tesla-suivi_V1",
+    "nouveautes": true,
+    "entrees_ajoutees": 1,
+    "message": "Vidéos conforme (12, copie exacte Make) ; actualités conforme (1 rattrapage Cybercab Musk 14/12, lot frais, citation et décision Claude ; vidéo promotionnelle du 14/12 sans fait nouveau, SpaceX exclu, vote TCMV encore non acquis) ; information du jour conforme (déclaration Musk) ; prix non vérifié (lecture partielle, aucun écart localisé sur les valeurs lues, CEE M3 et six autres versions non relues) ; LOA inchangé (mardi) ; occasion inchangé (hors fenêtre, 49 jours) ; marché inchangé (32 lignes, novembre publié) ; journal conforme (41 entrées antérieures intactes) ; aucune fusion effectuée."
   }
 ]
