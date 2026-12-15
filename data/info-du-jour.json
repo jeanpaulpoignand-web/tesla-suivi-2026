@@ -62,6 +62,24 @@
       "source_nom": "Tesla France — configurateur Model 3 (lecture Grok)",
       "source_url": "https://www.tesla.com/fr_fr/model3/design",
       "source_heure": "07:21"
+    },
+    {
+      "date": "2026-12-13",
+      "rubrique": "Prix France",
+      "statut": "Confirmé",
+      "texte": "Le configurateur Tesla France affiche de nouveau une mention de bonus de reprise de 3 000 € pour la Model 3 Propulsion en mode comptant, selon les lectures Grok du 13 décembre. Les conditions ne sont pas lisibles et le bonus n'est pas affiché en mode LOA : son application effective reste à vérifier.",
+      "source_nom": "Tesla France — configurateur Model 3 (lecture Grok)",
+      "source_url": "https://www.tesla.com/fr_fr/model3/design",
+      "source_heure": "07:15"
+    },
+    {
+      "date": "2026-12-14",
+      "rubrique": "Prix France",
+      "statut": "Confirmé",
+      "texte": "Le bonus de reprise de 3 000 € de la Model 3 Propulsion, affiché au comptant le 13 décembre, n'est plus affiché lors du relevé Grok du 14 décembre sur le configurateur Tesla France. La cause n'est pas indiquée : cette observation ne prouve pas une suppression définitive.",
+      "source_nom": "Tesla France — configurateur Model 3 (lecture Grok)",
+      "source_url": "https://www.tesla.com/fr_fr/model3/design",
+      "source_heure": "07:15"
     }
   ]
 }
