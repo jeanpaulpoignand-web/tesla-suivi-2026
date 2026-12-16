@@ -1522,5 +1522,133 @@
     "contradictions": [
       "La FAQ officielle confirme des zones limitées, sans heure ni date de publication affichées. Les posts @robotaxi sur X n'ont pas été lus directement ni attestés avec les métadonnées V3 par Grok ; le tarif de 5 $ et l'heure de lancement ne sont pas repris comme faits confirmés. La vidéo Tesla n'a pas été visionnée."
     ]
+  },
+  {
+    "id": "2026-12-14-cybercab-musk-cout-par-mile",
+    "titre": "Cybercab : Elon Musk a déclaré que la V1 est une optimisation extrême du coût complet par mile",
+    "date_publication": "2026-12-14",
+    "date_verification": "2026-12-14",
+    "theme": "Cybercab",
+    "modeles": [],
+    "hardware": null,
+    "territoire": "International",
+    "resume": "Elon Musk a déclaré le 14 décembre à 01 h 58 (Paris) sur X que le Cybercab V1 est « une optimisation extrême du coût complet par mile » et que toutes les voitures produites avec AI4 sont capables d'être un Robotaxi. Le post ne cite aucun pays, aucune date et aucun chiffre.",
+    "consequence": "Non vérifié pour la France. Aucun effet établi sur les offres Model 3 et Model Y en France.",
+    "statut": "Annoncé, déploiement à vérifier",
+    "alerte": false,
+    "fsd": null,
+    "prix": null,
+    "sources": [
+      {
+        "role": "originale",
+        "nom": "@elonmusk sur X",
+        "type": "réseau social",
+        "url": "https://x.com/elonmusk/status/2132279060260642980",
+        "date": "2026-12-14",
+        "interet_commercial": "inconnu",
+        "accessible": true,
+        "id_post": "2132279060260642980",
+        "auteur": "@elonmusk",
+        "statut_verifie": "compte officiel @elonmusk (liste du contrat V1.3)",
+        "heure_publication": "2026-12-14T01:58:38+01:00",
+        "texte_exact": "Cybercab V1 is just an extreme optimization of fully-loaded cost per mile. All cars produced with AI4 are capable of being a Robotaxi."
+      }
+    ],
+    "contradictions": [
+      "Déclaration d'Elon Musk, non vérifiée indépendamment ; la capacité Robotaxi des voitures AI4 n'est ni datée ni déployée selon ce post. Citation lue par Grok (lot du 14/12/2026), non rouverte par ChatGPT ni Claude (règle du 23/11/2026)."
+    ]
+  },
+  {
+    "id": "2026-12-15-fsd-ue-tcmv-vote-approbation",
+    "titre": "FSD Europe : vote favorable des États membres au comité technique le 15 décembre",
+    "date_publication": "2026-12-15",
+    "date_verification": "2026-12-16",
+    "theme": "FSD",
+    "modeles": [],
+    "hardware": null,
+    "territoire": "Europe (UE), dont France",
+    "resume": "Tesla Europe a annoncé le vote favorable des États membres le 15 décembre ; le ministre français des Transports Philippe Tabarot a salué ce vote. Tesla Europe indique que le déploiement commencera après publication de l'approbation par la Commission.",
+    "consequence": "Étape favorable vers le déploiement européen. Publication de la décision et activation effective en France non constatées ; le conducteur reste responsable.",
+    "statut": "Confirmé",
+    "alerte": true,
+    "fsd": {
+      "etape": "position politique",
+      "precision": "Vote favorable du TCMV confirmé ; date de validité juridique à clarifier, disponibilité en France non vérifiée."
+    },
+    "prix": null,
+    "sources": [
+      {
+        "role": "originale",
+        "nom": "@teslaeurope sur X",
+        "type": "réseau social",
+        "url": "https://x.com/teslaeurope/status/2132784551839637855",
+        "date": "2026-12-15",
+        "interet_commercial": "inconnu",
+        "accessible": true,
+        "id_post": "2132784551839637855",
+        "auteur": "@teslaeurope",
+        "statut_verifie": "compte officiel vérifié, lecture Grok du 16/12/2026",
+        "heure_publication": "2026-12-15T11:27:17+01:00",
+        "texte_exact": "EU countries have voted to approve Assisted Driving across the continent 🇪🇺"
+      },
+      {
+        "role": "originale",
+        "nom": "@teslaeurope sur X",
+        "type": "réseau social",
+        "url": "https://x.com/teslaeurope/status/2132784660543390140",
+        "date": "2026-12-15",
+        "interet_commercial": "inconnu",
+        "accessible": true,
+        "id_post": "2132784660543390140",
+        "auteur": "@teslaeurope",
+        "statut_verifie": "compte officiel vérifié, lecture Grok du 16/12/2026",
+        "heure_publication": "2026-12-15T11:27:42+01:00",
+        "texte_exact": "Rollout will begin once the European Commission publishes approval – the software is ready to go"
+      },
+      {
+        "role": "originale",
+        "nom": "@PhilippeTabarot sur X",
+        "type": "autorité",
+        "url": "https://x.com/PhilippeTabarot/status/2132803202512785856",
+        "date": "2026-12-15",
+        "interet_commercial": "non",
+        "accessible": true,
+        "id_post": "2132803202512785856",
+        "auteur": "@PhilippeTabarot",
+        "statut_verifie": "compte officiel vérifié, lecture Grok du 16/12/2026",
+        "heure_publication": "2026-12-15T12:41:23+01:00",
+        "texte_exact": "J'accueille avec satisfaction le vote intervenu aujourd’hui au sein de l’Union européenne en faveur du déploiement du système de conduite assistée de Tesla (TCA). La France défend avec constance les innovations qui peuvent améliorer concrètement la sécurité routière, et a obtenu plusieurs évolutions techniques pour adapter ce système aux conditions de circulation en Europe et aux règles de sécurité qui s’y appliquent."
+      },
+      {
+        "role": "complementaire",
+        "nom": "Ministère fédéral allemand des Transports",
+        "type": "autorité",
+        "url": "https://www.bmv.de/SharedDocs/DE/Pressemitteilungen/2026/118-bilger-wichtiger-schritt-fuer-die-mobilitaet-der-zukunft-in-europa.html",
+        "date": "2026-12-15",
+        "interet_commercial": "non",
+        "accessible": true
+      },
+      {
+        "role": "complementaire",
+        "nom": "RDW",
+        "type": "autorité",
+        "url": "https://www.rdw.nl/en/news/2026/rdw-explanation-of-european-type-approval-for-tesla-assisted-driving",
+        "date": "2026-12-15",
+        "interet_commercial": "non",
+        "accessible": true
+      },
+      {
+        "role": "reprise",
+        "nom": "Agence Europe",
+        "type": "presse",
+        "url": "https://agenceurope.eu/fr/bulletin/article/14004/6/les-etats-membres-approuvent-la-possibilite-de-valider-le-systeme-de-conduite-assistee-de-tesla-au-niveau-de-lue",
+        "date": "2026-12-15",
+        "interet_commercial": "inconnu",
+        "accessible": true
+      }
+    ],
+    "contradictions": [
+      "RDW indique une validité UE dès le 15/12, alors qu'Agence Europe rapporte une décision de la Commission attendue vers mi-janvier et Tesla Europe conditionne le déploiement à la publication. Retenir uniquement le vote certain ; vérifier acte d'exécution et activation en France. Citations X lues par Grok, non rouvertes directement par ChatGPT."
+    ]
   }
 ]

@@ -203,5 +203,35 @@
     },
     "motif": "Lot quotidien Grok du 11/12/2026 ; disponibilité limitée vérifiée directement dans la FAQ Tesla Support ; date du fait recoupée avec le titre daté de la vidéo Tesla et la presse lue. Tarif et heure non retenus ; audit indépendant requis.",
     "source_url": "https://www.tesla.com/support/robotaxi/cybercab?trk=article-ssr-frontend-pulse_little-text-block"
+  },
+  {
+    "date": "2026-12-15",
+    "id_entree": "2026-12-14-cybercab-musk-cout-par-mile",
+    "type": "ajout",
+    "champs_modifies": [
+      "nouvelle_entree"
+    ],
+    "ancienne_valeur": null,
+    "nouvelle_valeur": {
+      "titre": "Cybercab : Elon Musk a déclaré que la V1 est une optimisation extrême du coût complet par mile",
+      "statut": "Annoncé, déploiement à vérifier"
+    },
+    "motif": "Rattrapage du lot quotidien Grok du 14/12/2026 (moins de 48 h), citation originale X complète et décision d'admissibilité Claude du 14/12 ; vérification V3 le 15/12, territoire International sans pays attribué. Audit indépendant du nouveau SHA requis.",
+    "source_url": "https://x.com/elonmusk/status/2132279060260642980"
+  },
+  {
+    "date": "2026-12-16",
+    "id_entree": "2026-12-15-fsd-ue-tcmv-vote-approbation",
+    "type": "ajout",
+    "champs_modifies": [
+      "nouvelle_entree"
+    ],
+    "ancienne_valeur": null,
+    "nouvelle_valeur": {
+      "titre": "FSD Europe : vote favorable des États membres au comité technique le 15 décembre",
+      "statut": "Confirmé"
+    },
+    "motif": "Lot quotidien Grok 16/12 valide ; posts officiels Tesla Europe et ministre français complets (V3) ; divergences de calendrier juridique signalées, vote seul confirmé.",
+    "source_url": "https://x.com/teslaeurope/status/2132784551839637855"
   }
 ]
