@@ -1650,5 +1650,38 @@
     "contradictions": [
       "RDW indique une validité UE dès le 15/12, alors qu'Agence Europe rapporte une décision de la Commission attendue vers mi-janvier et Tesla Europe conditionne le déploiement à la publication. Retenir uniquement le vote certain ; vérifier acte d'exécution et activation en France. Citations X lues par Grok, non rouvertes directement par ChatGPT."
     ]
+  },
+  {
+    "id": "2026-12-15-fsd-ue-rdw-homologation-valable-ue",
+    "titre": "FSD Europe : la RDW précise la validité de l’homologation et les étapes avant le déploiement",
+    "date_publication": "2026-12-15",
+    "date_verification": "2026-12-18",
+    "theme": "FSD",
+    "modeles": [],
+    "hardware": "HW4/AI4 ou ultérieur",
+    "territoire": "Europe (UE), dont France",
+    "resume": "Dans sa note du 15 décembre, la RDW affirme que l’homologation de Tesla Assisted Driving est valable dans tous les États membres depuis le 15 décembre. Elle précise que la mise à disposition du logiciel concernera les véhicules équipés de HW4/AI4 ou d’une génération ultérieure et que le conducteur reste responsable.",
+    "consequence": "La RDW énumère la traduction et la publication de l’acte au Journal officiel de l’UE, la modification administrative de la réception et la mise à jour logicielle Tesla. La publication de l’acte et l’activation effective en France ne sont pas constatées.",
+    "statut": "Confirmé",
+    "alerte": true,
+    "fsd": {
+      "etape": "autorisation",
+      "precision": "Validité européenne explicitement annoncée par la RDW ; acte d’exécution lui-même non relu, déploiement non constaté."
+    },
+    "prix": null,
+    "sources": [
+      {
+        "role": "originale",
+        "nom": "RDW",
+        "type": "autorité",
+        "url": "https://www.rdw.nl/en/news/2026/rdw-explanation-of-european-type-approval-for-tesla-assisted-driving",
+        "date": "2026-12-15",
+        "interet_commercial": "non",
+        "accessible": true
+      }
+    ],
+    "contradictions": [
+      "La note RDW figurait déjà comme source complémentaire de l’actualité du vote TCMV du 15/12 ; le fait nouveau retenu est la précision explicite de la validité selon la RDW, des étapes restantes et du matériel. La date de publication de l’acte reste à vérifier ; divergence avec le calendrier de décision rapporté par Agence Europe, voir entrée précédente."
+    ]
   }
 ]
