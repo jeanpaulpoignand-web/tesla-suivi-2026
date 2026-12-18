@@ -431,5 +431,25 @@
     "nouveautes": true,
     "entrees_ajoutees": 2,
     "message": "Vidéos conforme (12, copie exacte Make) ; actualités conforme (vote TCMV du 15/12, sources officielles, calendrier juridique divergent ; rattrapage Cybercab PR48) ; information du jour conforme (déclaration Musk, reprise encart 15/12) ; prix non vérifié (montants localisés inchangés, CEE M3 et six autres versions non relues) ; LOA inchangé (mercredi) ; occasion inchangé (hors fenêtre, 50 jours) ; marché inchangé (novembre publié) ; journal conforme (rattrapage entrée 15/12 PR48) ; aucune fusion effectuée."
+  },
+  {
+    "date_execution": "2026-12-17T08:50:03+01:00",
+    "resultat": "anomalie",
+    "lot_id": "",
+    "lot_type": "quotidien",
+    "lot_presse_id": "",
+    "nouveautes": false,
+    "entrees_ajoutees": 0,
+    "message": "Vidéos conforme (12, copie exacte Make) ; actualités invalide (lots Grok du 17/12 absents après recherche et listing, anciennes données conservées) ; information du jour non vérifié (absence de lot) ; prix non vérifié (relevé Grok du jour absent) ; LOA inchangé (jeudi) ; occasion inchangé (hors fenêtre) ; marché inchangé (novembre publié) ; journal conforme (43 objets antérieurs conservés, aucune entrée manquante identifiée) ; aucune fusion effectuée."
+  },
+  {
+    "date_execution": "2026-12-18T08:58:21+01:00",
+    "resultat": "succes",
+    "lot_id": "2026-12-18_Grok_Veille_Tesla-suivi_V1",
+    "lot_type": "quotidien",
+    "lot_presse_id": "2026-12-18_Grok_Veille-presse_Tesla-suivi_V1",
+    "nouveautes": true,
+    "entrees_ajoutees": 1,
+    "message": "Vidéos conforme (12, copie exacte Make) ; actualités conforme (1 précision RDW ; annonce 250 000 livraisons à réexaminer, thème hors contrat) ; information du jour inchangé (aucune priorité admissible) ; prix non vérifié (relevé partiel, montants localisés inchangés, CEE/reprise M3 et six autres versions non relues) ; LOA inchangé (vendredi) ; occasion inchangé (hors fenêtre) ; marché inchangé (novembre publié) ; journal conforme (43 anciens objets préservés, rattrapage 17/12 exact de PR50) ; aucune fusion effectuée."
   }
 ]

@@ -233,5 +233,20 @@
     },
     "motif": "Lot quotidien Grok 16/12 valide ; posts officiels Tesla Europe et ministre français complets (V3) ; divergences de calendrier juridique signalées, vote seul confirmé.",
     "source_url": "https://x.com/teslaeurope/status/2132784551839637855"
+  },
+  {
+    "date": "2026-12-18",
+    "id_entree": "2026-12-15-fsd-ue-rdw-homologation-valable-ue",
+    "type": "ajout",
+    "champs_modifies": [
+      "nouvelle_entree"
+    ],
+    "ancienne_valeur": null,
+    "nouvelle_valeur": {
+      "titre": "FSD Europe : la RDW précise la validité de l’homologation et les étapes avant le déploiement",
+      "statut": "Confirmé"
+    },
+    "motif": "Lot quotidien Grok 18/12 à 07:36:26, source RDW du 15/12 ouverte directement le 18/12 ; précisions distinctes du vote déjà publié. Acte d’exécution et activation France à vérifier.",
+    "source_url": "https://www.rdw.nl/en/news/2026/rdw-explanation-of-european-type-approval-for-tesla-assisted-driving"
   }
 ]

@@ -1,13 +1,49 @@
 {
   "videos": [
     {
-      "url": "https://www.youtube.com/watch?v=mgkIfh7vz-w",
-      "titre": "TESLA – ÇA Y EST, LE FSD EST VALIDÉ EN EUROPE ! QUAND EN FRANCE ?",
+      "url": "https://www.youtube.com/watch?v=z1W_rTjY56A",
+      "titre": "Je Teste la Mise à Jour de Noël 2026 sur ma Tesla Model Y !",
+      "chaine": "Juste Tomy",
+      "langue": "fr",
+      "mot_cle": "Model Y",
+      "id_video": "z1W_rTjY56A",
+      "date_publication": "2026-12-17"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=7UB0YMIks3g",
+      "titre": "TESLA +727 %, STELLANTIS -9,1 % : LES CLIENTS ONT CHANGÉ DE CAMP !",
       "chaine": "Yoann en VE ⚡️",
       "langue": "fr",
       "mot_cle": "général",
-      "id_video": "mgkIfh7vz-w",
-      "date_publication": "2026-12-15"
+      "id_video": "7UB0YMIks3g",
+      "date_publication": "2026-12-17"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=QRLHRWItEl4",
+      "titre": "Sa TESLA livrée neuve mais avec une batterie reconditionnée ?!",
+      "chaine": "TESLA Geek",
+      "langue": "fr",
+      "mot_cle": "général",
+      "id_video": "QRLHRWItEl4",
+      "date_publication": "2026-12-16"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=kQQv2l-Nd80",
+      "titre": "Tesla FSD en France : Pas pour noël ... dommage !",
+      "chaine": "The Choucroute Garage",
+      "langue": "fr",
+      "mot_cle": "général",
+      "id_video": "kQQv2l-Nd80",
+      "date_publication": "2026-12-16"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=unCi_vNxEbI",
+      "titre": "TESLA MODEL Y STANDARD – Enfin une vraie console centrale !",
+      "chaine": "Yoann en VE ⚡️",
+      "langue": "fr",
+      "mot_cle": "Model Y",
+      "id_video": "unCi_vNxEbI",
+      "date_publication": "2026-12-16"
     },
     {
       "url": "https://www.youtube.com/watch?v=QevKzMRFZms",
@@ -71,42 +107,6 @@
       "mot_cle": "général",
       "id_video": "HgdbK_78GjQ",
       "date_publication": "2026-12-11"
-    },
-    {
-      "url": "https://www.youtube.com/watch?v=83BiWY2B4E0",
-      "titre": "MISE À JOUR DE NOËL TESLA 2026 : TOUTES LES NOUVEAUTÉS !",
-      "chaine": "Tesla Astuces",
-      "langue": "fr",
-      "mot_cle": "général",
-      "id_video": "83BiWY2B4E0",
-      "date_publication": "2026-12-09"
-    },
-    {
-      "url": "https://www.youtube.com/watch?v=30awdVwVd34",
-      "titre": "Enfin ! TESLA ajoute le pré-conditionnement MANUEL de ses batteries ! Démonstration avec la maj",
-      "chaine": "TESLA Geek",
-      "langue": "fr",
-      "mot_cle": "général",
-      "id_video": "30awdVwVd34",
-      "date_publication": "2026-12-09"
-    },
-    {
-      "url": "https://www.youtube.com/watch?v=qFSSW4rB45w",
-      "titre": "Quelques astuces Tesla pour bien débuter",
-      "chaine": "Tesla Burger",
-      "langue": "fr",
-      "mot_cle": "général",
-      "id_video": "qFSSW4rB45w",
-      "date_publication": "2026-12-07"
-    },
-    {
-      "url": "https://www.youtube.com/watch?v=ZM5lBdaPEyo",
-      "titre": "Ma Tesla vous souhaite de JOYEUSES FÊTES avec l'écran led HANSSHOW !",
-      "chaine": "TESLA En Aparté",
-      "langue": "fr",
-      "mot_cle": "général",
-      "id_video": "ZM5lBdaPEyo",
-      "date_publication": "2026-12-06"
     }
   ]
 }
