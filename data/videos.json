@@ -1,6 +1,24 @@
 {
   "videos": [
     {
+      "url": "https://www.youtube.com/watch?v=KW-_qTpczyk",
+      "titre": "J'installe le POWERWALL 3 de TESLA chez moi !",
+      "chaine": "TESLA Geek",
+      "langue": "fr",
+      "mot_cle": "général",
+      "id_video": "KW-_qTpczyk",
+      "date_publication": "2026-12-18"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=re2eycQW0hY",
+      "titre": "TESLA FSD SUR HW3 : L’EUROPE DÈS 2027 ?",
+      "chaine": "Yoann en VE ⚡️",
+      "langue": "fr",
+      "mot_cle": "général",
+      "id_video": "re2eycQW0hY",
+      "date_publication": "2026-12-18"
+    },
+    {
       "url": "https://www.youtube.com/watch?v=z1W_rTjY56A",
       "titre": "Je Teste la Mise à Jour de Noël 2026 sur ma Tesla Model Y !",
       "chaine": "Juste Tomy",
@@ -34,15 +52,6 @@
       "langue": "fr",
       "mot_cle": "général",
       "id_video": "kQQv2l-Nd80",
-      "date_publication": "2026-12-16"
-    },
-    {
-      "url": "https://www.youtube.com/watch?v=unCi_vNxEbI",
-      "titre": "TESLA MODEL Y STANDARD – Enfin une vraie console centrale !",
-      "chaine": "Yoann en VE ⚡️",
-      "langue": "fr",
-      "mot_cle": "Model Y",
-      "id_video": "unCi_vNxEbI",
       "date_publication": "2026-12-16"
     },
     {
@@ -80,15 +89,6 @@
       "mot_cle": "Model Y",
       "id_video": "7JHeDHX9vow",
       "date_publication": "2026-12-12"
-    },
-    {
-      "url": "https://www.youtube.com/watch?v=jBjjTDBLZAA",
-      "titre": "MAJ TESLA Noël 2026 : découvrez toutes les nouveautés !",
-      "chaine": "TESLA Geek",
-      "langue": "fr",
-      "mot_cle": "général",
-      "id_video": "jBjjTDBLZAA",
-      "date_publication": "2026-12-11"
     },
     {
       "url": "https://www.youtube.com/watch?v=Ax-ebyRMTXc",
