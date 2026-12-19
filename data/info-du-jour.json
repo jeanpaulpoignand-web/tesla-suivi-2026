@@ -98,6 +98,15 @@
       "source_nom": "@elonmusk sur X (lecture Grok du 16/12)",
       "source_url": "https://x.com/elonmusk/status/2132871227039416589",
       "source_heure": "17:11"
-    }
-  ]
+    },
+  {
+    "date": "2026-12-19",
+    "rubrique": "Prix",
+    "statut": "Confirmé",
+    "texte": "Le relevé localisé Tesla France de 7 h 14 à Besançon affiche 36 964 € comptant pour la Model 3 Propulsion (+30 €) et 37 884 € pour la Model Y Propulsion (+40 €) par rapport au 18 décembre. Les mensualités affichées passent respectivement de 300 à 288 € et de 245 à 246 € ; il s'agit d'observations localisées, non de prix catalogue nationaux.",
+    "source_nom": "Tesla France, lecture Grok à Besançon",
+    "source_url": "https://www.tesla.com/fr_fr/model3/design",
+    "source_heure": "07:14"
+  }
+]
 }

@@ -1281,5 +1281,85 @@
       }
     ],
     "note": "Relevé PARTIEL Grok du 14/12/2026, 07:14:24–07:15:16 Paris, mode Personnel, Besançon 25000 (2026-12-14_Grok_Releve-prix_Tesla-suivi_V1.md). Model 3 Propulsion : mention du bonus de reprise 3 000 € observée le 13/12 au comptant, non affichée le 14/12 ; cause inconnue, ne pas conclure à une suppression définitive. CEE 400 € historique, aucun bandeau CEE et détail non relu : à confirmer. Montant comptant affiché 36 934 €, note LOA 37 403 €, 300 €/mois, 36 mois, premier loyer 5 830 €. Model Y Propulsion : 37 844 € affichés au comptant, note LOA 41 535 €, 245 €/mois, 36 mois, 9 200 € de premier loyer, CEE 3 600–5 700 €, bonus reprise 4 000 € (conditions inchangées). Bases catalogue, comptant et LOA non interchangeables. Catalogues conservés à titre historique ; les six autres versions et leurs aides n'ont pas été relues et ne sont pas actualisées. Aucun prix net calculé. Relevé du 13/12 repris à l'identique de PR46 auditée GO mais non publiée, en tant qu'observation historique datée ; ce relevé du 14/12 est le plus récent."
+  },
+  {
+    "date_releve": "2026-12-19T07:14:00+01:00",
+    "statut_lecture": "partiel",
+    "source_url_model3": "https://www.tesla.com/fr_fr/model3/design",
+    "source_url_modely": "https://www.tesla.com/fr_fr/modely/design",
+    "source": [
+      "https://www.tesla.com/fr_fr/model3/design",
+      "https://www.tesla.com/fr_fr/modely/design"
+    ],
+    "versions": [
+      {
+        "modele": "Model 3",
+        "version": "Propulsion",
+        "catalogue_eur": null,
+        "aides": []
+      },
+      {
+        "modele": "Model 3",
+        "version": "Grande Autonomie, Propulsion",
+        "catalogue_eur": null,
+        "aides": []
+      },
+      {
+        "modele": "Model 3",
+        "version": "Grande Autonomie Transmission Intégrale",
+        "catalogue_eur": null,
+        "aides": []
+      },
+      {
+        "modele": "Model 3",
+        "version": "Performance",
+        "catalogue_eur": null,
+        "aides": []
+      },
+      {
+        "modele": "Model Y",
+        "version": "Propulsion",
+        "catalogue_eur": null,
+        "aides": [
+          {
+            "nom": "Prime CEE (Coup de Pouce)",
+            "libelle": "Prime CEE (Coup de Pouce)",
+            "montant_eur": -3600,
+            "montant_min": 3600,
+            "montant_max": 5700,
+            "condition": "Fourchette affichée au bandeau, montant dépendant des revenus ; prix indiqué inclut la prime, éligibilité individuelle non établie.",
+            "source_url": "https://www.tesla.com/fr_fr/modely/design",
+            "statut_verification": "Lecture Grok 19/12 07:14 Paris"
+          },
+          {
+            "nom": "Bonus de reprise Tesla",
+            "libelle": "Bonus de reprise Tesla",
+            "montant_eur": -4000,
+            "condition": "Model Y Propulsion commandé du 01/10 au 31/12/2026, stocks disponibles, livraison au plus tard 31/12/2026 sous 7 jours après mise à disposition ; reprise immatriculée dans le pays de livraison au nom de l’acheteur ou conjoint ; occasion exclue ; comptant et financement tiers admis, prêts et leasing Tesla exclus.",
+            "source_url": "https://www.tesla.com/fr_fr/modely/design",
+            "statut_verification": "Lecture Grok 19/12 07:14 Paris"
+          }
+        ]
+      },
+      {
+        "modele": "Model Y",
+        "version": "Premium Grande Autonomie Propulsion",
+        "catalogue_eur": null,
+        "aides": []
+      },
+      {
+        "modele": "Model Y",
+        "version": "Grande Autonomie Transmission Intégrale",
+        "catalogue_eur": null,
+        "aides": []
+      },
+      {
+        "modele": "Model Y",
+        "version": "Performance",
+        "catalogue_eur": null,
+        "aides": []
+      }
+    ],
+    "note": "Relevé PARTIEL de Grok, 19/12/2026 à 07:14 Paris (précision à la minute, secondes non fournies), Personnel, Besançon 25000. Source documentaire : https://drive.google.com/file/d/1VCPq8DCFUjI9BFJjbGEH1BNauf0MJgRv/view. Model 3 Propulsion : comptant affiché 36 964 € contre 36 934 € le 18/12 (+30 €), LOA affichée 288 €/mois contre 300 €, 36 mois, premier loyer 5 830 € ; bandeau LOA « 37 003 € Comptant » contre 37 403 €. CEE et bonus de reprise non affichés, non lus : null, pas zéro ni retrait définitif. Model Y Propulsion : comptant affiché 37 884 € contre 37 844 € (+40 €), LOA 246 €/mois contre 245 €, 36 mois, premier loyer 9 200 € ; bandeau LOA « 41 583 € Comptant » contre 41 535 €. CEE 3 600–5 700 €, reprise 4 000 €, conditions inchangées, leasing Tesla exclu. Les bases catalogue, comptant et bandeau LOA sont distinctes. Aucun catalogue n'a été lu par Grok, aucune des six autres versions relue : catalogue_eur null et aides non vérifiées non reportées comme actuelles ; observations historiques intégralement conservées dans les relevés précédents. Aucun prix net calculé. Simulation valable jusqu'au 19/12. Annexe LOA exceptionnelle M3 déposée par Grok, non intégrée à loa.json car samedi (V3 §3e)."
   }
 ]
