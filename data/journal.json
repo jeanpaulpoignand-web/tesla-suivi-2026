@@ -451,5 +451,25 @@
     "nouveautes": true,
     "entrees_ajoutees": 1,
     "message": "Vidéos conforme (12, copie exacte Make) ; actualités conforme (1 précision RDW ; annonce 250 000 livraisons à réexaminer, thème hors contrat) ; information du jour inchangé (aucune priorité admissible) ; prix non vérifié (relevé partiel, montants localisés inchangés, CEE/reprise M3 et six autres versions non relues) ; LOA inchangé (vendredi) ; occasion inchangé (hors fenêtre) ; marché inchangé (novembre publié) ; journal conforme (43 anciens objets préservés, rattrapage 17/12 exact de PR50) ; aucune fusion effectuée."
+  },
+  {
+    "date_execution": "2026-12-19T08:52:21+01:00",
+    "resultat": "succes",
+    "lot_id": "2026-12-19_Grok_Veille_Tesla-suivi_V1",
+    "lot_type": "quotidien",
+    "lot_presse_id": "2026-12-19_Grok_Veille-presse_Tesla-suivi_V2",
+    "nouveautes": true,
+    "entrees_ajoutees": 0,
+    "message": "Vidéos conforme (12, copie exacte Make) ; actualités inchangé (lot quotidien valide sans entrée) ; information du jour conforme (variation du relevé de prix localisé Grok) ; prix conforme (relevé partiel, comptant et mensualités observés, catalogues non lus) ; LOA inchangé (samedi, annexe exceptionnelle non intégrée selon §3e) ; occasion inchangé (hors fenêtre) ; marché inchangé (novembre publié) ; journal conforme (45 anciens objets préservés, aucun rattrapage nécessaire) ; aucune fusion effectuée."
+  },
+  {
+    "date_execution": "2026-12-20T08:58:13+01:00",
+    "resultat": "succes",
+    "lot_id": "2026-12-20_Grok_Veille_Tesla-suivi_V1",
+    "lot_type": "quotidien",
+    "lot_presse_id": "2026-12-20_Grok_Veille-presse_Tesla-suivi_V2",
+    "nouveautes": true,
+    "entrees_ajoutees": 1,
+    "message": "Vidéos conforme (12, copie exacte Make) ; actualités conforme (transfert CEA France, constat du 20/12, date de rétablissement inconnue) ; information du jour conforme (rattrapage 19/12, aucune priorité nouvelle) ; prix conforme (correctif Claude 19/12, huit catalogues historiques préservés, valeurs lues 20/12 inchangées) ; LOA inchangé (dimanche) ; occasion inchangé (hors fenêtre) ; marché inchangé (novembre publié) ; journal conforme (rattrapage exact PR52) ; aucune fusion effectuée."
   }
 ]

@@ -1683,5 +1683,50 @@
     "contradictions": [
       "La note RDW figurait déjà comme source complémentaire de l’actualité du vote TCMV du 15/12 ; le fait nouveau retenu est la précision explicite de la validité selon la RDW, des étapes restantes et du matériel. La date de publication de l’acte reste à vérifier ; divergence avec le calendrier de décision rapporté par Agence Europe, voir entrée précédente."
     ]
+  },
+  {
+    "id": "2026-12-20-fsd-transfert-france-offre",
+    "titre": "Tesla France indique que le transfert de Tesla Conduite Assistée Basique vers un véhicule neuf est possible sous conditions",
+    "date_publication": "2026-12-20",
+    "date_verification": "2026-12-20",
+    "theme": "FSD",
+    "modeles": [
+      "Model 3",
+      "Model Y"
+    ],
+    "hardware": "",
+    "territoire": "France",
+    "resume": "La page d’assistance Tesla France, observée par Grok le 20 décembre à 07:15 (Paris), présente une offre de transfert de la CEA achetée (désormais Tesla Conduite Assistée Basique) vers un véhicule neuf commandé depuis le 18 juillet 2025, sous conditions. L’ancien véhicule revient à l’Autopilot standard. Les véhicules en leasing et les véhicules d’occasion sont exclus ; aucune date de fin n’est affichée. Tesla peut modifier ou retirer l’offre sans préavis.",
+    "consequence": "Un propriétaire éligible doit demander le transfert et accepter les conditions avant la livraison du véhicule neuf ; le transfert est irréversible. L’offre ne prouve pas l’activation de la conduite assistée supervisée en France.",
+    "statut": "Confirmé",
+    "alerte": true,
+    "fsd": {
+      "etape": "annonce",
+      "precision": "Offre de transfert du logiciel acheté, distincte du déploiement effectif."
+    },
+    "prix": null,
+    "sources": [
+      {
+        "role": "originale",
+        "nom": "Tesla France — Assistance : Transferts de Tesla Conduite Assistée Basique",
+        "type": "Tesla",
+        "url": "https://www.tesla.com/fr_fr/support/tesla-assisted-driving/transfer",
+        "date": null,
+        "interet_commercial": "oui",
+        "accessible": true
+      },
+      {
+        "role": "reprise",
+        "nom": "Drive Tesla Canada — Matt Wilson",
+        "type": "média spécialisé",
+        "url": "https://driveteslacanada.ca/news/tesla-fsd-transfers-return-europe/",
+        "date": "2026-12-19",
+        "interet_commercial": "inconnu",
+        "accessible": true
+      }
+    ],
+    "contradictions": [
+      "La date du 20/12 est celle du constat, pas une date de publication originale (page Tesla non datée). Le rétablissement récent est rapporté par Drive Tesla le 19/12 ; date précise de rétablissement non vérifiée. Lecture Grok détaillée et extrait indexé de la page officielle concordants ; ouverture directe de la page rend seulement le résumé."
+    ]
   }
 ]
