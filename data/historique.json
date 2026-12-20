@@ -248,5 +248,20 @@
     },
     "motif": "Lot quotidien Grok 18/12 à 07:36:26, source RDW du 15/12 ouverte directement le 18/12 ; précisions distinctes du vote déjà publié. Acte d’exécution et activation France à vérifier.",
     "source_url": "https://www.rdw.nl/en/news/2026/rdw-explanation-of-european-type-approval-for-tesla-assisted-driving"
+  },
+  {
+    "date": "2026-12-20",
+    "id_entree": "2026-12-20-fsd-transfert-france-offre",
+    "type": "ajout",
+    "champs_modifies": [
+      "nouvelle_entree"
+    ],
+    "ancienne_valeur": null,
+    "nouvelle_valeur": {
+      "titre": "Tesla France indique que le transfert de Tesla Conduite Assistée Basique vers un véhicule neuf est possible sous conditions",
+      "statut": "Confirmé"
+    },
+    "motif": "Lot quotidien Grok 20/12 07:31, page Tesla France observée à 07:15, ouverture directe et extrait indexé concordants sur le principe ; article Drive Tesla daté du 19/12. Date exacte de rétablissement inconnue.",
+    "source_url": "https://www.tesla.com/fr_fr/support/tesla-assisted-driving/transfer"
   }
 ]
