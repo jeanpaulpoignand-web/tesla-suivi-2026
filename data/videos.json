@@ -10,15 +10,6 @@
       "date_publication": "2026-12-18"
     },
     {
-      "url": "https://www.youtube.com/watch?v=re2eycQW0hY",
-      "titre": "TESLA FSD SUR HW3 : L’EUROPE DÈS 2027 ?",
-      "chaine": "Yoann en VE ⚡️",
-      "langue": "fr",
-      "mot_cle": "général",
-      "id_video": "re2eycQW0hY",
-      "date_publication": "2026-12-18"
-    },
-    {
       "url": "https://www.youtube.com/watch?v=z1W_rTjY56A",
       "titre": "Je Teste la Mise à Jour de Noël 2026 sur ma Tesla Model Y !",
       "chaine": "Juste Tomy",
@@ -107,6 +98,15 @@
       "mot_cle": "général",
       "id_video": "83BiWY2B4E0",
       "date_publication": "2026-12-09"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=qFSSW4rB45w",
+      "titre": "Quelques astuces Tesla pour bien débuter",
+      "chaine": "Tesla Burger",
+      "langue": "fr",
+      "mot_cle": "général",
+      "id_video": "qFSSW4rB45w",
+      "date_publication": "2026-12-07"
     }
   ]
 }

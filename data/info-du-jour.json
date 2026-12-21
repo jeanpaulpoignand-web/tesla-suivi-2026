@@ -107,6 +107,15 @@
       "source_nom": "Tesla France — configurateurs Model 3 et Model Y (lecture Grok)",
       "source_url": "https://www.tesla.com/fr_fr/model3/design",
       "source_heure": "07:14"
+    },
+    {
+      "date": "2026-12-21",
+      "rubrique": "SpaceX",
+      "statut": "Confirmé",
+      "texte": "SpaceX a indiqué qu’une fuite importante dans le système d’ergols au sol a entraîné l’interruption du remplissage de Starship Flight 16 le 20 décembre. Une nouvelle tentative est visée le 21 décembre, sans confirmation de lancement effectif.",
+      "source_nom": "@SpaceX",
+      "source_url": "https://x.com/SpaceX/status/2134762953823904135",
+      "source_heure": "22:28"
     }
   ]
 }
