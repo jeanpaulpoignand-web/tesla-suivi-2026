@@ -10,15 +10,6 @@
       "date_publication": "2026-12-18"
     },
     {
-      "url": "https://www.youtube.com/watch?v=re2eycQW0hY",
-      "titre": "TESLA FSD SUR HW3 : L’EUROPE DÈS 2027 ?",
-      "chaine": "Yoann en VE ⚡️",
-      "langue": "fr",
-      "mot_cle": "général",
-      "id_video": "re2eycQW0hY",
-      "date_publication": "2026-12-18"
-    },
-    {
       "url": "https://www.youtube.com/watch?v=z1W_rTjY56A",
       "titre": "Je Teste la Mise à Jour de Noël 2026 sur ma Tesla Model Y !",
       "chaine": "Juste Tomy",
@@ -82,15 +73,6 @@
       "date_publication": "2026-12-12"
     },
     {
-      "url": "https://www.youtube.com/watch?v=Ax-ebyRMTXc",
-      "titre": "TESLA : Incroyable ! Les anciennes Model S et X retrouvent une seconde jeunesse !",
-      "chaine": "The Choucroute Garage",
-      "langue": "fr",
-      "mot_cle": "général",
-      "id_video": "Ax-ebyRMTXc",
-      "date_publication": "2026-12-11"
-    },
-    {
       "url": "https://www.youtube.com/watch?v=HgdbK_78GjQ",
       "titre": "Tesla : ENFIN le Préconditionnement Manuel de la Batterie... et l'Application fait Peau Neuve !",
       "chaine": "Juste Tomy",
@@ -107,6 +89,24 @@
       "mot_cle": "général",
       "id_video": "83BiWY2B4E0",
       "date_publication": "2026-12-09"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=qFSSW4rB45w",
+      "titre": "Quelques astuces Tesla pour bien débuter",
+      "chaine": "Tesla Burger",
+      "langue": "fr",
+      "mot_cle": "général",
+      "id_video": "qFSSW4rB45w",
+      "date_publication": "2026-12-07"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=vNzz9d9CUf8",
+      "titre": "Tesla et d'autres refusent les chaînes sur certains pneus: Attention au piège !",
+      "chaine": "Tesla Sympa",
+      "langue": "fr",
+      "mot_cle": "général",
+      "id_video": "vNzz9d9CUf8",
+      "date_publication": "2026-12-04"
     }
   ]
 }
