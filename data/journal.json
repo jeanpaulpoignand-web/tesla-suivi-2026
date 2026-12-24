@@ -471,5 +471,45 @@
     "nouveautes": true,
     "entrees_ajoutees": 1,
     "message": "Vidéos conforme (12, copie exacte Make) ; actualités conforme (transfert CEA France, constat du 20/12, date de rétablissement inconnue) ; information du jour conforme (rattrapage 19/12, aucune priorité nouvelle) ; prix conforme (correctif Claude 19/12, huit catalogues historiques préservés, valeurs lues 20/12 inchangées) ; LOA inchangé (dimanche) ; occasion inchangé (hors fenêtre) ; marché inchangé (novembre publié) ; journal conforme (rattrapage exact PR52) ; aucune fusion effectuée."
+  },
+  {
+    "date_execution": "2026-12-21T08:56:27+01:00",
+    "resultat": "succes",
+    "lot_id": "2026-12-21_Grok_Veille_Tesla-suivi_V1",
+    "lot_type": "quotidien",
+    "lot_presse_id": "2026-12-21_Grok_Veille-presse_Tesla-suivi_V2",
+    "nouveautes": true,
+    "entrees_ajoutees": 0,
+    "message": "Vidéos conforme (12, copie exacte Make) ; actualités inchangé (SpaceX hors périmètre, aucune entrée Tesla admissible) ; information du jour conforme (SpaceX Flight 16, source officielle lue par Grok) ; prix inchangé (valeurs comparables identiques au 19/12, autres valeurs conservées) ; LOA inchangé (§3e : relevé prix indique aucun déclenchement exceptionnel, annexe hebdomadaire présente à arbitrer) ; occasion inchangé (hors fenêtre) ; marché inchangé (novembre publié) ; journal conforme (47 objets antérieurs conservés) ; aucune fusion effectuée."
+  },
+  {
+    "date_execution": "2026-12-22T08:55:12+01:00",
+    "resultat": "succes",
+    "lot_id": "2026-12-22_Grok_Veille_Tesla-suivi_V1",
+    "lot_type": "quotidien",
+    "lot_presse_id": "2026-12-22_Grok_Veille-presse_Tesla-suivi_V2",
+    "nouveautes": true,
+    "entrees_ajoutees": 0,
+    "message": "Vidéos conforme (12, copie exacte Make) ; actualités non vérifié (Suisse : annonce X ambiguë, acte OFROU non ouvert, ID du lot daté du 22 au lieu du 21, à corriger) ; information du jour conforme (SpaceX insertion orbitale, rattrapage 21/12 PR54) ; prix inchangé sur montants comparables (autres valeurs non relues conservées) ; LOA conforme (rattrapage du relevé lundi 21/12, correctif Claude comparé au JSON Grok, non nouveau relevé mardi) ; occasion inchangé (hors fenêtre) ; marché inchangé (novembre publié) ; journal conforme (rattrapage exact 21/12 PR54) ; aucune fusion effectuée."
+  },
+  {
+    "date_execution": "2026-12-23T08:51:21+01:00",
+    "resultat": "succes",
+    "lot_id": "2026-12-23_Grok_Veille_Tesla-suivi_V1",
+    "lot_type": "quotidien",
+    "lot_presse_id": "2026-12-23_Grok_Veille-presse_Tesla-suivi_V2",
+    "nouveautes": true,
+    "entrees_ajoutees": 0,
+    "message": "Vidéos conforme (12, copie exacte Make) ; actualités non vérifié (Allemagne : ID rubrique à corriger et post ne nomme pas le système ; Powershare : citation tronquée, ID à corriger ; ACEA hors Marché France) ; information du jour conforme (SpaceX, rattrapage 21/12 et 22/12 PR55) ; prix inchangé sur montants comparables, autres valeurs non relues conservées ; LOA conforme (rattrapage 21/12 non publié PR55, pas de nouveau relevé mercredi) ; occasion inchangé (hors fenêtre) ; marché inchangé (novembre publié) ; journal conforme (rattrapage exact 21/12 et 22/12 PR55) ; aucune fusion effectuée."
+  },
+  {
+    "date_execution": "2026-12-24T08:51:02+01:00",
+    "resultat": "succes",
+    "lot_id": "2026-12-24_Grok_Veille_Tesla-suivi_V1",
+    "lot_type": "quotidien",
+    "lot_presse_id": "2026-12-24_Grok_Veille-presse_Tesla-suivi_V2",
+    "nouveautes": true,
+    "entrees_ajoutees": 1,
+    "message": "Vidéos conforme (12, copie exacte Make) ; actualités conforme (Cybercab, annonce Musk attribuée, 1 ajout ; Allemagne/PowerShare/Suisse en attente de preuve conforme) ; information du jour conforme (Musk, rattrapage exact 21–23/12 PR56) ; prix inchangé sur montants comparables, autres valeurs non relues conservées ; LOA conforme (rattrapage du 21/12 PR56 non publié, aucun nouveau relevé jeudi) ; occasion inchangé (hors fenêtre) ; marché inchangé (novembre publié) ; journal conforme (rattrapage exact 21–23/12 PR56) ; aucune fusion effectuée."
   }
 ]

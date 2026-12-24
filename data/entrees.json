@@ -1728,5 +1728,56 @@
     "contradictions": [
       "La date du 20/12 est celle du constat, pas une date de publication originale (page Tesla non datée). Le rétablissement récent est rapporté par Drive Tesla le 19/12 ; date précise de rétablissement non vérifiée. Lecture Grok détaillée et extrait indexé de la page officielle concordants ; ouverture directe de la page rend seulement le résumé."
     ]
+  },
+  {
+    "id": "2026-12-23-cybercab-premiere-livraison-client-externe",
+    "titre": "Cybercab : Elon Musk a déclaré la première livraison à un client externe",
+    "date_publication": "2026-12-23",
+    "date_verification": "2026-12-24",
+    "theme": "Cybercab",
+    "modeles": [
+      "Cybercab"
+    ],
+    "hardware": "",
+    "territoire": "International",
+    "resume": "Le 23 décembre à 18 h 07 (Paris), Elon Musk a déclaré qu’un premier Cybercab avait été livré à un client externe. À 18 h 11, il a ajouté que le véhicule s’était livré lui-même. Ces affirmations sont attribuées à Musk, et ne prouvent pas une disponibilité générale.",
+    "consequence": "Non vérifié pour la France.",
+    "statut": "Annoncé, déploiement à vérifier",
+    "alerte": false,
+    "fsd": null,
+    "prix": null,
+    "sources": [
+      {
+        "role": "originale",
+        "nom": "@elonmusk (compte vérifié, lecture Grok)",
+        "type": "réseau social",
+        "url": "https://x.com/elonmusk/status/2135784277367533998",
+        "date": "2026-12-23",
+        "interet_commercial": "oui",
+        "accessible": true,
+        "id_post": "2135784277367533998",
+        "auteur": "@elonmusk",
+        "compte_verifie": "vérifié (blue)",
+        "heure_publication": "2026-12-23T18:07:07+01:00",
+        "texte_exact": "First Cybercab delivery to an external customer",
+        "date_lecture": "2026-12-24T07:23:33+01:00"
+      },
+      {
+        "role": "originale",
+        "nom": "@elonmusk (compte vérifié, lecture Grok)",
+        "type": "réseau social",
+        "url": "https://x.com/elonmusk/status/2135785442687795521",
+        "date": "2026-12-23",
+        "interet_commercial": "oui",
+        "accessible": true,
+        "id_post": "2135785442687795521",
+        "auteur": "@elonmusk",
+        "compte_verifie": "vérifié (blue)",
+        "heure_publication": "2026-12-23T18:11:45+01:00",
+        "texte_exact": "It delivered itself, naturally",
+        "date_lecture": "2026-12-24T07:23:33+01:00"
+      }
+    ],
+    "contradictions": []
   }
 ]

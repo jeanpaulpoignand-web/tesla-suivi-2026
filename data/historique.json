@@ -263,5 +263,20 @@
     },
     "motif": "Lot quotidien Grok 20/12 07:31, page Tesla France observée à 07:15, ouverture directe et extrait indexé concordants sur le principe ; article Drive Tesla daté du 19/12. Date exacte de rétablissement inconnue.",
     "source_url": "https://www.tesla.com/fr_fr/support/tesla-assisted-driving/transfer"
+  },
+  {
+    "date": "2026-12-24",
+    "id_entree": "2026-12-23-cybercab-premiere-livraison-client-externe",
+    "type": "ajout",
+    "champs_modifies": [
+      "nouvelle_entree"
+    ],
+    "ancienne_valeur": null,
+    "nouvelle_valeur": {
+      "titre": "Cybercab : Elon Musk a déclaré la première livraison à un client externe",
+      "statut": "Annoncé, déploiement à vérifier"
+    },
+    "motif": "Lot quotidien Grok V1 du 24/12, deux posts officiels X lus intégralement, métadonnées concordantes V3 ; audit indépendant requis.",
+    "source_url": "https://x.com/elonmusk/status/2135784277367533998"
   }
 ]
