@@ -1728,5 +1728,109 @@
     "contradictions": [
       "La date du 20/12 est celle du constat, pas une date de publication originale (page Tesla non datée). Le rétablissement récent est rapporté par Drive Tesla le 19/12 ; date précise de rétablissement non vérifiée. Lecture Grok détaillée et extrait indexé de la page officielle concordants ; ouverture directe de la page rend seulement le résumé."
     ]
+  },
+  {
+    "id": "2026-12-23-cybercab-premiere-livraison-client-externe",
+    "titre": "Cybercab : Elon Musk a déclaré la première livraison à un client externe",
+    "date_publication": "2026-12-23",
+    "date_verification": "2026-12-24",
+    "theme": "Cybercab",
+    "modeles": [
+      "Cybercab"
+    ],
+    "hardware": "",
+    "territoire": "International",
+    "resume": "Le 23 décembre à 18 h 07 (Paris), Elon Musk a déclaré qu’un premier Cybercab avait été livré à un client externe. À 18 h 11, il a ajouté que le véhicule s’était livré lui-même. Ces affirmations sont attribuées à Musk, et ne prouvent pas une disponibilité générale.",
+    "consequence": "Non vérifié pour la France.",
+    "statut": "Annoncé, déploiement à vérifier",
+    "alerte": false,
+    "fsd": null,
+    "prix": null,
+    "sources": [
+      {
+        "role": "originale",
+        "nom": "@elonmusk (compte vérifié, lecture Grok)",
+        "type": "réseau social",
+        "url": "https://x.com/elonmusk/status/2135784277367533998",
+        "date": "2026-12-23",
+        "interet_commercial": "oui",
+        "accessible": true,
+        "id_post": "2135784277367533998",
+        "auteur": "@elonmusk",
+        "compte_verifie": "vérifié (blue)",
+        "heure_publication": "2026-12-23T18:07:07+01:00",
+        "texte_exact": "First Cybercab delivery to an external customer",
+        "date_lecture": "2026-12-24T07:23:33+01:00"
+      },
+      {
+        "role": "originale",
+        "nom": "@elonmusk (compte vérifié, lecture Grok)",
+        "type": "réseau social",
+        "url": "https://x.com/elonmusk/status/2135785442687795521",
+        "date": "2026-12-23",
+        "interet_commercial": "oui",
+        "accessible": true,
+        "id_post": "2135785442687795521",
+        "auteur": "@elonmusk",
+        "compte_verifie": "vérifié (blue)",
+        "heure_publication": "2026-12-23T18:11:45+01:00",
+        "texte_exact": "It delivered itself, naturally",
+        "date_lecture": "2026-12-24T07:23:33+01:00"
+      }
+    ],
+    "contradictions": []
+  },
+  {
+    "id": "2026-12-24-fsd-v15-2-reality-view-tap-to-park",
+    "titre": "Tesla annonce le choix du stationnement par appui dans Reality View avec FSD v15.2",
+    "date_publication": "2026-12-24",
+    "date_verification": "2026-12-25",
+    "theme": "FSD",
+    "modeles": [],
+    "hardware": "",
+    "territoire": "International",
+    "resume": "Le 24 décembre à 20 h 00 (Paris), Tesla a annoncé qu’un appui dans Reality View permettra de désigner une place de stationnement, un arrêt au trottoir ou une sortie de garage. La représentation holographique du véhicule permettra de choisir son orientation ; Tesla annonce un déploiement prochain avec FSD v15.2.",
+    "consequence": "Non vérifié pour la France. Aucun pays ni calendrier précis de disponibilité n’est indiqué.",
+    "statut": "Annoncé, déploiement à vérifier",
+    "alerte": false,
+    "fsd": {
+      "etape": "annonce",
+      "pays": null,
+      "acte_officiel": null
+    },
+    "prix": null,
+    "sources": [
+      {
+        "role": "originale",
+        "nom": "@Tesla (compte vérifié, lecture Grok)",
+        "type": "réseau social",
+        "url": "https://x.com/Tesla/status/2136175152350286205",
+        "date": "2026-12-24",
+        "interet_commercial": "oui",
+        "accessible": true,
+        "id_post": "2136175152350286205",
+        "auteur": "@Tesla",
+        "compte_verifie": "vérifié (business)",
+        "heure_publication": "2026-12-24T20:00:19+01:00",
+        "texte_exact": "Tap anywhere in Reality View & FSD will follow: park in a specific spot, pull over at the curb or get out of a garage  A holographic car appears right where you'll park – tap it to flip which way you face  Rolling out shortly with FSD v15.2",
+        "date_lecture": "2026-12-25T07:18:00+01:00"
+      },
+      {
+        "role": "reprise",
+        "nom": "@elonmusk (compte vérifié, lecture Grok)",
+        "type": "réseau social",
+        "url": "https://x.com/elonmusk/status/2136207078473781292",
+        "date": "2026-12-24",
+        "interet_commercial": "oui",
+        "accessible": true,
+        "id_post": "2136207078473781292",
+        "auteur": "@elonmusk",
+        "compte_verifie": "vérifié (blue)",
+        "heure_publication": "2026-12-24T22:07:10+01:00",
+        "texte_exact": "Just tap where you want you car to go!",
+        "date_lecture": "2026-12-25T07:18:00+01:00"
+      }
+    ],
+    "contradictions": []
   }
 ]
