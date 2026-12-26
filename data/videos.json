@@ -1,21 +1,66 @@
 {
   "videos": [
     {
+      "url": "https://www.youtube.com/watch?v=ftiA8a6uqYE",
+      "titre": "TESLA MODEL Y vs PEUGEOT 3008 : 6 510 € de plus, est-ce rentable ?",
+      "chaine": "Yoann en VE ⚡️",
+      "langue": "fr",
+      "mot_cle": "Model Y",
+      "id_video": "ftiA8a6uqYE",
+      "date_publication": "2026-12-25"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=UMku_pRpvcc",
+      "titre": "Tesla Model Y ou Peugeot 3008 d’occasion : laquelle acheter ?",
+      "chaine": "Yoann en VE ⚡️",
+      "langue": "fr",
+      "mot_cle": "Model Y",
+      "id_video": "UMku_pRpvcc",
+      "date_publication": "2026-12-24"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=oAhRhvuulcQ",
+      "titre": "Déjeuner ou travailler dans sa Tesla ? Test des plateaux JOWUA !",
+      "chaine": "TESLA En Aparté",
+      "langue": "fr",
+      "mot_cle": "général",
+      "id_video": "oAhRhvuulcQ",
+      "date_publication": "2026-12-23"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=w0bbzDeHuoY",
+      "titre": "Deux accessoires pour protéger votre TESLA Model Y !  à gagner !",
+      "chaine": "TESLA Geek",
+      "langue": "fr",
+      "mot_cle": "Model Y",
+      "id_video": "w0bbzDeHuoY",
+      "date_publication": "2026-12-23"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=F4qMOyuf2gA",
+      "titre": "Tesla Owners Can FINALLY Get CarPlay!",
+      "chaine": "Robert Rosenfeld",
+      "langue": "fr",
+      "mot_cle": "général",
+      "id_video": "F4qMOyuf2gA",
+      "date_publication": "2026-12-22"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=nvbASfXhDVg",
+      "titre": "Mise à jour de Noël Tesla 2026 : le tour des nouveautés",
+      "chaine": "Tesla Burger",
+      "langue": "fr",
+      "mot_cle": "général",
+      "id_video": "nvbASfXhDVg",
+      "date_publication": "2026-12-22"
+    },
+    {
       "url": "https://www.youtube.com/watch?v=KW-_qTpczyk",
       "titre": "J'installe le POWERWALL 3 de TESLA chez moi !",
       "chaine": "TESLA Geek",
       "langue": "fr",
       "mot_cle": "général",
       "id_video": "KW-_qTpczyk",
-      "date_publication": "2026-12-18"
-    },
-    {
-      "url": "https://www.youtube.com/watch?v=re2eycQW0hY",
-      "titre": "TESLA FSD SUR HW3 : L’EUROPE DÈS 2027 ?",
-      "chaine": "Yoann en VE ⚡️",
-      "langue": "fr",
-      "mot_cle": "général",
-      "id_video": "re2eycQW0hY",
       "date_publication": "2026-12-18"
     },
     {
@@ -26,15 +71,6 @@
       "mot_cle": "Model Y",
       "id_video": "z1W_rTjY56A",
       "date_publication": "2026-12-17"
-    },
-    {
-      "url": "https://www.youtube.com/watch?v=QRLHRWItEl4",
-      "titre": "Sa TESLA livrée neuve mais avec une batterie reconditionnée ?!",
-      "chaine": "TESLA Geek",
-      "langue": "fr",
-      "mot_cle": "général",
-      "id_video": "QRLHRWItEl4",
-      "date_publication": "2026-12-16"
     },
     {
       "url": "https://www.youtube.com/watch?v=kQQv2l-Nd80",
@@ -64,15 +100,6 @@
       "date_publication": "2026-12-14"
     },
     {
-      "url": "https://www.youtube.com/watch?v=y8qGY-o7nTI",
-      "titre": "Enfin un vrai confort dans ma Tesla : Test du coussin de nuque JOWUA",
-      "chaine": "TESLA En Aparté",
-      "langue": "fr",
-      "mot_cle": "général",
-      "id_video": "y8qGY-o7nTI",
-      "date_publication": "2026-12-13"
-    },
-    {
       "url": "https://www.youtube.com/watch?v=7JHeDHX9vow",
       "titre": "Spoiler Carbone Hansshow vs Tesla : Le test sur Model Y",
       "chaine": "Thomas - Blog Tesla",
@@ -80,33 +107,6 @@
       "mot_cle": "Model Y",
       "id_video": "7JHeDHX9vow",
       "date_publication": "2026-12-12"
-    },
-    {
-      "url": "https://www.youtube.com/watch?v=Ax-ebyRMTXc",
-      "titre": "TESLA : Incroyable ! Les anciennes Model S et X retrouvent une seconde jeunesse !",
-      "chaine": "The Choucroute Garage",
-      "langue": "fr",
-      "mot_cle": "général",
-      "id_video": "Ax-ebyRMTXc",
-      "date_publication": "2026-12-11"
-    },
-    {
-      "url": "https://www.youtube.com/watch?v=HgdbK_78GjQ",
-      "titre": "Tesla : ENFIN le Préconditionnement Manuel de la Batterie... et l'Application fait Peau Neuve !",
-      "chaine": "Juste Tomy",
-      "langue": "fr",
-      "mot_cle": "général",
-      "id_video": "HgdbK_78GjQ",
-      "date_publication": "2026-12-11"
-    },
-    {
-      "url": "https://www.youtube.com/watch?v=83BiWY2B4E0",
-      "titre": "MISE À JOUR DE NOËL TESLA 2026 : TOUTES LES NOUVEAUTÉS !",
-      "chaine": "Tesla Astuces",
-      "langue": "fr",
-      "mot_cle": "général",
-      "id_video": "83BiWY2B4E0",
-      "date_publication": "2026-12-09"
     }
   ]
 }

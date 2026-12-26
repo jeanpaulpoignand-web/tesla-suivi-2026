@@ -471,5 +471,15 @@
     "nouveautes": true,
     "entrees_ajoutees": 1,
     "message": "Vidéos conforme (12, copie exacte Make) ; actualités conforme (transfert CEA France, constat du 20/12, date de rétablissement inconnue) ; information du jour conforme (rattrapage 19/12, aucune priorité nouvelle) ; prix conforme (correctif Claude 19/12, huit catalogues historiques préservés, valeurs lues 20/12 inchangées) ; LOA inchangé (dimanche) ; occasion inchangé (hors fenêtre) ; marché inchangé (novembre publié) ; journal conforme (rattrapage exact PR52) ; aucune fusion effectuée."
+  },
+  {
+    "date_execution": "2026-12-26T10:45:00+01:00",
+    "resultat": "succes",
+    "lot_id": "2026-12-26_Grok_Veille_Tesla-suivi_V1",
+    "lot_type": "quotidien",
+    "lot_presse_id": "2026-12-26_Grok_Veille-presse_Tesla-suivi_V2",
+    "nouveautes": false,
+    "entrees_ajoutees": 0,
+    "message": "Correctif par Claude 26/12 (passe ChatGPT de 9 h absente) : vidéos mises à jour (12, copie exacte du fichier Make du jour), actualités inchangées (lot quotidien sans entrée), information du jour inchangée, prix conformes au relevé Grok du 26/12 (inchangés depuis le 25/12 ; écart LOA couvert par la PR n°58), occasion inchangée ; aucune fusion effectuée."
   }
 ]
