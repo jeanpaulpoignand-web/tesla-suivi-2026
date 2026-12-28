@@ -107,6 +107,15 @@
       "source_nom": "Tesla France — configurateurs Model 3 et Model Y (lecture Grok)",
       "source_url": "https://www.tesla.com/fr_fr/model3/design",
       "source_heure": "07:14"
+    },
+    {
+      "date": "2026-12-28",
+      "rubrique": "Prix",
+      "statut": "Confirmé",
+      "texte": "Le 28 décembre, le site officiel Tesla France (lecture Grok, Besançon) affiche pour la Model 3 Propulsion, dans le détail du paiement comptant, un bonus de reprise Tesla de 3 000 € et une prime CEE de 400 €. Le bonus vaut pour les commandes jusqu'au 31 décembre 2026 avec livraison au plus tard le 31 décembre, hors prêts et leasing Tesla.",
+      "source_nom": "Tesla France — configurateur Model 3 (lecture Grok)",
+      "source_url": "https://www.tesla.com/fr_fr/model3/design",
+      "source_heure": "07:27"
     }
   ]
 }
