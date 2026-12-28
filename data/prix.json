@@ -1447,5 +1447,181 @@
       }
     ],
     "note": "Relevé PARTIEL Grok du 19/12/2026 à 07:14 Paris, mode Personnel, Besançon 25000 (2026-12-19_Grok_Releve-prix_Tesla-suivi_V1.md). Versions relues : Model 3 Propulsion et Model Y Propulsion. Model 3 Propulsion : comptant affiché 36 964 € (36 934 € le 18/12), bandeau LOA « 37 003 € Comptant » (37 403 € le 18/12), 288 €/mois (300 € le 18/12), 36 mois, premier loyer 5 830 € ; aucun bandeau CEE ni bonus de reprise affiché le 19/12 : ligne CEE 400 € conservée comme observation historique à confirmer, pas de suppression déduite. Model Y Propulsion : comptant affiché 37 884 € (37 844 € le 18/12), bandeau LOA « 41 583 € Comptant », 246 €/mois (245 € le 18/12), 36 mois, premier loyer 9 200 € ; CEE 3 600–5 700 € et bonus de reprise 4 000 € relus, conditions inchangées, prêts et leasing Tesla exclus. Versions reprises sans relecture (copie du relevé du 14/12) : prix catalogue des 8 versions (le configurateur affiche des montants comptant, base non interchangeable avec le catalogue) et les six autres versions avec leurs aides. Aucun prix net calculé."
+  },
+  {
+    "date_releve": "2026-12-28T07:24:24+01:00",
+    "statut_lecture": "partiel",
+    "source_url_model3": "https://www.tesla.com/fr_fr/model3/design",
+    "source_url_modely": "https://www.tesla.com/fr_fr/modely/design",
+    "source": [
+      "https://www.tesla.com/fr_fr/model3/design",
+      "https://www.tesla.com/fr_fr/modely/design"
+    ],
+    "versions": [
+      {
+        "modele": "Model 3",
+        "version": "Propulsion",
+        "catalogue_eur": 36990,
+        "aides": [
+          {
+            "nom": "Prime CEE",
+            "libelle": "Prime CEE",
+            "montant_eur": -400,
+            "condition": "Ligne « Prime CEE -400 € » dans le détail « Inclus » du configurateur Tesla France, mode Personnel / Comptant, lecture Grok le 23/11/2026 à 07:21:50 ; aucun bandeau Coup de pouce et éligibilité légale non établie.",
+            "nature": "affichage commercial Tesla, non preuve d'éligibilité légale",
+            "source_url": "https://www.tesla.com/fr_fr/model3/design",
+            "statut_verification": "Ligne « Prime CEE -400 € » relue par Grok le 28/12/2026 à 07:27 Paris dans le détail « Personnel: Comptant » (Besançon 25000) ; aucun bandeau Coup de pouce ; éligibilité légale non validée."
+          },
+          {
+            "nom": "Bonus de reprise Tesla",
+            "libelle": "Bonus de reprise Tesla",
+            "montant_eur": -3000,
+            "condition": "Reprise Propulsion, commandes du 01/10 au 31/12/2026 inclus selon stocks, livraison au plus tard le 31/12/2026, prêts et leasing Tesla exclus. Lu à 3 000 € dans le détail Comptant sur tesla.com le 28/12/2026 (lecture Grok).",
+            "nature": "affichage commercial Tesla, non preuve d'éligibilité légale",
+            "source_url": "https://www.tesla.com/fr_fr/model3/design",
+            "statut_verification": "Ligne « Bonus de reprise Tesla -3 000 € » lue par Grok le 28/12/2026 à 07:27 Paris dans le détail « Personnel: Comptant » (Besançon 25000), conditions lues dans « Voir les critères » ; non affichée en vue LOA ; aucune garantie d'éligibilité individuelle.",
+            "condition_detail": "Model 3 Propulsion commandée du 01/10 au 31/12/2026 inclus, sous réserve de stocks ; livraison au plus tard le 31/12/2026 (7 jours calendaires après mise à disposition sinon) ; bonus non appliqué si la livraison n'a pas lieu avant la date limite, sauf report imputable à Tesla. Véhicule repris immatriculé dans le pays de livraison au nom de l'acheteur, de son conjoint ou des deux. Occasion et Occasion Certifiés (CPO) Tesla exclus ; prêts et leasing Tesla exclus. Véhicules d'essai et d'exposition, comptant et financement tiers éligibles."
+          }
+        ]
+      },
+      {
+        "modele": "Model 3",
+        "version": "Grande Autonomie, Propulsion",
+        "catalogue_eur": 44990,
+        "aides": [
+          {
+            "nom": "Prime CEE",
+            "libelle": "Prime CEE",
+            "montant_eur": -400,
+            "condition": "Affichage commercial inclus au comptant, sans preuve d'éligibilité légale au Coup de pouce.",
+            "nature": "affichage commercial Tesla, non preuve d'éligibilité légale",
+            "source_url": "https://www.tesla.com/fr_fr/model3/design#overview",
+            "statut_verification": "affichage Tesla lu ; éligibilité légale non validée",
+            "condition_detail": "Ligne incluse dans le détail Personnel / Comptant, avec les taxes ; aucun complément cliquable sur cette ligne. Aucun revenu ni nombre de parts demandé dans les écrans visités. Ne permet pas de conclure à l'éligibilité légale au Coup de pouce."
+          }
+        ]
+      },
+      {
+        "modele": "Model 3",
+        "version": "Grande Autonomie Transmission Intégrale",
+        "catalogue_eur": 49990,
+        "aides": [
+          {
+            "nom": "Prime CEE",
+            "libelle": "Prime CEE",
+            "montant_eur": -400,
+            "condition": "Affichage commercial inclus au comptant, sans preuve d'éligibilité légale au Coup de pouce.",
+            "nature": "affichage commercial Tesla, non preuve d'éligibilité légale",
+            "source_url": "https://www.tesla.com/fr_fr/model3/design#overview",
+            "statut_verification": "affichage Tesla lu ; éligibilité légale non validée",
+            "condition_detail": "Ligne incluse dans le détail Personnel / Comptant, avec les taxes ; aucun complément cliquable sur cette ligne. Aucun revenu ni nombre de parts demandé dans les écrans visités. Ne permet pas de conclure à l'éligibilité légale au Coup de pouce."
+          }
+        ]
+      },
+      {
+        "modele": "Model 3",
+        "version": "Performance",
+        "catalogue_eur": 57490,
+        "aides": [
+          {
+            "nom": "Prime CEE",
+            "libelle": "Prime CEE",
+            "montant_eur": -400,
+            "condition": "Affichage commercial inclus au comptant, sans preuve d'éligibilité légale au Coup de pouce.",
+            "nature": "affichage commercial Tesla, non preuve d'éligibilité légale",
+            "source_url": "https://www.tesla.com/fr_fr/model3/design#overview",
+            "statut_verification": "affichage Tesla lu ; éligibilité légale non validée",
+            "condition_detail": "Ligne incluse dans le détail Personnel / Comptant, avec les taxes ; aucun complément cliquable sur cette ligne. Aucun revenu ni nombre de parts demandé dans les écrans visités. Ne permet pas de conclure à l'éligibilité légale au Coup de pouce."
+          }
+        ]
+      },
+      {
+        "modele": "Model Y",
+        "version": "Propulsion",
+        "catalogue_eur": 40990,
+        "aides": [
+          {
+            "nom": "Prime CEE (Coup de Pouce)",
+            "libelle": "Prime CEE (Coup de Pouce)",
+            "montant_eur": -3600,
+            "condition": "Selon revenus et critères gouvernementaux, sans garantie d'éligibilité légale ni de montant individuel.",
+            "nature": "affichage commercial Tesla, non preuve d'éligibilité légale",
+            "source_url": "https://www.tesla.com/fr_fr/modely/design#overview",
+            "statut_verification": "Bandeau relu par Grok le 28/12/2026 à 07:24-07:28 Paris : fourchette 3 600 à 5 700 €, cumulable avec le bonus de reprise de 4 000 € ; détail Comptant « -3 600 € » ; éligibilité légale non validée.",
+            "montant_min": 3600,
+            "montant_max": 5700,
+            "source": "Tesla France — bandeau du configurateur Model Y",
+            "conditions_fourchette": "Affichée sur Model Y Propulsion et Grande Autonomie Propulsion, dont Premium ; montant dépendant des revenus et des critères gouvernementaux. Prime incluse dans le total Comptant. Fourchette commerciale au bandeau ; aucun revenu ni nombre de parts renseigné. Ambiguïté conservée : texte près des versions hors prime, panneau Comptant prime incluse. Ces affichages commerciaux ne prouvent pas l'éligibilité légale.",
+            "condition_detail": "Affichée sur Model Y Propulsion et Grande Autonomie Propulsion, dont Premium ; montant dépendant des revenus et des critères gouvernementaux. Prime incluse dans le total Comptant. Fourchette commerciale au bandeau ; aucun revenu ni nombre de parts renseigné. Ambiguïté conservée : texte près des versions hors prime, panneau Comptant prime incluse. Ces affichages commerciaux ne prouvent pas l'éligibilité légale."
+          },
+          {
+            "nom": "Bonus de reprise Tesla",
+            "libelle": "Bonus de reprise Tesla",
+            "montant_eur": -4000,
+            "condition": "Reprise Propulsion, commandes du 01/10 au 31/12/2026 selon stocks, financement/leasing Tesla exclus. Lu à 4 000 € sur tesla.com le 15/11/2026 (5 000 € lus le 31/10).",
+            "nature": "affichage commercial Tesla, non preuve d'éligibilité légale",
+            "source_url": "https://www.tesla.com/fr_fr/modely/design#overview",
+            "statut_verification": "Lecture navigateur Grok 28/12/2026 07:24-07:28 Paris, 4 000 €, conditions inchangées (commandes du 01/10 au 31/12/2026, livraison au plus tard le 31/12/2026, prêts et leasing Tesla exclus, réservé au comptant) ; aucune garantie d'éligibilité individuelle.",
+            "condition_detail": "Propulsion seulement ; reprise d'un véhicule immatriculé dans le pays de livraison au nom de l'acheteur et/ou de son conjoint. Commandes du 01/10 au 31/12/2026 inclus, stocks disponibles ; livraison au 31/12/2026 et retrait sous 7 jours, avec exceptions en cas d'indisponibilité ou de retard imputable à Tesla. Occasion exclue ; démonstration/exposition admise. Comptant ou financement tiers admis ; financement/leasing Tesla exclus. Offre révocable selon stocks, indépendante des aides publiques. Case non cochée lors de la lecture."
+          }
+        ]
+      },
+      {
+        "modele": "Model Y",
+        "version": "Premium Grande Autonomie Propulsion",
+        "catalogue_eur": 46990,
+        "aides": [
+          {
+            "nom": "Prime CEE (Coup de Pouce)",
+            "libelle": "Prime CEE (Coup de Pouce)",
+            "montant_eur": -3600,
+            "condition": "Selon revenus et critères gouvernementaux, sans garantie d'éligibilité légale ni de montant individuel.",
+            "nature": "affichage commercial Tesla, non preuve d'éligibilité légale",
+            "source_url": "https://www.tesla.com/fr_fr/modely/design#overview",
+            "statut_verification": "affichage Tesla lu ; éligibilité légale non validée",
+            "montant_min": 3600,
+            "montant_max": 5700,
+            "source": "Tesla France — bandeau du configurateur Model Y",
+            "conditions_fourchette": "Affichée sur Model Y Propulsion et Grande Autonomie Propulsion, dont Premium ; montant dépendant des revenus et des critères gouvernementaux. Prime incluse dans le total Comptant. Fourchette commerciale au bandeau ; aucun revenu ni nombre de parts renseigné. Ambiguïté conservée : texte près des versions hors prime, panneau Comptant prime incluse. Ces affichages commerciaux ne prouvent pas l'éligibilité légale.",
+            "condition_detail": "Affichée sur Model Y Propulsion et Grande Autonomie Propulsion, dont Premium ; montant dépendant des revenus et des critères gouvernementaux. Prime incluse dans le total Comptant. Fourchette commerciale au bandeau ; aucun revenu ni nombre de parts renseigné. Ambiguïté conservée : texte près des versions hors prime, panneau Comptant prime incluse. Ces affichages commerciaux ne prouvent pas l'éligibilité légale."
+          }
+        ]
+      },
+      {
+        "modele": "Model Y",
+        "version": "Grande Autonomie Transmission Intégrale",
+        "catalogue_eur": 53990,
+        "aides": [
+          {
+            "nom": "Prime CEE",
+            "libelle": "Prime CEE",
+            "montant_eur": -400,
+            "condition": "Affichage commercial inclus au comptant, sans preuve d'éligibilité légale au Coup de pouce.",
+            "nature": "affichage commercial Tesla, non preuve d'éligibilité légale",
+            "source_url": "https://www.tesla.com/fr_fr/modely/design#overview",
+            "statut_verification": "affichage Tesla lu ; éligibilité légale non validée",
+            "condition_detail": "Ligne incluse dans le détail Personnel / Comptant, avec les taxes ; aucun complément cliquable sur cette ligne. Aucun revenu ni nombre de parts demandé dans les écrans visités. Ne permet pas de conclure à l'éligibilité légale au Coup de pouce."
+          }
+        ]
+      },
+      {
+        "modele": "Model Y",
+        "version": "Performance",
+        "catalogue_eur": 62990,
+        "aides": [
+          {
+            "nom": "Prime CEE",
+            "libelle": "Prime CEE",
+            "montant_eur": -400,
+            "condition": "Affichage commercial inclus au comptant, sans preuve d'éligibilité légale au Coup de pouce.",
+            "nature": "affichage commercial Tesla, non preuve d'éligibilité légale",
+            "source_url": "https://www.tesla.com/fr_fr/modely/design#overview",
+            "statut_verification": "affichage Tesla lu ; éligibilité légale non validée",
+            "condition_detail": "Ligne incluse dans le détail Personnel / Comptant, avec les taxes ; aucun complément cliquable sur cette ligne. Aucun revenu ni nombre de parts demandé dans les écrans visités. Ne permet pas de conclure à l'éligibilité légale au Coup de pouce."
+          }
+        ]
+      }
+    ],
+    "note": "Relevé PARTIEL Grok du 28/12/2026, Model Y Propulsion 07:24-07:28 et Model 3 Propulsion 07:25-07:27 Paris, mode Personnel, Besançon 25000 (2026-12-28_Grok_Releve-prix_Tesla-suivi_V1.md). Versions relues : Model 3 Propulsion et Model Y Propulsion. Model 3 Propulsion : détail « Personnel: Comptant » ouvert ; il affiche « Bonus de reprise Tesla -3 000 € » (conditions lues : commandes du 01/10 au 31/12/2026, livraison au 31/12/2026, prêts et leasing Tesla exclus) et « Prime CEE -400 € » : le bonus de reprise est réintégré à ce relevé, la CEE 400 € est relue ; carte Comptant 36 990 €, détail Comptant 36 964 €, bandeau LOA « 37 003 € Comptant », 288 €/mois, 36 mois, premier loyer 5 830 €. Vue LOA sans prime ni bonus affichés : ne pas en déduire une date d'apparition de l'offre. Model Y Propulsion : carte Comptant 40 990 €, détail Comptant 37 884 €, bandeau LOA « 41 583 € Comptant », 246 €/mois, 36 mois, premier loyer 9 200 € ; CEE 3 600–5 700 € et bonus de reprise 4 000 € relus, conditions inchangées. Versions reprises sans relecture (copie du relevé du 19/12) : les six autres versions avec leurs aides ; prix catalogue des 8 versions conservés (36 990 € et 40 990 € concordent avec les cartes Comptant lues le 28/12). Aucun prix net calculé. Correctif par Claude, lecture Grok prioritaire."
   }
 ]
