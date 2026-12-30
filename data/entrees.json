@@ -1728,5 +1728,42 @@
     "contradictions": [
       "La date du 20/12 est celle du constat, pas une date de publication originale (page Tesla non datée). Le rétablissement récent est rapporté par Drive Tesla le 19/12 ; date précise de rétablissement non vérifiée. Lecture Grok détaillée et extrait indexé de la page officielle concordants ; ouverture directe de la page rend seulement le résumé."
     ]
+  },
+  {
+    "id": "2026-12-30-fsd-malaisie-thailande-annonce",
+    "titre": "Malaisie et Thaïlande : Tesla Asia annonce l'arrivée prochaine de FSD Supervised v14",
+    "date_publication": "2026-12-30",
+    "date_verification": "2026-12-30",
+    "theme": "FSD",
+    "modeles": [],
+    "hardware": null,
+    "territoire": "International (Asie)",
+    "resume": "Le 30 décembre à 07 h 01 (Paris), le compte officiel de Tesla en Asie (@Tesla_Asia) a publié : « FSD Supervised v14 coming soon to Malaysia & Thailand » (FSD Supervised v14 bientôt en Malaisie et en Thaïlande). Le post n'indique pas de date de déploiement.",
+    "consequence": "Aucune annonce pour la France dans ce post. Non vérifié pour la France.",
+    "statut": "Annoncé, déploiement à vérifier",
+    "alerte": false,
+    "fsd": {
+      "etape": "annonce"
+    },
+    "prix": null,
+    "sources": [
+      {
+        "role": "originale",
+        "nom": "@Tesla_Asia sur X (Tesla Asia)",
+        "type": "réseau social",
+        "url": "https://x.com/Tesla_Asia/status/2138153427754684602",
+        "date": "2026-12-30",
+        "interet_commercial": "oui",
+        "accessible": true,
+        "id_post": "2138153427754684602",
+        "auteur": "@Tesla_Asia",
+        "statut_verifie": "oui (compte vérifié, type business)",
+        "heure_publication": "2026-12-30T07:01:16+01:00",
+        "texte_exact": "FSD Supervised v14 coming soon to Malaysia 🇲🇾 & Thailand 🇹🇭"
+      }
+    ],
+    "contradictions": [
+      "Post X officiel cité par Grok (lot du 30/12, texte exact et identifiant fournis), non rouvert par Claude conformément à la règle du 23/11/2026. Aucune date de déploiement ni autorisation locale citée."
+    ]
   }
 ]
