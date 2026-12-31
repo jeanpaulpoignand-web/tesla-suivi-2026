@@ -1728,5 +1728,130 @@
     "contradictions": [
       "La date du 20/12 est celle du constat, pas une date de publication originale (page Tesla non datée). Le rétablissement récent est rapporté par Drive Tesla le 19/12 ; date précise de rétablissement non vérifiée. Lecture Grok détaillée et extrait indexé de la page officielle concordants ; ouverture directe de la page rend seulement le résumé."
     ]
+  },
+  {
+    "id": "2026-12-30-fsd-malaisie-thailande-annonce",
+    "titre": "Malaisie et Thaïlande : Tesla Asia annonce l'arrivée prochaine de FSD Supervised v14",
+    "date_publication": "2026-12-30",
+    "date_verification": "2026-12-30",
+    "theme": "FSD",
+    "modeles": [],
+    "hardware": null,
+    "territoire": "International (Asie)",
+    "resume": "Le 30 décembre à 07 h 01 (Paris), le compte officiel de Tesla en Asie (@Tesla_Asia) a publié : « FSD Supervised v14 coming soon to Malaysia & Thailand » (FSD Supervised v14 bientôt en Malaisie et en Thaïlande). Le post n'indique pas de date de déploiement.",
+    "consequence": "Aucune annonce pour la France dans ce post. Non vérifié pour la France.",
+    "statut": "Annoncé, déploiement à vérifier",
+    "alerte": false,
+    "fsd": {
+      "etape": "annonce"
+    },
+    "prix": null,
+    "sources": [
+      {
+        "role": "originale",
+        "nom": "@Tesla_Asia sur X (Tesla Asia)",
+        "type": "réseau social",
+        "url": "https://x.com/Tesla_Asia/status/2138153427754684602",
+        "date": "2026-12-30",
+        "interet_commercial": "oui",
+        "accessible": true,
+        "id_post": "2138153427754684602",
+        "auteur": "@Tesla_Asia",
+        "statut_verifie": "oui (compte vérifié, type business)",
+        "heure_publication": "2026-12-30T07:01:16+01:00",
+        "texte_exact": "FSD Supervised v14 coming soon to Malaysia 🇲🇾 & Thailand 🇹🇭"
+      }
+    ],
+    "contradictions": [
+      "Post X officiel cité par Grok (lot du 30/12, texte exact et identifiant fournis), non rouvert par Claude conformément à la règle du 23/11/2026. Aucune date de déploiement ni autorisation locale citée."
+    ]
+  },
+  {
+    "id": "2026-12-30-production-shanghai-million-2026",
+    "titre": "Chine : Tesla Asia annonce que Giga Shanghai a produit son millionième véhicule de 2026",
+    "date_publication": "2026-12-30",
+    "date_verification": "2026-12-31",
+    "theme": "Production",
+    "modeles": [],
+    "hardware": null,
+    "territoire": "International (Chine)",
+    "resume": "Le 30 décembre à 12 h 03 (Paris), le compte officiel de Tesla en Asie (@Tesla_Asia) a publié : « Giga Shanghai has produced its 1 millionth vehicle of 2026 » (Giga Shanghai a produit son millionième véhicule de 2026). Le post ne donne pas la répartition entre Model 3 et Model Y.",
+    "consequence": "Aucune annonce pour la France dans ce post. Non vérifié pour la France.",
+    "statut": "Annoncé, déploiement à vérifier",
+    "alerte": false,
+    "fsd": null,
+    "prix": null,
+    "sources": [
+      {
+        "role": "originale",
+        "nom": "@Tesla_Asia sur X (Tesla Asia)",
+        "type": "réseau social",
+        "url": "https://x.com/Tesla_Asia/status/2138229454711464106",
+        "date": "2026-12-30",
+        "interet_commercial": "oui",
+        "accessible": true,
+        "id_post": "2138229454711464106",
+        "auteur": "@Tesla_Asia",
+        "statut_verifie": "oui (compte vérifié, type business)",
+        "heure_publication": "2026-12-30T12:03:23+01:00",
+        "texte_exact": "Giga Shanghai has produced its 1 millionth vehicle of 2026 🎉\n\nThank you to all our owners and supporters ❤️"
+      },
+      {
+        "role": "complementaire",
+        "nom": "Tesla Mag",
+        "type": "média spécialisé",
+        "url": "https://www.tesla-mag.com/giga-shanghai-1-million-tesla-2026/",
+        "date": "2026-12-30",
+        "interet_commercial": "inconnu",
+        "accessible": false
+      }
+    ],
+    "contradictions": [
+      "Post X officiel cité par Grok (lot du 31/12/2026, texte exact et identifiant fournis), non rouvert par Claude conformément à la règle du 23/11/2026. Reprise Tesla Mag non ouverte par Claude."
+    ]
+  },
+  {
+    "id": "2026-12-30-cybercab-animaux-conditions",
+    "titre": "Cybercab : Elon Musk a déclaré que les conditions d'utilisation seront ajustées pour voyager avec des animaux",
+    "date_publication": "2026-12-30",
+    "date_verification": "2026-12-31",
+    "theme": "Cybercab",
+    "modeles": [],
+    "hardware": null,
+    "territoire": "International (États-Unis)",
+    "resume": "Elon Musk a déclaré le 30 décembre à 15 h 11 (Paris) sur X que les conditions d'utilisation du Cybercab seront ajustées pour que l'on puisse voyager avec ses animaux, qu'ils soient ou non des animaux d'assistance, les passagers restant responsables de laisser le Cybercab propre. Le post ne donne pas de date d'application.",
+    "consequence": "Non vérifié pour la France. Aucun effet établi sur les offres Model 3 et Model Y en France.",
+    "statut": "Annoncé, déploiement à vérifier",
+    "alerte": false,
+    "fsd": null,
+    "prix": null,
+    "sources": [
+      {
+        "role": "originale",
+        "nom": "@elonmusk sur X",
+        "type": "réseau social",
+        "url": "https://x.com/elonmusk/status/2138276671379890615",
+        "date": "2026-12-30",
+        "interet_commercial": "inconnu",
+        "accessible": true,
+        "id_post": "2138276671379890615",
+        "auteur": "@elonmusk",
+        "statut_verifie": "compte officiel @elonmusk (liste du contrat V1.3)",
+        "heure_publication": "2026-12-30T15:11:00+01:00",
+        "texte_exact": "Will adjust terms of service, so people can travel with their pets, whether or not they’re service animals. \n\nPeople still own the outcome of leaving the Cybercab clean, but it’s important to be able to travel with your pets."
+      },
+      {
+        "role": "complementaire",
+        "nom": "Tesla Mag",
+        "type": "média spécialisé",
+        "url": "https://www.tesla-mag.com/cybercab-animaux-de-compagnie-robotaxi-tesla/",
+        "date": "2026-12-30",
+        "interet_commercial": "inconnu",
+        "accessible": false
+      }
+    ],
+    "contradictions": [
+      "Déclaration d'Elon Musk, non vérifiée indépendamment ; aucune date d'application. Citation lue par Grok (lot du 31/12/2026), non rouverte par Claude (règle du 23/11/2026). Reprise Tesla Mag non ouverte par Claude."
+    ]
   }
 ]

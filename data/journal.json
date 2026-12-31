@@ -471,5 +471,15 @@
     "nouveautes": true,
     "entrees_ajoutees": 1,
     "message": "Vidéos conforme (12, copie exacte Make) ; actualités conforme (transfert CEA France, constat du 20/12, date de rétablissement inconnue) ; information du jour conforme (rattrapage 19/12, aucune priorité nouvelle) ; prix conforme (correctif Claude 19/12, huit catalogues historiques préservés, valeurs lues 20/12 inchangées) ; LOA inchangé (dimanche) ; occasion inchangé (hors fenêtre) ; marché inchangé (novembre publié) ; journal conforme (rattrapage exact PR52) ; aucune fusion effectuée."
+  },
+  {
+    "date_execution": "2026-12-31T10:40:00+01:00",
+    "resultat": "succes",
+    "lot_id": "2026-12-31_Grok_Veille_Tesla-suivi_V1",
+    "lot_type": "quotidien",
+    "lot_presse_id": "2026-12-31_Grok_Veille-presse_Tesla-suivi_V2",
+    "nouveautes": true,
+    "entrees_ajoutees": 3,
+    "message": "Correctif par Claude 31/12 (passe ChatGPT de 9 h incomplète, sans PR) : vidéos mises à jour (12, copie exacte du fichier Make du jour) ; actualités : ajout du millionième véhicule 2026 de Giga Shanghai (@Tesla_Asia) et de la déclaration d'Elon Musk sur les animaux dans le Cybercab (posts officiels cités avec texte exact), reprise de l'annonce @Tesla_Asia FSD Malaisie/Thaïlande du 30/12 (identique à la PR n°63) ; information du jour inchangée ; prix : LOA Model 3 Propulsion lue à 301 €/mois par Grok le 31/12, mise à jour de data/loa.json préparée pour ChatGPT ; occasion inchangée ; aucune fusion effectuée."
   }
 ]
