@@ -107,6 +107,15 @@
       "source_nom": "Tesla France — configurateurs Model 3 et Model Y (lecture Grok)",
       "source_url": "https://www.tesla.com/fr_fr/model3/design",
       "source_heure": "07:14"
+    },
+    {
+      "date": "2027-01-01",
+      "rubrique": "Prix",
+      "statut": "Confirmé",
+      "texte": "Le 1er janvier 2027, le site officiel Tesla France (lecture Grok, Besançon) n'affiche plus le bonus de reprise Tesla (4 000 € sur la Model Y Propulsion et 3 000 € sur la Model 3 Propulsion jusqu'au 31 décembre) ; les prix comptant (37 884 € et 36 964 €) et les primes CEE affichées (3 600 € et 400 €) sont inchangés. La LOA 36 mois passe à 485 € par mois pour la Model Y Propulsion (246 € la veille) et à 476 € pour la Model 3 Propulsion (301 € la veille).",
+      "source_nom": "Tesla France — configurateurs Model Y et Model 3 (lecture Grok)",
+      "source_url": "https://www.tesla.com/fr_fr/modely/design",
+      "source_heure": "07:15"
     }
   ]
 }
