@@ -1728,5 +1728,267 @@
     "contradictions": [
       "La date du 20/12 est celle du constat, pas une date de publication originale (page Tesla non datée). Le rétablissement récent est rapporté par Drive Tesla le 19/12 ; date précise de rétablissement non vérifiée. Lecture Grok détaillée et extrait indexé de la page officielle concordants ; ouverture directe de la page rend seulement le résumé."
     ]
+  },
+  {
+    "id": "2026-12-30-fsd-malaisie-thailande-annonce",
+    "titre": "Malaisie et Thaïlande : Tesla Asia annonce l'arrivée prochaine de FSD Supervised v14",
+    "date_publication": "2026-12-30",
+    "date_verification": "2026-12-30",
+    "theme": "FSD",
+    "modeles": [],
+    "hardware": null,
+    "territoire": "International (Asie)",
+    "resume": "Le 30 décembre à 07 h 01 (Paris), le compte officiel de Tesla en Asie (@Tesla_Asia) a publié : « FSD Supervised v14 coming soon to Malaysia & Thailand » (FSD Supervised v14 bientôt en Malaisie et en Thaïlande). Le post n'indique pas de date de déploiement.",
+    "consequence": "Aucune annonce pour la France dans ce post. Non vérifié pour la France.",
+    "statut": "Annoncé, déploiement à vérifier",
+    "alerte": false,
+    "fsd": {
+      "etape": "annonce"
+    },
+    "prix": null,
+    "sources": [
+      {
+        "role": "originale",
+        "nom": "@Tesla_Asia sur X (Tesla Asia)",
+        "type": "réseau social",
+        "url": "https://x.com/Tesla_Asia/status/2138153427754684602",
+        "date": "2026-12-30",
+        "interet_commercial": "oui",
+        "accessible": true,
+        "id_post": "2138153427754684602",
+        "auteur": "@Tesla_Asia",
+        "statut_verifie": "oui (compte vérifié, type business)",
+        "heure_publication": "2026-12-30T07:01:16+01:00",
+        "texte_exact": "FSD Supervised v14 coming soon to Malaysia 🇲🇾 & Thailand 🇹🇭"
+      }
+    ],
+    "contradictions": [
+      "Post X officiel cité par Grok (lot du 30/12, texte exact et identifiant fournis), non rouvert par Claude conformément à la règle du 23/11/2026. Aucune date de déploiement ni autorisation locale citée."
+    ]
+  },
+  {
+    "id": "2026-12-30-production-shanghai-million-2026",
+    "titre": "Chine : Tesla Asia annonce que Giga Shanghai a produit son millionième véhicule de 2026",
+    "date_publication": "2026-12-30",
+    "date_verification": "2026-12-31",
+    "theme": "Production",
+    "modeles": [],
+    "hardware": null,
+    "territoire": "International (Chine)",
+    "resume": "Le 30 décembre à 12 h 03 (Paris), le compte officiel de Tesla en Asie (@Tesla_Asia) a publié : « Giga Shanghai has produced its 1 millionth vehicle of 2026 » (Giga Shanghai a produit son millionième véhicule de 2026). Le post ne donne pas la répartition entre Model 3 et Model Y.",
+    "consequence": "Aucune annonce pour la France dans ce post. Non vérifié pour la France.",
+    "statut": "Annoncé, déploiement à vérifier",
+    "alerte": false,
+    "fsd": null,
+    "prix": null,
+    "sources": [
+      {
+        "role": "originale",
+        "nom": "@Tesla_Asia sur X (Tesla Asia)",
+        "type": "réseau social",
+        "url": "https://x.com/Tesla_Asia/status/2138229454711464106",
+        "date": "2026-12-30",
+        "interet_commercial": "oui",
+        "accessible": true,
+        "id_post": "2138229454711464106",
+        "auteur": "@Tesla_Asia",
+        "statut_verifie": "oui (compte vérifié, type business)",
+        "heure_publication": "2026-12-30T12:03:23+01:00",
+        "texte_exact": "Giga Shanghai has produced its 1 millionth vehicle of 2026 🎉\n\nThank you to all our owners and supporters ❤️"
+      },
+      {
+        "role": "complementaire",
+        "nom": "Tesla Mag",
+        "type": "média spécialisé",
+        "url": "https://www.tesla-mag.com/giga-shanghai-1-million-tesla-2026/",
+        "date": "2026-12-30",
+        "interet_commercial": "inconnu",
+        "accessible": false
+      }
+    ],
+    "contradictions": [
+      "Post X officiel cité par Grok (lot du 31/12/2026, texte exact et identifiant fournis), non rouvert par Claude conformément à la règle du 23/11/2026. Reprise Tesla Mag non ouverte par Claude."
+    ]
+  },
+  {
+    "id": "2026-12-30-cybercab-animaux-conditions",
+    "titre": "Cybercab : Elon Musk a déclaré que les conditions d'utilisation seront ajustées pour voyager avec des animaux",
+    "date_publication": "2026-12-30",
+    "date_verification": "2026-12-31",
+    "theme": "Cybercab",
+    "modeles": [],
+    "hardware": null,
+    "territoire": "International (États-Unis)",
+    "resume": "Elon Musk a déclaré le 30 décembre à 15 h 11 (Paris) sur X que les conditions d'utilisation du Cybercab seront ajustées pour que l'on puisse voyager avec ses animaux, qu'ils soient ou non des animaux d'assistance, les passagers restant responsables de laisser le Cybercab propre. Le post ne donne pas de date d'application.",
+    "consequence": "Non vérifié pour la France. Aucun effet établi sur les offres Model 3 et Model Y en France.",
+    "statut": "Annoncé, déploiement à vérifier",
+    "alerte": false,
+    "fsd": null,
+    "prix": null,
+    "sources": [
+      {
+        "role": "originale",
+        "nom": "@elonmusk sur X",
+        "type": "réseau social",
+        "url": "https://x.com/elonmusk/status/2138276671379890615",
+        "date": "2026-12-30",
+        "interet_commercial": "inconnu",
+        "accessible": true,
+        "id_post": "2138276671379890615",
+        "auteur": "@elonmusk",
+        "statut_verifie": "compte officiel @elonmusk (liste du contrat V1.3)",
+        "heure_publication": "2026-12-30T15:11:00+01:00",
+        "texte_exact": "Will adjust terms of service, so people can travel with their pets, whether or not they’re service animals. \n\nPeople still own the outcome of leaving the Cybercab clean, but it’s important to be able to travel with your pets."
+      },
+      {
+        "role": "complementaire",
+        "nom": "Tesla Mag",
+        "type": "média spécialisé",
+        "url": "https://www.tesla-mag.com/cybercab-animaux-de-compagnie-robotaxi-tesla/",
+        "date": "2026-12-30",
+        "interet_commercial": "inconnu",
+        "accessible": false
+      }
+    ],
+    "contradictions": [
+      "Déclaration d'Elon Musk, non vérifiée indépendamment ; aucune date d'application. Citation lue par Grok (lot du 31/12/2026), non rouverte par Claude (règle du 23/11/2026). Reprise Tesla Mag non ouverte par Claude."
+    ]
+  },
+  {
+    "id": "2027-01-01-prix-bonus-reprise-loa",
+    "titre": "France : le bonus de reprise Tesla n'est plus affiché, et les mensualités LOA augmentent sur les Model Y et Model 3 Propulsion",
+    "date_publication": "2027-01-01",
+    "date_verification": "2027-01-02",
+    "theme": "Prix France",
+    "modeles": [
+      "Model 3",
+      "Model Y"
+    ],
+    "hardware": null,
+    "territoire": "France",
+    "resume": "Le 01/01/2027, entre 07:15 et 07:24 (Paris), les configurateurs publics Tesla France ont été lus en visiteur. Le bonus de reprise Tesla, affiché la veille à 4 000 € pour le Model Y Propulsion et à 3 000 € pour le Model 3 Propulsion, n'apparaît plus, ni son lien « Voir les critères ». Le bandeau « Coup de pouce » du Model Y, qui indiquait 3 600 € à 5 700 €, est absent ; le détail affiche toujours « Prime CEE « Coup de pouce » » −3 600 €. La prime CEE du Model 3 reste −400 €. Les prix comptant affichés sont inchangés : 37 884 € (Model Y Propulsion) et 36 964 € (Model 3 Propulsion). LOA 36 mois : Model Y Propulsion 246 €/mois le 31/12 → 485 €/mois, taux débiteur fixe 0 % → 8,10 %, option d'achat 23 774 € → 22 039 €, 1er loyer majoré de 9 200 € inchangé ; Model 3 Propulsion 301 €/mois le 31/12 → 476 €/mois, taux débiteur fixe 0 % → 7,74 %, option d'achat 21 084 € et 1er loyer majoré de 5 830 € inchangés. La simulation est indiquée « valable jusqu'au 01/01/2027 ». L'offre de financement affichée vise les dossiers soumis entre le 1er janvier 2027 et le 31 mars 2027, livrés avant le 31 mars 2027.",
+    "consequence": "Pour un acheteur en France, le bonus de reprise n'est plus visible sur ces deux pages, et la mensualité LOA affichée est plus élevée qu'au 31/12/2026, à prix comptant inchangé.",
+    "statut": "Confirmé",
+    "alerte": true,
+    "fsd": null,
+    "prix": null,
+    "sources": [
+      {
+        "role": "originale",
+        "nom": "Configurateur Tesla France, Model Y",
+        "type": "Tesla",
+        "url": "https://www.tesla.com/fr_fr/modely/design",
+        "date": null,
+        "interet_commercial": "oui",
+        "accessible": true,
+        "heure_lecture": "2027-01-01T07:15:29+01:00"
+      },
+      {
+        "role": "originale",
+        "nom": "Configurateur Tesla France, Model 3",
+        "type": "Tesla",
+        "url": "https://www.tesla.com/fr_fr/model3/design",
+        "date": null,
+        "interet_commercial": "oui",
+        "accessible": true,
+        "heure_lecture": "2027-01-01T07:17:16+01:00"
+      }
+    ],
+    "contradictions": [
+      "Relevé de configurateur daté du 01/01/2027, pas une offre ferme ; mêmes valeurs constatées par Grok le 02/01. Lecture Grok ; pas de double lecture propre de ChatGPT."
+    ]
+  },
+  {
+    "id": "2026-12-31-tesla-bilan-2026-fsd",
+    "titre": "Tesla publie son bilan 2026, dont le FSD et des lancements en Europe",
+    "date_publication": "2026-12-31",
+    "date_verification": "2027-01-02",
+    "theme": "FSD",
+    "modeles": [],
+    "hardware": null,
+    "territoire": "International (États-Unis)",
+    "resume": "Le 31/12/2026 à 21:58:20 (Paris), le compte officiel vérifié @Tesla publie un bilan « This was our 2026 ». Pour décembre, il écrit notamment : « Wins EU-wide approval vote & China rollout approval on select trims (called Tesla Assisted Driving in these regions) », « Launched in Chile, Colombia, Uruguay, Argentina, Switzerland, Germany, Sweden, Saudi Arabia », et « v15.2 brings Tap to Park (enabling you to pick specific spots to park in) & Grok to Action ». Il indique aussi « Model Y crosses 4 million cumulative sales » en mars, et « Started employee testing in Malaysia & Thailand ». La France ne figure pas dans la liste des pays de lancement citée.",
+    "consequence": "Pas d'annonce pour la France dans les sources officielles lues (@teslaeurope, aucun post dans la fenêtre).",
+    "statut": "Annoncé, déploiement à vérifier",
+    "alerte": false,
+    "fsd": {
+      "etape": "déploiement"
+    },
+    "prix": null,
+    "sources": [
+      {
+        "role": "originale",
+        "nom": "@Tesla (compte officiel vérifié, verified_type business)",
+        "type": "réseau social",
+        "url": "https://x.com/Tesla/status/2138741568387600579",
+        "date": "2026-12-31",
+        "interet_commercial": "oui",
+        "accessible": true,
+        "id_post": "2138741568387600579",
+        "auteur": "@Tesla",
+        "statut_verifie": "Compte officiel vérifié par Grok",
+        "heure_publication": "2026-12-31T21:58:20+01:00",
+        "texte_exact": "This was our 2026\n\nJanuary\n– Unsupervised @robotaxi rides begin in Austin\n\nFebruary\n– First production Cybercab rolls off the line at Giga Texas – no steering wheel, no pedals\n\nMarch\n– Announced Terafab together with @spacexai \n\n– Model Y crosses 4 million cumulative sales\n\nApril\n– The Netherlands becomes the first EU country to approve FSD\n\n– Unsupervised Robotaxi service expands to Dallas & Houston\n\n– First Semi rolls off the high-volume production line at Giga Nevada\n\nMay\n– Final Model S & Model X roll off the line as Fremont Factory shifts toward Optimus production\n\n– FSD in Europe expands to Lithuania & Estonia\n\nJune\n– FSD in Europe expands to Denmark & Belgium\n\n– v14 lite launches in North America for HW3 owners\n\n– Robotaxi fleet expands in Austin with more unsupervised miles\n\nJuly\n– Produced our 10 millionth vehicle, 6 years after producing our first million\n\n– v14 lite launches in Korea for HW3 owners\n\n– Unsupervised Robotaxi service launches in Miami, Orlando & Tampa, bringing autonomous rides to a total of 6 cities\n\nAugust\n– Megapack 3 production begins at Megafactory Texas (designed annual capacity of 50 GWh)\n\nSeptember\n– First public Cybercab rides offered in Austin\n\n– Robotaxi fleet reaches almost 2 million cumulative unsupervised miles\n\n– @tesla_semi w/ up to 500 mi of range enters high-volume production\n\n– FSD in Europe expands to Slovenia, Czechia & Croatia\n\nOctober\n– Next-gen flying Roadster revealed with SpaceX thrusters\n\n– Optimus early production begins at Fremont, with the first production-quality robots coming off the line\n\n– FSD in Europe expands to Slovakia & Latvia\n\n– FSD availability reaches 9 EU countries\n\nNovember\n– FSD v15 rolls out, bringing 25x improvement in safety-critical intervention rate, Reality View and more\n\n– Personal Cybercab orders open (invite-only) for $29,990\n\n– Cybercab rides expand to Dallas\n\n– FSD in Europe expands to Finland and Italy\n\nDecember\n– First privately owned Cybercab delivered\n\n– FSD:\nWins EU-wide approval vote & China rollout approval on select trims (called Tesla Assisted Driving in these regions)\n\n>1.7 million paying users \n\nLaunched in Chile, Colombia, Uruguay, Argentina, Switzerland, Germany, Sweden, Saudi Arabia\n\nv14 Lite Down Under launches in AU/NZ for HW3 owners\n\nStarted employee testing in Malaysia & Thailand\n\nv15.2 brings Tap to Park (enabling you to pick specific spots to park in) & Grok to Action\n\n– Optimus line at Fremont fully commissioned\n\n– Robotaxi fleet reaches 20 million unsupervised miles, with over 1,200 Cybercabs registered in Austin alone\n\n– Cybercab rides go live in Miami, Robotaxi now running in 8 cities\n\n– Unveiled @Tesla_Optimus Gen 3\n\nLFG 2027 🤠"
+      }
+    ],
+    "contradictions": [
+      "Déclaration officielle attribuée à Tesla, non vérifiée indépendamment ; non vérifié pour la France."
+    ]
+  },
+  {
+    "id": "2026-12-31-optimus-gen-3",
+    "titre": "Optimus : Tesla présente Optimus Gen 3 et indique que la démonstration est autonome, sans téléopération",
+    "date_publication": "2026-12-31",
+    "date_verification": "2027-01-02",
+    "theme": "Optimus",
+    "modeles": [],
+    "hardware": null,
+    "territoire": "International (États-Unis)",
+    "resume": "Le 31/12/2026 à 17:36:39 (Paris), le compte officiel vérifié @Tesla publie : « Optimus Gen 3. Everything you see is autonomous &amp; no teleop, running fully based on the cameras &amp; the AI compute on the bot itself. » Le bilan du même compte, à 21:58:20 (Paris), écrit « Unveiled @Tesla_Optimus Gen 3 ».",
+    "consequence": "Sans effet sur l'acheteur français de Model 3 ou Model Y dans les sources lues.",
+    "statut": "Annoncé, déploiement à vérifier",
+    "alerte": false,
+    "fsd": null,
+    "prix": null,
+    "sources": [
+      {
+        "role": "originale",
+        "nom": "@Tesla (compte officiel vérifié, verified_type business)",
+        "type": "réseau social",
+        "url": "https://x.com/Tesla/status/2138675713834365309",
+        "date": "2026-12-31",
+        "interet_commercial": "oui",
+        "accessible": true,
+        "id_post": "2138675713834365309",
+        "auteur": "@Tesla",
+        "statut_verifie": "Compte officiel vérifié par Grok",
+        "heure_publication": "2026-12-31T17:36:39+01:00",
+        "texte_exact": "Optimus Gen 3\n\nEverything you see is autonomous &amp; no teleop, running fully based on the cameras &amp; the AI compute on the bot itself.\n\nJoin us @Tesla_Optimus! https://t.co/vmgDPuHagP"
+      },
+      {
+        "role": "complementaire",
+        "nom": "@Tesla, bilan 2026",
+        "type": "réseau social",
+        "url": "https://x.com/Tesla/status/2138741568387600579",
+        "date": "2026-12-31",
+        "interet_commercial": "oui",
+        "accessible": false,
+        "id_post": "2138741568387600579",
+        "auteur": "@Tesla",
+        "heure_publication": "2026-12-31T21:58:20+01:00"
+      },
+      {
+        "role": "reprise",
+        "nom": "Le Figaro (France)",
+        "type": "presse",
+        "url": "https://www.lefigaro.fr/secteur/high-tech/football-menage-cybercab-tesla-devoile-son-robot-humanoide-aux-gestes-plus-fluides-que-jamais-20261231",
+        "date": "2026-12-31",
+        "interet_commercial": "inconnu",
+        "accessible": false
+      }
+    ],
+    "contradictions": [
+      "Déclaration officielle attribuée à Tesla, non vérifiée indépendamment ; non vérifié pour la France."
+    ]
   }
 ]
